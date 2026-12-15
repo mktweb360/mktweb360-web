@@ -56,185 +56,116 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "Email marketing remains the channel with the highest ROI in digital marketing. This guide explains how to start from scratch, which tools to use and how to design campaigns that generate real results."
-            : "L'email marketing reste le canal avec le meilleur ROI en marketing digital. Ce guide explique comment démarrer de zéro, quels outils utiliser et comment concevoir des campagnes qui génèrent des résultats réels."}
+            ? "Email is a channel you own, with no intermediaries, and a good base for selling. This guide explains how to start from scratch, which tools to use and how to design campaigns that lead to a concrete action."
+            : "L\'email est un canal qui vous appartient, sans intermédiaires, et une bonne base pour vendre. Ce guide explique comment démarrer de zéro, quels outils utiliser et comment concevoir des campagnes qui mènent à une action concrète."}
         </p>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn
-                ? "Why email marketing still works in 2026"
-                : "Pourquoi l'email marketing fonctionne encore en 2026"}
+              {isEn ? 'Why email is still a good base for an SME' : "Pourquoi l'email reste une bonne base pour une PME"}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "There is a recurring myth in digital marketing: 'email is dead.' People have been saying this for 15 years, and every year email marketing proves the opposite. The average ROI of email marketing is £42 for every £1 invested, according to data from the Data & Marketing Association. No other digital channel comes close."
-                : "Il y a un mythe récurrent dans le marketing digital : « l'email est mort ». On le dit depuis 15 ans, et chaque année l'email marketing prouve le contraire. Le ROI moyen de l'email marketing est de 42 € pour chaque euro investi, selon les données de la Data & Marketing Association. Aucun autre canal digital ne s'en approche."}
+            <p className="mb-4">
+              {isEn ? 'When someone gives you their address, they authorise you to write to them directly: no social media algorithm, no paying per impression. That list is an asset you own, unlike followers, which belong to the platform. For an SME it has a practical advantage too: one person can run a useful email programme in a few hours a month, as long as it rests on a few well-thought pieces rather than improvised sends.' : "Quand quelqu'un vous donne son adresse, il vous autorise à lui écrire directement : pas d'algorithme de réseau social, pas de paiement à l'impression. Cette liste est un actif qui vous appartient, contrairement aux abonnés, qui appartiennent à la plateforme. Pour une PME, c'est aussi pratique : une seule personne peut tenir un programme d'email utile en quelques heures par mois, à condition de s'appuyer sur quelques pièces bien pensées plutôt que sur des envois improvisés."}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The reason email works so well is structural: when someone gives you their email address, they are giving you permission to communicate with them directly. There is no social media algorithm deciding whether your message reaches them or not. There is no paying for each impression. The email lands in the subscriber's inbox — someone who has freely chosen to receive your communications."
-                : "La raison pour laquelle l'email fonctionne si bien est structurelle : quand quelqu'un vous donne son adresse email, il vous donne la permission de communiquer avec lui directement. Il n'y a pas d'algorithme de réseau social qui décide si votre message arrive ou non. Il n'y a pas à payer pour chaque impression. L'email arrive dans la boîte de réception de l'abonné, qui a librement choisi de recevoir vos communications."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "For an SME, email marketing also has the advantage of not requiring large budgets or specialist teams to get started. With current tools, a single person can manage an effective email marketing strategy with a few hours per month."
-                : "Pour une PME, l'email marketing a aussi l'avantage de ne pas nécessiter de grands budgets ni d'équipes spécialisées pour commencer. Avec les outils actuels, une seule personne peut gérer une stratégie d'email marketing efficace avec quelques heures par mois."}
+            <p className="mb-4">
+              {isEn ? 'There is no universal return figure we can give you: it depends on the sector, the quality of the list and what you send. That is why we measure each programme with its own data (see the metrics section) instead of promising a percentage.' : "Il n'existe pas de chiffre de rendement universel que nous puissions vous donner : il dépend du secteur, de la qualité de la liste et de ce que vous envoyez. C'est pourquoi nous mesurons chaque programme avec ses propres données (voir la section métriques) au lieu de promettre un pourcentage."}
             </p>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn
-                ? "How to build your subscriber list from scratch"
-                : "Comment construire votre liste d'abonnés de zéro"}
+              {isEn ? 'Building the list: with permission and a reason to subscribe' : "Construire la liste : avec consentement et une raison de s'abonner"}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The subscriber list is the most valuable asset in email marketing. A small but well-qualified list (people genuinely interested in what you offer) is infinitely more valuable than a large list of generic contacts."
-                : "La liste d'abonnés est l'actif le plus précieux de l'email marketing. Une liste petite mais bien qualifiée (des personnes véritablement intéressées par ce que vous proposez) vaut infiniment plus qu'une grande liste de contacts génériques."}
+            <p className="mb-4">
+              {isEn ? 'A small list of genuinely interested people is worth more than a large one of cold contacts. And in Spain there is a precondition: sending commercial emails requires prior consent (article 21 of the LSSI, in addition to the GDPR), with the exceptions the law provides for existing customers and similar products, and a simple, free way to unsubscribe in every send. That is why contacts “from somewhere else” are not imported.' : "Une petite liste de personnes réellement intéressées vaut plus qu'une grande liste de contacts froids. Et en Espagne il y a une condition préalable : l'envoi de communications commerciales par email exige un consentement préalable (article 21 de la LSSI, en plus du RGPD), avec les exceptions prévues par la loi pour les clients actuels et les produits similaires, et un moyen simple et gratuit de se désabonner dans chaque envoi. C'est pourquoi on n'importe pas de contacts « venus d'ailleurs »."}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Form on your website:" : "Formulaire sur votre site web :"}</strong>{" "}
-              {isEn
-                ? "The most basic method. Place a subscription form in strategic locations on your site: the header, footer, after blog articles and as an exit-intent popup. The form text must clearly communicate what subscribers will receive and how often."
-                : "La méthode la plus basique. Placez un formulaire d'inscription dans des endroits stratégiques de votre site : l'en-tête, le pied de page, après les articles de blog et comme popup d'intention de sortie. Le texte du formulaire doit clairement communiquer ce qu'ils recevront et à quelle fréquence."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Lead magnet:" : "Lead magnet :"}</strong>{" "}
-              {isEn
-                ? "Offer something of real value in exchange for the email address: a guide, a checklist, a template or a free tool relevant to your sector. A good lead magnet can multiply subscription rates by three or four times compared to a simple form."
-                : "Offrez quelque chose de valeur réelle en échange de l'adresse email : un guide, une checklist, un modèle ou un outil gratuit pertinent pour votre secteur. Un bon lead magnet peut multiplier par trois ou quatre les taux d'inscription par rapport à un simple formulaire."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Existing clients:" : "Clients existants :"}</strong>{" "}
-              {isEn
-                ? "If you already have clients, ask for their explicit permission to subscribe them to your list. GDPR requires express consent, so do not import contacts without permission. But a personalised email to your best clients inviting them to subscribe to your newsletter has a very high conversion rate."
-                : "Si vous avez déjà des clients, demandez leur permission explicite pour les inscrire à votre liste. Le RGPD requiert un consentement exprès, donc n'importez pas de contacts sans permission. Mais un email personnalisé à vos meilleurs clients les invitant à s'abonner à votre newsletter a un taux de conversion très élevé."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Physical form in your premises:" : "Formulaire physique dans votre local :"}</strong>{" "}
-              {isEn
-                ? "If you have a physical location, a tablet with a subscription form at the counter (with an incentive like a discount on the next purchase) can generate high-quality local subscribers."
-                : "Si vous avez un établissement physique, une tablette avec un formulaire d'inscription au comptoir (avec un incentive comme une réduction sur le prochain achat) peut générer des abonnés locaux de haute qualité."}
-            </p>
+            <ul className="list-disc pl-6 mb-4 leading-relaxed space-y-2">
+              <li>{isEn ? <><strong>Form on your website</strong> with a concrete promise of what the person will receive and how often, the first layer of data protection information and a commercial-communications consent checkbox separate from anything else.</> : <><strong>Formulaire sur votre site</strong> avec une promesse concrète de ce que la personne recevra et à quelle fréquence, la première couche d&apos;information sur la protection des données et une case de consentement aux communications commerciales distincte de tout autre.</>}</li>
+              <li>{isEn ? <><strong>Free resource</strong> (guide, checklist, template) in exchange for the email, directly related to what you sell. If it attracts people who are not your ideal client, the list grows but does not sell.</> : <><strong>Ressource gratuite</strong> (guide, checklist, modèle) en échange de l&apos;email, directement liée à ce que vous vendez. Si elle attire des gens qui ne sont pas votre client idéal, la liste grandit mais ne vend pas.</>}</li>
+              <li>{isEn ? <><strong>Existing clients:</strong> invite them to subscribe and record when and how they gave permission.</> : <><strong>Clients existants :</strong> invitez-les à s&apos;abonner et conservez la trace de quand et comment ils ont donné leur accord.</>}</li>
+              <li>{isEn ? <><strong>In person:</strong> if you have premises, a form at the counter with the same legal information and the same separate consent.</> : <><strong>En personne :</strong> si vous avez un local, un formulaire au comptoir avec la même information légale et le même consentement distinct.</>}</li>
+            </ul>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn ? "Email marketing tools for SMEs" : "Outils d'email marketing pour les PME"}
+              {isEn ? 'Choosing a tool: criteria, not a ranking' : 'Choisir un outil : des critères, pas un classement'}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "You do not need an expensive tool to get started. Email marketing platforms have free plans sufficient for an SME in its early stages."
-                : "Vous n'avez pas besoin d'un outil coûteux pour commencer. Les plateformes d'email marketing ont des plans gratuits suffisants pour une PME dans ses premières étapes."}
+            <p className="mb-4">
+              {isEn ? 'Platforms such as Mailchimp, Brevo, MailerLite or ActiveCampaign are fine to start with. The limits and prices of their free and paid plans change often, so we do not fix them here: always check their website before deciding. These are the criteria we do apply:' : 'Des plateformes comme Mailchimp, Brevo, MailerLite ou ActiveCampaign conviennent pour démarrer. Les limites et les prix de leurs offres gratuites et payantes changent souvent, nous ne les fixons donc pas ici : consultez toujours leur site avant de décider. Voici les critères que nous appliquons :'}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>Mailchimp:</strong>{" "}
-              {isEn
-                ? "The best known. Free plan up to 500 contacts and 1,000 emails per month. Easy to use, good template editor, basic automations included. Sufficient for getting started."
-                : "Le plus connu. Plan gratuit jusqu'à 500 contacts et 1 000 emails par mois. Facile à utiliser, bon éditeur de modèles, automatisations basiques incluses. Suffisant pour commencer."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>Brevo (formerly Sendinblue):</strong>{" "}
-              {isEn
-                ? "Free plan with unlimited contacts and up to 300 emails per day. Very good value for money on paid plans. Includes SMS marketing and basic CRM."
-                : "Plan gratuit avec contacts illimités et jusqu'à 300 emails par jour. Très bon rapport qualité-prix sur les plans payants. Inclut le SMS marketing et un CRM basique."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>MailerLite:</strong>{" "}
-              {isEn
-                ? "Free plan up to 1,000 subscribers. Very clean and intuitive interface. Good automation options and landing pages included."
-                : "Plan gratuit jusqu'à 1 000 abonnés. Interface très propre et intuitive. Bonnes options d'automatisation et landing pages incluses."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>ActiveCampaign:</strong>{" "}
-              {isEn
-                ? "The most powerful option for growing SMEs. No free plan, but its integrated CRM and advanced automations make it especially valuable if you want to connect email marketing with the sales process."
-                : "L'option la plus puissante pour les PME en croissance. Pas de plan gratuit, mais son CRM intégré et ses automatisations avancées le rendent particulièrement précieux si vous souhaitez connecter l'email marketing au processus de vente."}
-            </p>
+            <ul className="list-disc pl-6 mb-4 leading-relaxed space-y-2">
+              <li>{isEn ? <>Double confirmation of the subscription and automatic handling of unsubscribes.</> : <>Double confirmation de l&apos;inscription et gestion automatique des désabonnements.</>}</li>
+              <li>{isEn ? <>Domain authentication (SPF, DKIM and DMARC), without forcing you to send from the platform&apos;s generic domain.</> : <>Authentification du domaine (SPF, DKIM et DMARC), sans vous obliger à envoyer depuis le domaine générique de la plateforme.</>}</li>
+              <li>{isEn ? <>Segmentation and automations (welcome, follow-up, re-engagement) without having to upgrade plan in the first month.</> : <>Segmentation et automatisations (bienvenue, suivi, réactivation) sans devoir changer d&apos;offre dès le premier mois.</>}</li>
+              <li>{isEn ? <>Data processing that fits your privacy policy: the tool is a processor and must be listed there, with its location and safeguards.</> : <>Un traitement des données conforme à votre politique de confidentialité : l&apos;outil est un sous-traitant et doit y figurer, avec sa localisation et ses garanties.</>}</li>
+              <li>{isEn ? <>You can export your list whenever you want. It is yours.</> : <>Vous pouvez exporter votre liste quand vous voulez. Elle est à vous.</>}</li>
+            </ul>
           </section>
 
           <BlogBanner lang={lang} />
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn ? "Types of emails your business should send" : "Types d'emails que votre entreprise doit envoyer"}
+              {isEn ? 'Deliverability: getting email into the inbox' : 'Délivrabilité : arriver dans la boîte de réception'}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "A solid email marketing strategy combines different types of emails with different objectives."
-                : "Une stratégie d'email marketing solide combine différents types d'emails avec des objectifs différents."}
+            <p className="mb-4">
+              {isEn ? <>A well-written email is useless if it ends up in spam. Google&apos;s <a href="https://support.google.com/mail/answer/81126" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">sender guidelines</a> ask all senders to authenticate their domain with SPF or DKIM and keep the reported spam rate below 0.3% in Postmaster Tools; senders of more than 5,000 messages a day to Gmail also need SPF, DKIM and DMARC, and marketing emails must include one-click unsubscribe and a visible unsubscribe link. An SME probably will not reach that volume, but applying the same rules is the safest way to protect the reputation of your domain.</> : <>Un email bien écrit ne sert à rien s&apos;il finit en spam. Les <a href="https://support.google.com/mail/answer/81126" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">directives pour les expéditeurs</a> de Google demandent à tous les expéditeurs d&apos;authentifier leur domaine avec SPF ou DKIM et de maintenir le taux de spam signalé sous 0,3 % dans Postmaster Tools ; ceux qui envoient plus de 5 000 messages par jour à Gmail doivent aussi avoir SPF, DKIM et DMARC, et les emails marketing doivent inclure le désabonnement en un clic et un lien de désabonnement visible. Une PME n&apos;atteindra probablement pas ce volume, mais appliquer les mêmes règles est le moyen le plus sûr de protéger la réputation de votre domaine.</>}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Regular newsletter:" : "Newsletter périodique :"}</strong>{" "}
-              {isEn
-                ? "Regular value content (weekly, fortnightly or monthly). The objective is to maintain the relationship and position you as an authority. It does not sell directly, but builds trust that later converts."
-                : "Contenu de valeur régulier (hebdomadaire, bimensuel ou mensuel). L'objectif est de maintenir la relation et de vous positionner comme référence. Il ne vend pas directement, mais construit la confiance qui convertit ensuite."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Welcome emails:" : "Emails de bienvenue :"}</strong>{" "}
-              {isEn
-                ? "The most important sequence. Emails sent in the first 24–48 hours after subscription have the highest open rates. Use them to introduce yourself, set expectations and offer the lead magnet if you promised one."
-                : "La séquence la plus importante. Les emails envoyés dans les 24 à 48 premières heures après l'inscription ont les taux d'ouverture les plus élevés. Utilisez-les pour vous présenter, établir des attentes et offrir le lead magnet si vous en avez promis un."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Promotional emails:" : "Emails promotionnels :"}</strong>{" "}
-              {isEn
-                ? "Offers, launches, discounts. They should be used in moderation — if everything is a promotion, the list will disengage. The general rule is 80% value content, 20% commercial content."
-                : "Offres, lancements, remises. Ils doivent être utilisés avec modération — si tout est une promotion, la liste se désengagera. La règle générale est 80 % de contenu de valeur, 20 % de contenu commercial."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              <strong>{isEn ? "Re-engagement emails:" : "Emails de réactivation :"}</strong>{" "}
-              {isEn
-                ? "For inactive subscribers or clients who have stopped buying. A personalised email with an incentive can reactivate a significant portion of these contacts."
-                : "Pour les abonnés inactifs ou les clients qui ont arrêté d'acheter. Un email personnalisé avec un incentive peut réactiver une partie significative de ces contacts."}
+            <p className="mb-4">
+              {isEn ? 'In practice: authenticate the domain before the first send, start with low volumes and your most active contacts and grow gradually (what the industry calls warming up the domain), and regularly clean out contacts who do not engage.' : "En pratique : authentifier le domaine avant le premier envoi, commencer avec de petits volumes et vos contacts les plus actifs puis monter progressivement (ce que le secteur appelle chauffer le domaine), et nettoyer régulièrement les contacts qui n'interagissent pas."}
             </p>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn ? "How to write subject lines that get opened" : "Comment écrire des objets qui font ouvrir l'email"}
+              {isEn ? 'Which emails to send: a sequence, not a one-off newsletter' : 'Quels emails envoyer : une séquence, pas une newsletter isolée'}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The email subject line is what determines whether the subscriber opens or ignores your email. You can have the best content in the world, but if the subject line does not generate curiosity, the email will not be opened. The average open rate in email marketing is around 21%, but with good subject lines you can exceed 35–40%."
-                : "L'objet de l'email est ce qui détermine si l'abonné ouvre ou ignore votre email. Vous pouvez avoir le meilleur contenu du monde, mais si l'objet ne génère pas de curiosité, l'email ne sera pas ouvert. Le taux d'ouverture moyen en email marketing est d'environ 21 %, mais avec de bons objets on peut dépasser les 35-40 %."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The elements that most influence opens are: personalisation (including the subscriber's name in the subject line improves opens), specificity (a concrete subject line works better than a vague one), curiosity (generating a question that can only be answered by opening the email) and genuine urgency (not manufactured)."
-                : "Les éléments qui influencent le plus les ouvertures sont : la personnalisation (inclure le prénom de l'abonné dans l'objet améliore les ouvertures), la spécificité (un objet concret fonctionne mieux qu'un vague), la curiosité (générer une question à laquelle on ne peut répondre qu'en ouvrant l'email) et l'urgence genuíne (pas fabriquée)."}
-            </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "Avoid words that trigger spam filters: 'FREE', 'EARN MONEY', 'EXCLUSIVE OFFER' in capitals, excess exclamation marks. Always test two versions of the subject line (A/B test) with a small portion of your list before sending to the full list."
-                : "Évitez les mots qui déclenchent les filtres anti-spam : « GRATUIT », « GAGNEZ DE L'ARGENT », « OFFRE EXCLUSIVE » en majuscules, excès de points d'exclamation. Testez toujours deux versions d'objet (test A/B) avec une petite partie de votre liste avant d'envoyer au total."}
+            <ul className="list-disc pl-6 mb-4 leading-relaxed space-y-2">
+              <li>{isEn ? <><strong>Welcome:</strong> the first email after subscribing. It introduces who you are, confirms what the person will receive and delivers the promised resource.</> : <><strong>Bienvenue :</strong> le premier email après l&apos;inscription. Il présente qui vous êtes, confirme ce que la personne recevra et livre la ressource promise.</>}</li>
+              <li>{isEn ? <><strong>Regular newsletter:</strong> useful content at a frequency you can sustain. Its job is to maintain the relationship and trust.</> : <><strong>Newsletter périodique :</strong> un contenu utile à une fréquence que vous pouvez tenir. Son rôle est d&apos;entretenir la relation et la confiance.</>}</li>
+              <li>{isEn ? <><strong>Follow-up (nurturing):</strong> a short series for someone who showed interest in a service or downloaded a resource, with a clear next step.</> : <><strong>Suivi (nurturing) :</strong> une courte série pour qui a montré de l&apos;intérêt pour un service ou téléchargé une ressource, avec une prochaine étape claire.</>}</li>
+              <li>{isEn ? <><strong>Promotional:</strong> offers and launches, in moderation. If everything is a promotion, people unsubscribe.</> : <><strong>Promotionnels :</strong> offres et lancements, avec modération. Si tout est promotion, les gens se désabonnent.</>}</li>
+              <li>{isEn ? <><strong>Re-engagement:</strong> for inactive subscribers or customers. If they do not respond after one or two attempts, it is better to remove them than to keep sending.</> : <><strong>Réactivation :</strong> pour les abonnés ou clients inactifs. S&apos;ils ne répondent pas après une ou deux tentatives, mieux vaut les retirer que continuer à envoyer.</>}</li>
+            </ul>
+            <p className="mb-4">
+              {isEn ? 'Every send should answer one question: what does the reader do after reading it? If there is no clear action, the email is not ready.' : "Chaque envoi doit répondre à une question : que fait le lecteur après l'avoir lu ? S'il n'y a pas d'action claire, l'email n'est pas prêt."}
             </p>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn
-                ? "Email marketing metrics: what to measure and what to optimise"
-                : "Métriques d'email marketing : que mesurer et qu'optimiser"}
+              {isEn ? 'Subject lines that get opened' : 'Des objets qui se font ouvrir'}
             </h2>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The main metrics you should monitor for each campaign are: open rate, click-through rate (CTR), conversion rate, bounce rate and unsubscribe rate."
-                : "Les principales métriques que vous devez surveiller pour chaque campagne sont : taux d'ouverture, taux de clics (CTR), taux de conversion, taux de rebond (bounces) et taux de désabonnement."}
+            <p className="mb-4">
+              {isEn ? 'The subject line decides whether people open or ignore the email. Concrete subjects work better than vague ones, as do those that promise something useful without exaggerating and that genuinely reflect the content: a misleading subject raises opens once and raises unsubscribes and spam complaints afterwards. Avoid spam style (capitals, too many exclamation marks, money promises) and test two versions on a small part of the list before sending to the rest.' : "L'objet décide si l'on ouvre ou ignore l'email. Les objets concrets fonctionnent mieux que les vagues, tout comme ceux qui promettent quelque chose d'utile sans exagérer et qui reflètent vraiment le contenu : un objet trompeur fait monter les ouvertures une fois, puis les désabonnements et les signalements en spam. Évitez le style spam (majuscules, trop de points d'exclamation, promesses d'argent) et testez deux versions sur une petite partie de la liste avant d'envoyer au reste."}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The open rate measures interest in the subject line and brand recognition. If it consistently falls, review the quality of your list and the relevance of your subject lines. The click-through rate measures interest in the email content. If opens are good but clicks are low, the problem lies in the body of the email or the CTA."
-                : "Le taux d'ouverture mesure l'intérêt pour l'objet et la reconnaissance de votre marque. S'il baisse constamment, vérifiez la qualité de votre liste et la pertinence de vos objets. Le taux de clics mesure l'intérêt pour le contenu de l'email. Si les ouvertures sont bonnes mais les clics faibles, le problème se trouve dans le corps de l'email ou dans le CTA."}
+          </section>
+
+          <section className="mb-10">
+            <h2 className="text-2xl font-bold text-primary-600 mb-4">
+              {isEn ? 'Metrics: what to measure and what to do with each' : 'Métriques : quoi mesurer et quoi en faire'}
+            </h2>
+            <ul className="list-disc pl-6 mb-4 leading-relaxed space-y-2">
+              <li>{isEn ? <><strong>Clicks and conversions:</strong> the ones that matter most. Clicks measure real interest in the content; conversions show whether the email moves people to a business action (booking, purchase, enquiry).</> : <><strong>Clics et conversions :</strong> les plus importants. Les clics mesurent l&apos;intérêt réel pour le contenu ; les conversions montrent si l&apos;email mène à une action commerciale (réservation, achat, demande).</>}</li>
+              <li>{isEn ? <><strong>Opens:</strong> use with caution. Some email clients preload images and can inflate this figure, so it is useful for comparing your own sends, not as an absolute measure.</> : <><strong>Ouvertures :</strong> à utiliser avec prudence. Certains clients de messagerie préchargent les images et peuvent gonfler ce chiffre ; il sert à comparer vos propres envois, pas comme mesure absolue.</>}</li>
+              <li>{isEn ? <><strong>Unsubscribes and spam complaints:</strong> the thermometer of list health. If they rise, you are sending too much, something irrelevant, or to people who do not remember subscribing.</> : <><strong>Désabonnements et signalements en spam :</strong> le thermomètre de la santé de la liste. S&apos;ils montent, vous envoyez trop, quelque chose de peu pertinent, ou à des gens qui ne se souviennent pas de s&apos;être abonnés.</>}</li>
+              <li>{isEn ? <><strong>Bounces:</strong> emails that fail because the address does not exist are cleaned immediately.</> : <><strong>Rebonds :</strong> les emails qui échouent car l&apos;adresse n&apos;existe pas sont nettoyés immédiatement.</>}</li>
+              <li>{isEn ? <><strong>Revenue per email:</strong> the business metric. Measured with UTM parameters on links and conversions in GA4.</> : <><strong>Revenu par email :</strong> la métrique business. Elle se mesure avec des paramètres UTM sur les liens et des conversions dans GA4.</>}</li>
+            </ul>
+            <p className="mb-4">
+              {isEn ? 'We do not give market averages as targets: every list is different and the useful benchmark is your own month-on-month progress.' : "Nous ne donnons pas de moyennes du marché comme objectifs : chaque liste est différente et la référence utile est votre propre évolution d'un mois à l'autre."}
             </p>
-            <p className="text-gray-600 mb-4 leading-relaxed">
-              {isEn
-                ? "The conversion rate is the metric that matters most for the business: how many people who opened the email end up taking the desired action (buying, booking, downloading). Optimise this by making the CTA clear, singular and easy to execute."
-                : "Le taux de conversion est la métrique qui compte le plus pour l'entreprise : combien de personnes ayant ouvert l'email finissent par effectuer l'action souhaitée (acheter, réserver, télécharger). Optimisez cela en rendant le CTA clair, unique et facile à exécuter."}
-            </p>
+          </section>
+
+          <section className="mb-10">
+            <h2 className="text-2xl font-bold text-primary-600 mb-4">
+              {isEn ? 'Sources' : 'Sources'}
+            </h2>
+            <ul className="list-disc pl-6 text-gray-600 leading-relaxed space-y-1">
+              <li><a href="https://support.google.com/mail/answer/81126" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google: email sender guidelines (Gmail)</a></li>
+            </ul>
           </section>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
