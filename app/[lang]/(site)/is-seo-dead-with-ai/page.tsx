@@ -3,6 +3,7 @@ import { openGraphIntl } from "@/lib/og";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogBanner } from "@/components/BlogBanner";
 import { RelatedArticles } from "@/components/RelatedArticles";
+import Link from "next/link";
 import { alternatesFor } from "@/lib/i18n/routes";
 import { AuthorByline } from "@/components/AuthorByline";
 import { IntlArticleJsonLd } from "@/components/JsonLd";
@@ -120,6 +121,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           {isEn
             ? "Businesses that invest in both SEO and GEO now will capture clicks from traditional Google searches and also appear as recommendations in AI responses. This dual presence is the new competitive advantage in search visibility."
             : "Les entreprises qui investissent à la fois dans le SEO et le GEO maintenant captureront des clics des recherches Google traditionnelles et apparaîtront également comme recommandations dans les réponses IA. Cette double présence est le nouvel avantage concurrentiel en visibilité de recherche."}
+        </p>
+
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>To see how the work is split between the two, read <Link href={`/${lang}/geo-vs-seo-differences/`} className="text-accent-500 hover:underline">the differences between GEO and SEO</Link> and <Link href={`/${lang}/${lang === "en" ? "what-is-geo-generative-engine-optimization" : "qu-est-ce-que-le-geo"}/`} className="text-accent-500 hover:underline">what GEO is</Link>.</> : <>Pour voir comment se répartit le travail entre les deux, lisez <Link href={`/${lang}/geo-vs-seo-differences/`} className="text-accent-500 hover:underline">les différences entre GEO et SEO</Link> et <Link href={`/${lang}/${lang === "en" ? "what-is-geo-generative-engine-optimization" : "qu-est-ce-que-le-geo"}/`} className="text-accent-500 hover:underline">ce qu'est le GEO</Link>.</>}
         </p>
 
         <BlogBanner variant="geo" lang={lang} />

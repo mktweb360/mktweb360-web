@@ -424,6 +424,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             <Link href={href(lang, "/auditoria-digital/")} className="inline-block bg-accent-500 text-white px-6 py-2.5 rounded-full font-semibold text-sm hover:bg-accent-600 transition-colors">{h.ctaB}</Link>
           </div>
 
+          <p className="text-gray-700 leading-relaxed">
+            {isEn ? <>To go further once the basics are fixed, see <Link href={`/${lang}/link-building-for-smes/`} className="text-accent-500 hover:underline">link building for SMEs</Link>.</> : <>Pour aller plus loin une fois les bases corrigées, consultez <Link href={`/${lang}/link-building-for-smes/`} className="text-accent-500 hover:underline">le link building pour PME</Link>.</>}
+          </p>
+
           <h2 className="text-2xl font-bold text-primary-600">{h.faq}</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (

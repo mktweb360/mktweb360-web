@@ -3,6 +3,7 @@ import { openGraphIntl } from "@/lib/og";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogBanner } from "@/components/BlogBanner";
 import { RelatedArticles } from "@/components/RelatedArticles";
+import Link from "next/link";
 import { alternatesFor } from "@/lib/i18n/routes";
 import { AuthorByline } from "@/components/AuthorByline";
 import { IntlArticleJsonLd } from "@/components/JsonLd";
@@ -115,6 +116,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           {isEn
             ? "The goal is not to convert 100% of leads — it is to invest sales effort where it generates the best return. A smaller funnel of better-qualified leads closes faster, at higher margin, with less friction."
             : "L'objectif n'est pas de convertir 100% des leads — c'est d'investir l'effort commercial là où il génère le meilleur retour. Un entonnoir plus petit de leads mieux qualifiés se clôt plus vite, à marges plus élevées, avec moins de friction."}
+        </p>
+
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>Once you have the contacts, <Link href={`/${lang}/email-marketing-smes/`} className="text-accent-500 hover:underline">email marketing for SMEs</Link> helps you nurture them.</> : <>Une fois les contacts obtenus, <Link href={`/${lang}/email-marketing-smes/`} className="text-accent-500 hover:underline">l'email marketing pour PME</Link> aide à les entretenir.</>}
         </p>
 
         <BlogBanner variant="default" lang={lang} />

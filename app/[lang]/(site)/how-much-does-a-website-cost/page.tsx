@@ -3,6 +3,7 @@ import { openGraphIntl } from "@/lib/og";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogBanner } from "@/components/BlogBanner";
 import { RelatedArticles } from "@/components/RelatedArticles";
+import Link from "next/link";
 import { alternatesFor } from "@/lib/i18n/routes";
 import { AuthorByline } from "@/components/AuthorByline";
 import { IntlArticleJsonLd } from "@/components/JsonLd";
@@ -115,6 +116,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           {isEn
             ? "A good quote is detailed, explains what is included and what is not, has a clear timeline, and specifies ownership of the final deliverables. If a provider is vague on any of these points, that is a warning sign."
             : "Un bon devis est détaillé, explique ce qui est inclus et ce qui ne l'est pas, a un calendrier clair et précise la propriété des livrables finaux. Si un prestataire est vague sur l'un de ces points, c'est un signal d'alarme."}
+        </p>
+
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>If you want to see how a web project is planned for a small business, read our guide to <Link href={`/${lang}/web-design-smes/`} className="text-accent-500 hover:underline">web design for SMEs</Link>.</> : <>Pour voir comment se planifie un projet web pour une petite entreprise, lisez notre guide sur <Link href={`/${lang}/web-design-smes/`} className="text-accent-500 hover:underline">la conception web pour PME</Link>.</>}
         </p>
 
         <BlogBanner variant="default" lang={lang} />

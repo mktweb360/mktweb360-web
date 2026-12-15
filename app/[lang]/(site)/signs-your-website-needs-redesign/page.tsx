@@ -3,6 +3,7 @@ import { openGraphIntl } from "@/lib/og";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogBanner } from "@/components/BlogBanner";
 import { RelatedArticles } from "@/components/RelatedArticles";
+import Link from "next/link";
 import { alternatesFor } from "@/lib/i18n/routes";
 import { AuthorByline } from "@/components/AuthorByline";
 import { IntlArticleJsonLd } from "@/components/JsonLd";
@@ -100,6 +101,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             {isEn ? "Your website is your most visible competitive asset. While competitors can match your prices, copy your services and even hire your staff, they cannot instantly replicate a well-built digital presence. A properly designed website is an asset that pays dividends for 3-5 years. The ROI calculation is not 'the cost of a new website' but 'the cost of a new website versus the customers lost every month with the current one.'" : "Votre site web est votre actif compétitif le plus visible. Alors que les concurrents peuvent correspondre à vos prix, copier vos services et même embaucher votre personnel, ils ne peuvent pas instantanément répliquer une présence numérique bien construite. Un site web correctement conçu est un actif qui rapporte des dividendes pendant 3 à 5 ans. Le calcul du ROI n'est pas 'le coût d'un nouveau site' mais 'le coût d'un nouveau site par rapport aux clients perdus chaque mois avec l'actuel.'"}
           </p>
         </section>
+
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>If you decide to redesign, <Link href={`/${lang}/web-design-smes/`} className="text-accent-500 hover:underline">this guide to web design for SMEs</Link> explains how to approach it.</> : <>Si vous décidez de refondre votre site, <Link href={`/${lang}/web-design-smes/`} className="text-accent-500 hover:underline">ce guide sur la conception web pour PME</Link> explique comment l'aborder.</>}
+        </p>
 
         <BlogBanner variant="default" lang={lang} />
         <section className="mw-skin-cta text-white rounded-3xl p-8 mt-12">
