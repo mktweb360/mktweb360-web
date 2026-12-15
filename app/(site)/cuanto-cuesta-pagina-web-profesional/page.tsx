@@ -167,6 +167,9 @@ export default function CuantoCuestaWebPage() {
             </div>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">Antes de comparar presupuestos conviene tener claro qué debe incluir una web que vende: repasa los <Link href="/diseno-web-pymes/" className="text-accent-500 hover:underline">elementos imprescindibles del diseño web para pymes</Link>.</p>
+
+
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes sobre el precio de una web profesional</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (

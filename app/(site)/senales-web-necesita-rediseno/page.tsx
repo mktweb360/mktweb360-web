@@ -151,6 +151,9 @@ export default function SenalesRedisenoPage() {
             </div>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">Si decides rediseñar, usa como lista de control los <Link href="/diseno-web-pymes/" className="text-accent-500 hover:underline">elementos que no pueden faltar en la web de una pyme</Link>.</p>
+
+
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes sobre rediseño web</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (

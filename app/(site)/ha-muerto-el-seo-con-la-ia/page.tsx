@@ -154,6 +154,9 @@ export default function HaMuertoElSeoPage() {
             </div>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">Si quieres ver cómo se reparte el trabajo entre ambos, lee <Link href="/geo-vs-seo-diferencias/" className="text-accent-500 hover:underline">las diferencias entre GEO y SEO</Link> y <Link href="/que-es-geo-generative-engine-optimization/" className="text-accent-500 hover:underline">qué es el GEO</Link>.</p>
+
+
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes sobre IA y SEO</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (

@@ -159,6 +159,9 @@ export default function LeadsCalidadPage() {
             </div>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">Un lead que no compra hoy puede comprar mañana: así empieza el <Link href="/email-marketing-pymes/" className="text-accent-500 hover:underline">email marketing para pymes</Link>, con una lista propia y primeros envíos sencillos.</p>
+
+
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes sobre generación de leads</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (
