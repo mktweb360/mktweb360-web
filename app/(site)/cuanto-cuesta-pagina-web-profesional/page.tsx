@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Cuánto cuesta una página web profesional en 2026, qué influye de verdad en el precio y qué debe incluir para que te ayude a captar clientes.",
   alternates: alternatesFor("/cuanto-cuesta-pagina-web-profesional/") ?? { canonical: "https://www.mktweb360.com/cuanto-cuesta-pagina-web-profesional/" },
   openGraph: {
-    title: "Precio de una página web profesional en 2025: qué debe incluir | Mkt Web 360",
+    title: "Precio de una página web profesional en 2026: qué debe incluir | Mkt Web 360",
     description: "Descubre qué influye de verdad en el precio de una web profesional y qué debe incluir para captar clientes.",
     url: "https://www.mktweb360.com/cuanto-cuesta-pagina-web-profesional/",
     type: "article",
@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2025-03-10",
-  dateModified: "2025-03-10",
+  dateModified: "2026-12-15",
   url: "https://www.mktweb360.com/cuanto-cuesta-pagina-web-profesional/",
   mainEntityOfPage: "https://www.mktweb360.com/cuanto-cuesta-pagina-web-profesional/",
   inLanguage: "es-ES",
@@ -49,15 +49,15 @@ const FAQS = [
   },
   {
     q: "¿Puedo hacer mi propia web con WordPress?",
-    a: "Sí, es técnicamente posible. Pero hacerlo bien —con diseño de calidad, SEO técnico correcto, velocidad optimizada y orientación a la conversión— requiere conocimiento específico. La mayoría de webs hechas por el propio empresario tienen problemas técnicos que frenan el posicionamiento y la captación.",
+    a: "Sí, es técnicamente posible. Pero hacerlo bien —con diseño de calidad, SEO técnico correcto, velocidad optimizada y orientación a la conversión— requiere conocimiento específico. Si lo haces tú, revisa al menos la base técnica y la velocidad antes de darla por buena.",
   },
   {
     q: "¿Cuánto tarda en hacerse una web profesional?",
-    a: "Una web profesional bien hecha tarda entre 4 y 8 semanas. Proyectos más complejos, con tienda online o integraciones, pueden tardar más. Desconfía de webs que prometen estar listas en una semana: el tiempo es necesario para hacer bien la arquitectura, los contenidos y las optimizaciones.",
+    a: "Depende del alcance, de las integraciones y, sobre todo, de lo rápido que se entreguen los contenidos y se den las aprobaciones. El plazo debe figurar por escrito, por fases, en el presupuesto. Desconfía de plazos que no dejan tiempo para la arquitectura, los textos y la revisión.",
   },
   {
     q: "¿Necesito mantenimiento web?",
-    a: "Sí. Una web sin mantenimiento se desactualiza, se ralentiza y acumula vulnerabilidades de seguridad. El mantenimiento incluye actualizaciones de plugins y CMS, copias de seguridad, monitoreo de errores y pequeños ajustes. Es una inversión pequeña comparada con tener que rehacerla desde cero.",
+    a: "Sí. Una web sin mantenimiento se desactualiza, se ralentiza y acumula vulnerabilidades de seguridad. El mantenimiento incluye actualizaciones de plugins y CMS, copias de seguridad, monitoreo de errores y pequeños ajustes. Suele costar menos que rehacerla desde cero, aunque depende de cada caso.",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function CuantoCuestaWebPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <article className="mw-article max-w-3xl mx-auto px-4 py-12">
-        <Breadcrumbs crumbs={[{ label: "Inicio", href: "/" }, { label: "Blog", href: "/blog/" }, { label: "Precio página web profesional 2025" }]} />
+        <Breadcrumbs crumbs={[{ label: "Inicio", href: "/" }, { label: "Blog", href: "/blog/" }, { label: "Precio página web profesional" }]} />
 
         <header className="mb-8">
           <div className="flex items-center gap-3 mb-4">
@@ -94,7 +94,7 @@ export default function CuantoCuestaWebPage() {
           </p>
           <Image
             src="/og-cuanto-cuesta-pagina-web-profesional.jpg"
-            alt="Precio de una página web profesional en 2025: qué debe incluir"
+            alt="Precio de una página web profesional: qué debe incluir"
             width={1200}
             height={630}
             className="w-full rounded-2xl mt-6"
@@ -104,16 +104,16 @@ export default function CuantoCuestaWebPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Es habitual encontrar presupuestos que van de 300 € a 15.000 € para proyectos aparentemente similares. La diferencia no está solo en el diseño: está en si la web está orientada a captar clientes o simplemente a existir online. Una web que no convierte visitas en contactos no es una inversión, es un gasto.
+            Dos presupuestos para webs que a primera vista parecen iguales pueden diferir mucho. La diferencia rara vez está solo en el diseño: está en el alcance, en quién escribe los textos, en qué base técnica y de SEO se entrega y en si la web está pensada para captar clientes o simplemente para existir online. Por eso en esta guía no hay una tarifa genérica: un precio sin alcance no sirve para comparar. Lo útil es saber qué preguntar y qué comparar.
           </p>
           <p>
-            La opción más barata suele ser la más cara a largo plazo: si la web no posiciona en Google, no convierte visitas y no genera confianza, el coste real son los clientes que pierdes cada mes frente a tu competencia.
+            La opción más barata puede acabar siendo la más cara si hay que rehacerla, si no se puede encontrar en Google o si no transmite confianza a quien la visita. No es una regla: depende de lo que se haya dejado fuera del presupuesto.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué no todas las webs cuestan lo mismo</h2>
           <p>El precio cambia según el tipo de proyecto, el nivel de personalización, la calidad del diseño, la estrategia previa, el trabajo de copy, la base SEO, las integraciones y la medición. No es lo mismo una web corporativa simple que una web de servicios bien estructurada, una landing de captación o una tienda online con lógica comercial.</p>
           <ul className="space-y-2">
-            {["Tipo de negocio y complejidad del proyecto", "Número y función real de las páginas", "Necesidad de copywriting, SEO y arquitectura", "Integraciones, formularios, automatizaciones o comercio electrónico"].map((item) => (
+            {["Tipo de negocio y complejidad del proyecto", "Número y función real de las páginas", "Necesidad de copywriting, SEO y arquitectura", "Integraciones, formularios, automatizaciones o comercio electrónico", "Quién redacta los textos y quién aporta fotos o vídeo", "Si hay que migrar una web existente sin perder posicionamiento", "Quién la hace: plataforma de plantillas, autónomo o agencia"].map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-gray-700 py-1">
                 <span className="text-accent-500 font-bold shrink-0 mt-0.5">▸</span>
                 {item}
@@ -140,13 +140,27 @@ export default function CuantoCuestaWebPage() {
             ))}
           </ul>
 
+          <h2 className="text-2xl font-bold text-primary-600">Costes que no siempre aparecen en el presupuesto</h2>
+          <p>Antes de comparar cifras, comprueba qué entra en cada una. Estos conceptos suelen quedar fuera o repetirse cada año, y conviene tenerlos por escrito:</p>
+          <ul className="space-y-2">
+            {["Dominio y alojamiento (hosting), y quién figura como titular", "Cuentas de correo profesional", "Licencias de plantillas o complementos, si las hay, y su renovación", "Mantenimiento: actualizaciones, copias de seguridad y seguridad", "Textos, fotografías o vídeo, si no los aportas tú", "Cambios posteriores a la entrega: cuántas revisiones incluye y cómo se facturan los extras"].map((item) => (
+              <li key={item} className="flex items-start gap-2 text-sm text-gray-700 py-1">
+                <span className="text-accent-500 font-bold shrink-0 mt-0.5">▸</span>
+                {item}
+              </li>
+            ))}
+          </ul>
+
           <h2 className="text-2xl font-bold text-primary-600">Cuándo una web barata sale cara</h2>
-          <p>Una web barata puede servir en algunos contextos, pero muchas veces el ahorro inicial desaparece rápido cuando la página no convierte, no posiciona bien, no transmite confianza o requiere rehacerse en poco tiempo. En términos de negocio, una web que no apoya la captación ni acompaña la estrategia comercial suele salir más cara que una inversión bien hecha desde el principio.</p>
+          <p>Una web barata puede servir en algunos contextos, por ejemplo una presencia provisional o un proyecto muy pequeño. Se encarece cuando hay que rehacerla en poco tiempo, cuando no se puede mejorar su posicionamiento por limitaciones técnicas o cuando no genera confianza en quien la visita. En términos de negocio, lo que importa es si la web apoya la captación y acompaña la estrategia comercial, no solo cuánto costó.</p>
+
+          <h2 className="text-2xl font-bold text-primary-600">Qué dice Google sobre lo básico</h2>
+          <p>Lo que Google recomienda como base no es caro ni misterioso: títulos claros y únicos en cada página, descripciones útiles, direcciones (URL) descriptivas, contenido original y bien organizado, enlaces con texto descriptivo y una web usable en móvil. Está recogido en la <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">guía de inicio de SEO de Google Search Central</a>. Es una buena lista para comprobar que el presupuesto incluye esa base. Ninguna web, por bien hecha que esté, garantiza una posición concreta en Google.</p>
 
           <BlogBanner variant="default" />
 
           <h2 className="text-2xl font-bold text-primary-600">Qué conviene preguntar antes de contratar</h2>
-          <p>Antes de aceptar un presupuesto, conviene saber qué incluye exactamente: estrategia, arquitectura, diseño, copy, SEO base, analítica, integraciones, revisiones y soporte. También conviene aclarar si la web está pensada solo para verse o también para captar, y si será mantenible y escalable cuando el negocio evolucione.</p>
+          <p>Antes de aceptar un presupuesto, conviene saber qué incluye exactamente: estrategia, arquitectura, diseño, copy, SEO base, analítica, integraciones, revisiones y soporte. También conviene aclarar si la web está pensada solo para verse o también para captar, y si será mantenible y escalable cuando el negocio evolucione. Y pregunta quién es el titular del dominio y del código al terminar el proyecto, y cómo se te entrega el acceso.</p>
 
           <p className="text-sm text-gray-500">
             Ver también: <Link href="/senales-web-necesita-rediseno/" className="text-accent-500 hover:underline">Señales de que tu web necesita un rediseño urgente</Link> · <Link href="/cuando-elegir-seo-vs-google-ads/" className="text-accent-500 hover:underline">SEO o Google Ads: cuándo elegir cada uno</Link>
@@ -155,7 +169,7 @@ export default function CuantoCuestaWebPage() {
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
             <h2 className="text-2xl font-bold mb-3">Valora tu web con enfoque de negocio, no solo por precio</h2>
             <p className="text-primary-200 mb-6">
-              Si quieres saber qué debería incluir una web profesional para ayudarte a captar clientes y qué inversión tendría sentido en tu caso, podemos orientarte sin compromiso.
+              No publicamos una tarifa general de diseño web: el presupuesto se hace a medida tras un diagnóstico gratuito, con el alcance por escrito. Si buscas un punto de partida acotado, consulta la <Link href="/oferta-web-seo-organico/" className="underline">oferta de web profesional vigente</Link>.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contacto/" className="bg-accent-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-accent-600 transition-colors">
