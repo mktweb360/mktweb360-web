@@ -10,11 +10,11 @@ import { autorSchema } from "@/lib/autor";
 
 export const metadata: Metadata = {
   title: "Email marketing para pymes: primeros pasos",
-  description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten. Resultados reales.",
+  description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten, con las reglas de Google y de protección de datos en cuenta.",
   alternates: alternatesFor("/email-marketing-pymes/") ?? { canonical: "https://www.mktweb360.com/email-marketing-pymes/" },
   openGraph: {
     title: "Email Marketing para PYMEs — Primeros Pasos y Estrategia | Mkt Web 360",
-    description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten. Resultados reales.",
+    description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten, con las reglas de Google y de protección de datos en cuenta.",
     url: "https://www.mktweb360.com/email-marketing-pymes/",
     images: [{ url: "https://www.mktweb360.com/og-email-marketing-pymes.jpg", width: 1200, height: 630 }],
   },
@@ -24,11 +24,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Email Marketing para PYMEs — Primeros Pasos y Estrategia | Mkt Web 360",
-  description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten. Resultados reales.",
+  description: "Guía de email marketing para PYMEs. Cómo empezar, qué herramientas usar, cómo construir tu lista y diseñar campañas que convierten, con las reglas de Google y de protección de datos en cuenta.",
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-06-13",
-  dateModified: "2026-06-23",
+  dateModified: "2026-12-15",
   image: "https://www.mktweb360.com/og-email-marketing-pymes.jpg",
   url: "https://www.mktweb360.com/email-marketing-pymes/",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.mktweb360.com/email-marketing-pymes/" },
@@ -44,45 +44,58 @@ export default function Page() {
         <p className="text-sm text-accent-500 font-semibold mb-2">Marketing Digital</p>
         <h1 className="text-4xl font-bold text-primary-600 mb-4 leading-tight">Email marketing para PYMEs: guía de primeros pasos para empezar a vender por email</h1>
         <AuthorByline block />
-        <p className="text-xl text-gray-500 mb-8 leading-relaxed">El email marketing sigue siendo el canal con mayor ROI en marketing digital. Esta guía explica cómo empezar desde cero, qué herramientas usar y cómo diseñar campañas que generen resultados reales.</p>
+        <p className="text-xl text-gray-500 mb-8 leading-relaxed">El correo electrónico es un canal propio, sin intermediarios, y una buena base para vender. Esta guía explica cómo empezar desde cero, qué herramientas usar y cómo diseñar campañas que lleven a una acción concreta.</p>
 
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Por qué el email marketing sigue funcionando en 2025</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">Hay un mito recurrente en el marketing digital: "el email ha muerto". Lo llevan diciendo desde hace 15 años, y cada año el email marketing demuestra lo contrario. El ROI medio del email marketing es de 42€ por cada euro invertido, según datos de la Data & Marketing Association. Ningún otro canal digital se le acerca.</p>
-        <p className="text-gray-700 leading-relaxed mb-4">La razón por la que el email funciona tan bien es estructural: cuando alguien te da su dirección de email, te está dando permiso para comunicarte con él directamente. No hay un algoritmo de red social que decida si tu mensaje llega o no. No hay que pagar por cada impresión. El email llega a la bandeja de entrada del suscriptor, que ha decidido libremente recibir tus comunicaciones.</p>
-        <p className="text-gray-700 leading-relaxed mb-4">Para una PYME, el email marketing tiene además la ventaja de que no requiere grandes presupuestos ni equipos especializados para empezar. Con las herramientas actuales, una persona sola puede gestionar una estrategia de email marketing efectiva con unas pocas horas al mes.</p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Cómo construir tu lista de suscriptores desde cero</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">La lista de suscriptores es el activo más valioso del email marketing. Una lista pequeña pero bien cualificada (personas realmente interesadas en lo que ofreces) vale infinitamente más que una lista grande de contactos genéricos.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Formulario en tu web:</strong> La forma más básica. Coloca un formulario de suscripción en lugares estratégicos de tu web: el header, el footer, después de los artículos del blog y como popup de intención de salida. El texto del formulario debe comunicar claramente qué van a recibir y con qué frecuencia.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong><Link href="/como-crear-landing-page-que-convierte/" className="text-accent-500 hover:underline">Lead magnet</Link>:</strong> Un recurso gratuito (guía, checklist, plantilla, video) que el usuario recibe a cambio de su email. El lead magnet debe ser relevante para tu negocio y valioso para tu cliente potencial. Un electricista podría ofrecer "Checklist de seguridad eléctrica para tu hogar". Una asesoría fiscal podría ofrecer "Guía de deducciones fiscales para autónomos".</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Clientes actuales:</strong> Si ya tienes clientes, pide su permiso explícito para suscribirlos a tu lista. La RGPD requiere consentimiento expreso, así que no importes contactos sin permiso. Pero un email personalizado a tus mejores clientes invitándoles a suscribirse a tu newsletter tiene una tasa de conversión muy alta.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Formulario físico en tu local:</strong> Si tienes establecimiento físico, un tablet con un formulario de suscripción en el mostrador (con un incentivo como un descuento en la próxima compra) puede generar suscriptores locales de alta calidad.</p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Herramientas de email marketing para PYMEs</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">No necesitas una herramienta cara para empezar. Las plataformas de email marketing tienen planes gratuitos suficientes para una PYME en sus primeras etapas.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Mailchimp:</strong> El más conocido. Plan gratuito hasta 500 contactos y 1.000 emails al mes. Fácil de usar, buen editor de templates, automatizaciones básicas incluidas. Suficiente para empezar.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Brevo (antes Sendinblue):</strong> Plan gratuito con contactos ilimitados y hasta 300 emails al día. Muy buena relación calidad-precio en los planes de pago. Incluye SMS marketing y CRM básico.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>MailerLite:</strong> Plan gratuito hasta 1.000 suscriptores. Interfaz muy limpia e intuitiva. Buenas opciones de automatización y landing pages incluidas.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>ActiveCampaign:</strong> La opción más potente para PYMEs en crecimiento. No tiene plan gratuito, pero su CRM integrado y sus automatizaciones avanzadas lo hacen especialmente valioso si quieres conectar el email marketing con el proceso de ventas.</p>
-
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Por qué el email sigue siendo una buena base para una pyme</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">Cuando alguien te da su dirección de correo, te autoriza a escribirle directamente: no depende del algoritmo de una red social ni de pagar por cada impresión. Esa lista es un activo propio, a diferencia de los seguidores, que son de la plataforma. Para una pyme tiene otra ventaja práctica: una persona sola puede mantener un programa de correo útil con pocas horas al mes, siempre que lo apoye en pocas piezas bien pensadas y no en envíos improvisados.</p>
+        <p className="text-gray-700 leading-relaxed mb-4">No existe una cifra de retorno universal que podamos darte: depende del sector, de la calidad de la lista y de lo que envíes. Por eso medimos cada programa con sus propios datos (ver el apartado de métricas) en lugar de prometer un porcentaje.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Cómo construir la lista: con permiso y con un motivo para suscribirse</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">Una lista pequeña de personas realmente interesadas vale más que una grande de contactos fríos. Y en España hay una condición previa: el envío de comunicaciones comerciales por correo exige consentimiento previo (artículo 21 de la LSSI, además del RGPD), con las excepciones que la ley prevé para clientes actuales y productos similares, y con un medio sencillo y gratuito para darse de baja en cada envío. Por eso no se importan contactos «de otro sitio».</p>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-2">
+          <li><strong>Formulario en la web</strong> con una promesa concreta de qué recibirá la persona y con qué frecuencia, la primera capa de información de protección de datos y una casilla de consentimiento para comunicaciones comerciales separada de cualquier otra.</li>
+          <li><strong><Link href="/como-crear-landing-page-que-convierte/" className="text-accent-500 hover:underline">Recurso gratuito</Link></strong> (guía, checklist, plantilla) a cambio del correo, que tenga relación directa con lo que vendes. Si atrae a gente que no es tu cliente ideal, la lista crece pero no vende.</li>
+          <li><strong>Clientes actuales:</strong> invítales a suscribirse y deja registrado cuándo y cómo dieron el permiso.</li>
+          <li><strong>Presencial:</strong> si tienes local, un formulario en el mostrador con la misma información legal y el mismo consentimiento separado.</li>
+        </ul>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Elegir herramienta: criterios, no un ranking</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">Plataformas como Mailchimp, Brevo, MailerLite o ActiveCampaign sirven para empezar. Los límites y precios de sus planes gratuitos y de pago cambian con frecuencia, así que no los fijamos aquí: consulta siempre su web antes de decidir. Estos son los criterios que sí aplicamos:</p>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-2">
+          <li>Que permita <strong>doble confirmación</strong> de la suscripción y gestione las bajas de forma automática.</li>
+          <li>Que te dé <strong>autenticación del dominio</strong> (SPF, DKIM y DMARC) y no te obligue a enviar desde su dominio genérico.</li>
+          <li>Que ofrezca <strong>segmentación y automatizaciones</strong> (bienvenida, seguimiento, reactivación) sin tener que pasar de plan al primer mes.</li>
+          <li>Que el tratamiento de datos encaje con tu política de privacidad: la herramienta es un encargado del tratamiento y debe constar en ella, con su ubicación y garantías.</li>
+          <li>Que puedas <strong>exportar tu lista</strong> cuando quieras. Es tuya.</li>
+        </ul>
         <BlogBanner variant="default" />
 
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Tipos de emails que debe enviar tu empresa</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">Una estrategia de email marketing sólida combina distintos tipos de emails con objetivos diferentes.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Newsletter periódica:</strong> <Link href="/marketing-de-contenidos/" className="text-accent-500 hover:underline">Contenido de valor regular</Link> (semanal, quincenal o mensual). El objetivo es mantener la relación y posicionarte como referente. No vende directamente, pero construye confianza que luego convierte.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Emails de bienvenida:</strong> La secuencia más importante. Los emails enviados en las primeras 24-48 horas después de la suscripción tienen las tasas de apertura más altas. Úsalos para presentarte, establecer expectativas y ofrecer el lead magnet si prometiste uno.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Emails promocionales:</strong> Ofertas, lanzamientos, descuentos. Deben usarse con moderación — si todo es promoción, la lista se desenganchará. La regla general es 80% contenido de valor, 20% contenido comercial.</p>
-        <p className="text-gray-700 leading-relaxed mb-4"><strong>Emails de recuperación:</strong> Para suscriptores inactivos o clientes que han dejado de comprar. Un email personalizado con un incentivo puede reactivar una parte significativa de estos contactos.</p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Cómo escribir asuntos que se abren</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">El asunto del email es lo que determina si el suscriptor abre o ignora tu email. Puedes tener el mejor contenido del mundo, pero si el asunto no genera curiosidad, el email no se abre. La tasa de apertura media en email marketing ronda el 21%, pero con buenos asuntos se puede superar el 35-40%.</p>
-        <p className="text-gray-700 leading-relaxed mb-4">Los elementos que más influyen en la apertura son: la personalización (incluir el nombre del suscriptor en el asunto mejora las aperturas), la especificidad (un asunto concreto funciona mejor que uno vago), la curiosidad (generar una pregunta que solo se responde abriendo el email) y la urgencia genuina (no fabricada).</p>
-        <p className="text-gray-700 leading-relaxed mb-4">Evita palabras que activan los filtros de spam: "GRATIS", "GANA DINERO", "OFERTA EXCLUSIVA" en mayúsculas, exceso de signos de exclamación. Testea siempre dos versiones de asunto (A/B test) con una parte pequeña de tu lista antes de enviar al total.</p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Métricas de email marketing: qué medir y qué optimizar</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">Las métricas principales que debes monitorizar en cada campaña son: tasa de apertura, tasa de clics (CTR), tasa de conversión, tasa de rebote (bounces) y tasa de baja.</p>
-        <p className="text-gray-700 leading-relaxed mb-4">La <strong>tasa de apertura</strong> mide el interés en el asunto y el reconocimiento de tu marca. Si cae consistentemente, revisa la calidad de tu lista y la relevancia de tus asuntos. La <strong>tasa de clics</strong> mide el interés en el contenido del email. Si las aperturas son buenas pero los clics son bajos, el problema está en el cuerpo del email o en el CTA.</p>
-        <p className="text-gray-700 leading-relaxed mb-4">La <strong>tasa de baja</strong> es un indicador de salud de tu lista: si supera el 0,5% consistentemente, estás enviando demasiado, enviando contenido irrelevante o a personas que no recuerdan haberse suscrito. Limpiar la lista regularmente (eliminar suscriptores inactivos) mejora las métricas globales y evita problemas de entregabilidad. Si aún no tienes una estrategia para <Link href="/como-generar-leads-calidad-pyme/" className="text-accent-500 hover:underline">conseguir leads cualificados</Link>, el email marketing solo puede nutrirse correctamente si hay captación de calidad detrás.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Entregabilidad: que el correo llegue a la bandeja de entrada</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">Un correo bien escrito no sirve si acaba en spam. Las <a href="https://support.google.com/mail/answer/81126" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">directrices para remitentes de Gmail</a> piden a todos los remitentes autenticar el dominio con SPF o DKIM y mantener la tasa de spam notificada por debajo del 0,3 % en Postmaster Tools; a quien envía más de 5.000 mensajes diarios a Gmail se le exige además SPF, DKIM y DMARC, y que los correos de marketing incluyan baja con un clic y un enlace de baja visible. Una pyme probablemente no llegue a ese volumen, pero aplicar las mismas reglas es la forma más segura de cuidar la reputación del dominio.</p>
+        <p className="text-gray-700 leading-relaxed mb-4">En la práctica: autenticar el dominio antes del primer envío, empezar con volúmenes bajos y a los contactos más activos y crecer poco a poco (lo que en el sector se llama calentar el dominio), y limpiar regularmente a los contactos que no interactúan.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Qué correos enviar: una secuencia, no un boletín suelto</h2>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-2">
+          <li><strong>Bienvenida:</strong> el primer correo tras suscribirse. Presenta quién eres, confirma qué recibirá la persona y entrega el recurso prometido.</li>
+          <li><strong>Boletín periódico:</strong> <Link href="/marketing-de-contenidos/" className="text-accent-500 hover:underline">contenido útil</Link> con una frecuencia que puedas sostener. Su función es mantener la relación y la confianza.</li>
+          <li><strong>Seguimiento (nurturing):</strong> una serie corta para quien ya mostró interés en un servicio o descargó un recurso, con un siguiente paso claro.</li>
+          <li><strong>Promocionales:</strong> ofertas y lanzamientos, con moderación. Si todo es promoción, la gente se da de baja.</li>
+          <li><strong>Reactivación:</strong> para suscriptores o clientes inactivos. Si no responden tras una o dos tentativas, es mejor retirarlos que seguir enviando.</li>
+        </ul>
+        <p className="text-gray-700 leading-relaxed mb-4">Cada envío debe poder responder a una pregunta: ¿qué hace el lector después de leerlo? Si no hay una acción clara, el correo no está listo.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Asuntos que se abren</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">El asunto decide si abren o ignoran el correo. Funcionan mejor los asuntos concretos que los vagos, los que prometen algo útil sin exagerar y los que reflejan de verdad el contenido: un asunto engañoso sube las aperturas una vez y las bajas y las denuncias después. Evita el estilo de spam (mayúsculas, exceso de exclamaciones, promesas de dinero) y prueba dos versiones sobre una parte pequeña de la lista antes de enviar al resto.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Métricas: qué medir y qué hacer con cada una</h2>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-2">
+          <li><strong>Clics y conversiones:</strong> son las que más importan. Los clics miden el interés real en el contenido y las conversiones, si el correo mueve a la acción de negocio (reserva, compra, solicitud).</li>
+          <li><strong>Aperturas:</strong> úsalas con cautela. Algunos clientes de correo cargan las imágenes por adelantado y pueden inflar este dato, así que sirven para comparar entre tus propios envíos, no como medida absoluta.</li>
+          <li><strong>Bajas y denuncias de spam:</strong> son el termómetro de la salud de la lista. Si suben, estás enviando demasiado, algo poco relevante o a gente que no recuerda haberse suscrito.</li>
+          <li><strong>Rebotes:</strong> los correos que no llegan por dirección inexistente se limpian de inmediato.</li>
+          <li><strong>Ingresos por correo:</strong> la métrica de negocio. Se mide con parámetros UTM en los enlaces y conversiones en GA4.</li>
+        </ul>
+        <p className="text-gray-700 leading-relaxed mb-4">No damos medias de mercado como objetivo: cada lista es distinta y la referencia útil es tu propia evolución mes a mes.</p>
+        <p className="text-gray-700 leading-relaxed mb-4">Si quieres montar la lista, el dominio y las primeras secuencias sin errores legales ni de entregabilidad, cuéntanos tu caso y te proponemos un plan tras un diagnóstico gratuito.</p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">Fuentes</h2>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-1">
+          <li><a href="https://support.google.com/mail/answer/81126" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google: directrices para remitentes de correo (Gmail)</a></li>
+        </ul>
 
         <section className="mw-skin-cta text-white rounded-3xl p-8 mt-12">
           <h2 className="text-2xl font-bold mb-4">¿Necesitas ayuda con tu marketing digital?</h2>
