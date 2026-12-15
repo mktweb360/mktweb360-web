@@ -48,8 +48,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "Local SEO is the most cost-effective strategy for service businesses with a physical presence. This guide explains how it works, what factors determine your position and what you can do to improve it."
-            : "Le SEO local est la stratégie la plus rentable pour les entreprises de services avec une présence physique. Ce guide explique comment ça fonctionne, quels facteurs déterminent votre position et ce que vous pouvez faire pour l'améliorer."}
+            ? "Local SEO is how a business with a physical presence or a defined service area appears when people nearby search for what it does. This guide explains how it works, what Google says determines local results and what you can do to improve your position."
+            : "Le SEO local est ce qui permet à une entreprise avec une présence physique ou une zone d'intervention définie d'apparaître quand des personnes proches recherchent ce qu'elle fait. Ce guide explique son fonctionnement, ce que Google indique sur les résultats locaux et ce que vous pouvez faire pour améliorer votre position."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -59,13 +59,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Local SEO is the set of strategies that optimise your business to appear when people in your geographic area search for services you offer. When someone searches 'plumber near me', 'dentist in [city]' or '[service] [neighbourhood]', Google shows a local pack — a map with 3 business listings — before organic results. Appearing in this pack is the single biggest driver of local leads."
-            : "Le SEO local est l'ensemble des stratégies qui optimisent votre entreprise pour apparaître quand des personnes dans votre zone géographique recherchent des services que vous offrez. Quand quelqu'un cherche 'plombier près de moi', 'dentiste à [ville]' ou '[service] [quartier]', Google affiche un pack local — une carte avec 3 fiches d'entreprises — avant les résultats organiques. Apparaître dans ce pack est le plus grand facteur individuel de leads locaux."}
+            ? "Local SEO is the set of actions that help your business appear when people in your area search for services you offer. For searches such as 'plumber near me' or 'dentist in [city]', Google often shows a map with a few local businesses above the organic results. Appearing there can bring direct calls and visits, though what shows up depends on the search, the place and the searcher."
+            : "Le SEO local est l'ensemble des actions qui aident votre entreprise à apparaître quand des personnes de votre zone recherchent vos services. Pour des recherches comme « plombier près de chez moi » ou « dentiste à [ville] », Google affiche souvent une carte avec quelques entreprises locales au-dessus des résultats organiques. Y apparaître peut générer des appels et des visites directs, mais ce qui s'affiche dépend de la recherche, du lieu et de la personne."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "For service businesses — plumbers, lawyers, accountants, clinics, restaurants, trades — local search is how the majority of new customers find you. Unlike national SEO, local SEO targets people who are actively looking for a service in a specific place, giving it the highest purchase intent of any search traffic type."
-            : "Pour les entreprises de services — plombiers, avocats, comptables, cliniques, restaurants, artisans — la recherche locale est la façon dont la majorité des nouveaux clients vous trouvent. Contrairement au SEO national, le SEO local cible des personnes qui recherchent activement un service dans un endroit spécifique, lui donnant la plus haute intention d'achat de tout type de trafic de recherche."}
+            ? "For service businesses — plumbers, lawyers, accountants, clinics, restaurants, trades — many searches have local intent: the person wants a provider in a specific place and is usually close to contacting one. We do not have a verified figure for how many of your customers come from local search; measure it in your own Google Business Profile and web analytics."
+            : "Pour les entreprises de services — plombiers, avocats, comptables, cliniques, restaurants, artisans — de nombreuses recherches ont une intention locale : la personne cherche un prestataire dans un lieu précis et est souvent proche de le contacter. Nous n'avons pas de chiffre vérifié sur la part de vos clients venant de la recherche locale ; mesurez-la dans votre fiche Google Business Profile et votre analytique web."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -75,13 +75,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Google Business Profile (formerly Google My Business) is the free tool that controls how your business appears in Google Search and Maps. It is the single most important element of local SEO. To optimise it: complete every section (hours, services, description, attributes), add high-quality photos updated regularly, post weekly updates, respond to all reviews within 24 hours, and add your service areas if you work across multiple postcodes."
-            : "Google Business Profile (anciennement Google My Business) est l'outil gratuit qui contrôle comment votre entreprise apparaît dans Google Search et Maps. C'est l'élément unique le plus important du SEO local. Pour l'optimiser : complétez chaque section (horaires, services, description, attributs), ajoutez des photos de haute qualité mises à jour régulièrement, publiez des mises à jour hebdomadaires, répondez à tous les avis dans les 24 heures, et ajoutez vos zones de service si vous travaillez sur plusieurs codes postaux."}
+            ? "Google Business Profile (formerly Google My Business) is the free tool that controls how your business appears in Google Search and Maps, and it is a core piece of local SEO. Complete every section (hours, services, description, attributes), keep the information accurate, add real photos, reply to reviews and add your service areas if you travel to customers. Google states that local results are not for sale: there is no way to pay for a better local ranking."
+            : "Google Business Profile (anciennement Google My Business) est l'outil gratuit qui contrôle l'apparition de votre entreprise dans la recherche Google et Maps, et c'est une pièce centrale du SEO local. Complétez chaque section (horaires, services, description, attributs), gardez les informations exactes, ajoutez de vraies photos, répondez aux avis et indiquez vos zones de service si vous vous déplacez chez les clients. Google précise que les résultats locaux ne s'achètent pas : il n'existe aucun moyen de payer pour un meilleur classement local."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Choose the most specific primary category possible. A 'General Contractor' ranks worse for 'plumber in Madrid' than a business with 'Plumber' as primary category. Add secondary categories for additional services, but your primary category should be the most specific one that accurately describes your main service."
-            : "Choisissez la catégorie principale la plus spécifique possible. Un 'Entrepreneur Général' se classe moins bien pour 'plombier à Paris' qu'une entreprise avec 'Plombier' comme catégorie principale. Ajoutez des catégories secondaires pour les services supplémentaires, mais votre catégorie principale doit être la plus spécifique qui décrit précisément votre service principal."}
+            ? "Choose the primary category that most accurately describes your main service, and use secondary categories for the rest. Categories are part of how Google judges relevance, so a vague or wrong category works against you."
+            : "Choisissez la catégorie principale qui décrit le plus précisément votre service principal et utilisez les catégories secondaires pour le reste. Les catégories participent à l'évaluation de la pertinence par Google : une catégorie vague ou erronée joue contre vous."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -91,13 +91,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Google's local algorithm weighs three main factors: Relevance (does your business match what was searched?), Distance (how close is your business to the searcher or the stated location?), and Prominence (how well-known is your business — signals include reviews, backlinks and website authority). You can directly influence relevance and prominence; distance is fixed by your location."
-            : "L'algorithme local de Google pondère trois facteurs principaux : Pertinence (votre entreprise correspond-elle à ce qui a été recherché ?), Distance (quelle est la proximité de votre entreprise avec le chercheur ou la localisation indiquée ?), et Notoriété (quelle est la réputation de votre entreprise — les signaux incluent les avis, les backlinks et l'autorité du site web). Vous pouvez influencer directement la pertinence et la notoriété ; la distance est fixée par votre localisation."}
+            ? "According to Google's own help page, local results are based mainly on three factors: relevance (how well your profile matches the search), distance (how far you are from the searcher or the stated location) and prominence (how well known your business is, which Google says depends partly on reviews and on links from other websites). Google keeps the details of the ranking confidential. You can work on the completeness of your profile and on your reputation; distance is fixed by your location."
+            : "Selon la page d'aide officielle de Google, les résultats locaux reposent principalement sur trois facteurs : la pertinence (dans quelle mesure votre fiche correspond à la recherche), la distance (éloignement par rapport à la personne ou au lieu indiqué) et la notoriété (à quel point votre entreprise est connue, ce qui dépend en partie des avis et des liens d'autres sites, selon Google). Google garde confidentiels les détails du classement. Vous pouvez travailler la complétude de votre fiche et votre réputation ; la distance est fixée par votre emplacement."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Prominence signals you can improve: Google review count and average rating, responses to reviews, website backlinks from local sources (local news, business associations, directories), NAP consistency (Name, Address, Phone must be identical everywhere), and activity on your Google Business Profile (posts, Q&A responses, new photos)."
-            : "Signaux de notoriété que vous pouvez améliorer : nombre d'avis Google et note moyenne, réponses aux avis, backlinks du site web depuis des sources locales (actualités locales, associations professionnelles, annuaires), cohérence NAP (Nom, Adresse, Téléphone doit être identique partout), et activité sur votre Google Business Profile (posts, réponses Q&R, nouvelles photos)."}
+            ? "What you can reasonably work on: a complete and accurate profile, genuine reviews and replies to them, a clear website with a page per service, and links from relevant local sources such as local media or business associations. Keep your name, address and phone number consistent across your website and profiles — a sensible practice, though Google does not publish how much weight it carries."
+            : "Ce sur quoi vous pouvez raisonnablement travailler : une fiche complète et exacte, de vrais avis et les réponses qui y sont apportées, un site clair avec une page par service, et des liens de sources locales pertinentes comme les médias locaux ou les associations professionnelles. Gardez un nom, une adresse et un téléphone cohérents sur votre site et vos profils — une bonne pratique, bien que Google ne publie pas le poids qu'elle a."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -107,8 +107,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "The most valuable local keywords combine a service with a location: '[service] in [city]', '[service] near [neighbourhood]', '[service] [city] price'. These have lower search volume than national terms but much higher conversion — someone searching 'plumber Seville 24 hours emergency' is about to call someone, not just browse. Optimise your website pages and Google Business Profile for these hyper-specific terms."
-            : "Les mots-clés locaux les plus précieux combinent un service avec une localisation : '[service] à [ville]', '[service] près de [quartier]', '[service] [ville] prix'. Ceux-ci ont un volume de recherche plus faible que les termes nationaux mais une conversion bien plus élevée — quelqu'un qui cherche 'plombier Marseille 24h urgence' va appeler quelqu'un, pas juste naviguer. Optimisez vos pages de site web et votre Google Business Profile pour ces termes très spécifiques."}
+            ? "Local keywords usually combine a service with a place: '[service] in [city]', '[service] near [neighbourhood]'. They have lower volume than generic terms but a clearer intent. Check real demand in Google Search Console and Google Business Profile performance data rather than assuming it, and use these terms naturally on pages that genuinely serve that place."
+            : "Les mots-clés locaux combinent en général un service et un lieu : « [service] à [ville] », « [service] près de [quartier] ». Leur volume est plus faible que celui des termes génériques mais leur intention est plus claire. Vérifiez la demande réelle dans Google Search Console et dans les données de performance de la fiche plutôt que de la supposer, et utilisez ces termes naturellement sur des pages qui servent réellement ce lieu."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -118,13 +118,19 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Citations are mentions of your business name, address and phone number on other websites — directories, review platforms, local media. Google uses citation consistency and volume as a trust signal. Claim and optimise your listings on: Google Business Profile, Bing Places, Apple Maps, Yelp, TripAdvisor (if applicable), your industry's specific directories, and local business associations."
-            : "Les citations sont des mentions de votre nom d'entreprise, adresse et numéro de téléphone sur d'autres sites web — annuaires, plateformes d'avis, médias locaux. Google utilise la cohérence et le volume des citations comme signal de confiance. Revendiquez et optimisez vos fiches sur : Google Business Profile, Bing Places, Apple Maps, Yelp, TripAdvisor (si applicable), les annuaires spécifiques à votre secteur, et les associations professionnelles locales."}
+            ? "Citations are mentions of your business name, address and phone number on other websites such as directories or local media. Google does not say how much they weigh, so treat them as a way to be consistent and findable, not as a ranking formula. Prioritise the profiles your customers actually use (Google Business Profile, Apple Maps, Bing Places, and the directories of your sector), and avoid low-quality directories created only to place links."
+            : "Les citations sont des mentions du nom, de l'adresse et du téléphone de votre entreprise sur d'autres sites, comme des annuaires ou des médias locaux. Google ne dit pas quel poids elles ont : considérez-les comme un moyen d'être cohérent et trouvable, pas comme une formule de classement. Priorisez les profils que vos clients utilisent réellement (Google Business Profile, Apple Maps, Bing Places et les annuaires de votre secteur) et évitez les annuaires de faible qualité créés uniquement pour placer des liens."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Reviews are the most powerful local authority signal. A consistent strategy: ask every happy customer for a review immediately after service completion, respond to every review within 24 hours, and aim for a minimum of 20–30 reviews before investing in other local SEO tactics. Quantity, recency and consistency of responses all contribute to your local ranking."
-            : "Les avis sont le signal d'autorité locale le plus puissant. Une stratégie cohérente : demandez à chaque client satisfait un avis immédiatement après la fin du service, répondez à chaque avis dans les 24 heures, et visez un minimum de 20 à 30 avis avant d'investir dans d'autres tactiques de SEO local. La quantité, la récence et la cohérence des réponses contribuent toutes à votre classement local."}
+            ? "Google lists reviews among the elements of prominence. A sustainable approach: ask satisfied customers for a review once the service is done, never offer incentives for reviews or write them yourself, and reply to every review — positive or negative — in a professional way. There is no minimum number that guarantees results."
+            : "Google cite les avis parmi les éléments de notoriété. Une approche durable : demandez un avis aux clients satisfaits une fois le service terminé, ne proposez jamais de contrepartie pour des avis et n'en rédigez pas vous-même, et répondez à chaque avis — positif ou négatif — de façon professionnelle. Il n'existe pas de nombre minimum qui garantisse des résultats."}
+        </p>
+
+        <p className="text-sm text-gray-500 mb-4">
+          {isEn
+            ? <>Source: <a href="https://support.google.com/business/answer/7091?hl=en" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Business Profile Help: improve your local ranking on Google</a>. Nobody can guarantee a position in the local results.</>
+            : <>Source : <a href="https://support.google.com/business/answer/7091?hl=fr" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Aide Google Business Profile : améliorer votre classement local sur Google</a>. Personne ne peut garantir une position dans les résultats locaux.</>}
         </p>
 
         <BlogBanner variant="seo" lang={lang} />
