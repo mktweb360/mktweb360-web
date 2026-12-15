@@ -90,7 +90,7 @@ export default function SeoLocalPage() {
             SEO local para empresas de servicios: cómo conseguir clientes en tu zona
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Más del 46% de las búsquedas en Google tienen intención local. Si tienes una empresa de servicios y no apareces cuando alguien busca lo que haces en tu zona, estás dejando clientes para la competencia.
+            Una parte muy relevante de las búsquedas en Google tiene intención local. Si tienes una empresa de servicios y no apareces cuando alguien busca lo que haces en tu zona, estás dejando clientes para la competencia.
           </p>
           <Image
             src="/og-seo-local-empresas-servicios.jpg"

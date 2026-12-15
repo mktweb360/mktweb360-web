@@ -324,6 +324,8 @@ export default function Page() {
             </Link>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">Cuando la web esté en orden, el siguiente paso es ganar autoridad fuera de ella: así funciona el <Link href="/link-building-pymes/" className="text-accent-500 hover:underline">link building para pymes</Link>.</p>
+
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes</h2>
           <div className="space-y-3">
             {FAQS.map((faq) => (
