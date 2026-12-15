@@ -3,7 +3,8 @@ import { openGraphIntl } from "@/lib/og";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogBanner } from "@/components/BlogBanner";
 import { RelatedArticles } from "@/components/RelatedArticles";
-import { alternatesFor } from "@/lib/i18n/routes";
+import Link from "next/link";
+import { alternatesFor, langSlug } from "@/lib/i18n/routes";
 import { AuthorByline } from "@/components/AuthorByline";
 import { IntlArticleJsonLd } from "@/components/JsonLd";
 
@@ -53,76 +54,60 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "From SEO to GEO: how online search has changed" : "Du SEO au GEO : comment la recherche en ligne a changé"}
+          {isEn ? 'What GEO is' : "Qu'est-ce que le GEO"}
         </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "For 25 years, SEO meant optimising to appear in Google results. Today, a growing number of users bypass Google entirely and ask ChatGPT, Perplexity or Gemini directly for recommendations. These AI tools generate responses citing specific brands, products and services — and if yours is not mentioned, those potential customers never reach your website."
-            : "Pendant 25 ans, le SEO signifiait optimiser pour apparaître dans les résultats Google. Aujourd'hui, un nombre croissant d'utilisateurs contournent Google entièrement et demandent directement à ChatGPT, Perplexity ou Gemini des recommandations. Ces outils IA génèrent des réponses citant des marques, produits et services spécifiques — et si le vôtre n'est pas mentionné, ces clients potentiels n'atteindront jamais votre site web."}
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? 'GEO (Generative Engine Optimization) is the work of getting a brand, business or expert understood, cited and recommended in the answers given by AI assistants such as ChatGPT, Perplexity, Claude or Gemini, and in summaries generated inside search engines. It resembles SEO at the base and differs in where the result appears: instead of a list of links, a written answer with few cited sources.' : "Le GEO (Generative Engine Optimization) est le travail visant à ce qu'une marque, une entreprise ou un expert soit compris, cité et recommandé dans les réponses des assistants IA comme ChatGPT, Perplexity, Claude ou Gemini, et dans les résumés générés au sein des moteurs de recherche. Il ressemble au SEO sur la base et s'en distingue par l'endroit où apparaît le résultat : au lieu d'une liste de liens, une réponse rédigée citant peu de sources."}
         </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "GEO is the set of strategies that optimises your presence specifically to be cited by these AI models. It combines elements of SEO, content authority, structured data and brand signals to make your business recognisable and citable by AI."
-            : "Le GEO est l'ensemble des stratégies qui optimisent votre présence spécifiquement pour être cité par ces modèles IA. Il combine des éléments de SEO, d'autorité de contenu, de données structurées et de signaux de marque pour rendre votre entreprise reconnaissable et citable par l'IA."}
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>To understand the differences and when each one fits, read our comparison of <Link href={`/${lang}/${langSlug(lang, "geo-vs-seo-differences")}/`} className="text-accent-500 hover:underline">GEO and SEO</Link>.</> : <>Pour comprendre les différences et savoir quand chacun convient, lisez notre comparaison du <Link href={`/${lang}/${langSlug(lang, "geo-vs-seo-differences")}/`} className="text-accent-500 hover:underline">GEO et du SEO</Link>.</>}
         </p>
-
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "How generative search engines work" : "Comment fonctionnent les moteurs de recherche génératifs"}
+          {isEn ? 'What is confirmed and what is not' : "Ce qui est confirmé et ce qui ne l'est pas"}
         </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "AI models like GPT-4, Claude and Gemini are trained on large datasets of web content. When a user asks a question, the model synthesises information from its training data — weighted by authority, recency and relevance signals. Brands cited in high-authority sources, with consistent and accurate information across the web, are more likely to appear in AI responses."
-            : "Les modèles IA comme GPT-4, Claude et Gemini sont entraînés sur de grands ensembles de données de contenu web. Quand un utilisateur pose une question, le modèle synthétise les informations de ses données d'entraînement — pondérées par des signaux d'autorité, de récence et de pertinence. Les marques citées dans des sources de haute autorité, avec des informations cohérentes et précises sur le web, sont plus susceptibles d'apparaître dans les réponses IA."}
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>Two levels must be kept clearly apart. On Google&apos;s side, its <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">guide on optimizing for AI features</a> (updated 2 December 2026) says optimizing for AI Overviews and AI Mode is SEO: the same quality and ranking systems. It does not ask for llms.txt, special markup or splitting content into chunks. On the side of other assistants, the criteria they use to choose or cite sources are not fully public and they change. Anyone who assures you that a specific tactic triggers mentions in ChatGPT or Perplexity is claiming something that cannot be demonstrated from the outside.</> : <>Il faut bien séparer deux niveaux. Du côté de Google, son <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">guide sur l&apos;optimisation pour les fonctions d&apos;IA</a> (mis à jour le 2 décembre 2026) indique qu&apos;optimiser pour les AI Overviews et AI Mode relève du SEO : les mêmes systèmes de qualité et de classement. Il ne demande ni llms.txt, ni balisage spécial, ni découpage du contenu en fragments. Du côté des autres assistants, les critères qu&apos;ils utilisent pour choisir ou citer leurs sources ne sont pas entièrement publics et changent. Quiconque vous assure qu&apos;une tactique précise déclenche des mentions dans ChatGPT ou Perplexity affirme quelque chose qui ne peut se démontrer de l&apos;extérieur.</>}
         </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "Perplexity and Bing Copilot also perform real-time web searches, pulling content from current pages. For these models, technical SEO factors matter more directly — they index and cite pages that rank well, load fast and have clear structured data."
-            : "Perplexity et Bing Copilot effectuent également des recherches web en temps réel, extrayant le contenu des pages actuelles. Pour ces modèles, les facteurs SEO techniques comptent plus directement — ils indexent et citent des pages qui se classent bien, se chargent rapidement et ont des données structurées claires."}
-        </p>
-
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "Differences between SEO and GEO" : "Différences entre SEO et GEO"}
+          {isEn ? 'What can be worked on with solid grounds' : 'Ce qui peut se travailler sur des bases solides'}
         </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "SEO optimises for ranked links in a list. GEO optimises to be cited in a synthesised answer. SEO measures rankings and organic clicks. GEO measures brand mentions in AI responses. SEO focuses on keyword density and backlinks. GEO focuses on factual accuracy, authority signals and entity consistency across the web."
-            : "Le SEO optimise pour les liens classés dans une liste. Le GEO optimise pour être cité dans une réponse synthétisée. Le SEO mesure les classements et les clics organiques. Le GEO mesure les mentions de marque dans les réponses IA. Le SEO se concentre sur la densité de mots-clés et les backlinks. Le GEO se concentre sur la précision factuelle, les signaux d'autorité et la cohérence des entités sur le web."}
-        </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "The good news: the foundations overlap. A website with strong SEO — high authority, quality content, good structured data — is also better positioned for GEO. You do not have to choose between them."
-            : "La bonne nouvelle : les fondations se recoupent. Un site web avec un SEO solide — haute autorité, contenu de qualité, bonnes données structurées — est également mieux positionné pour le GEO. Vous n'avez pas à choisir entre les deux."}
-        </p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "How to optimise your website to appear in AI responses" : "Comment optimiser votre site pour apparaître dans les réponses IA"}
-        </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "Key GEO tactics include: adding advanced JSON-LD structured data (Organization, LocalBusiness, FAQPage), publishing authoritative content that answers specific questions in your sector, creating an llms.txt file that tells AI crawlers what your site is about, ensuring consistent NAP data (Name, Address, Phone) across all directories, and earning citations in high-authority media and industry publications."
-            : "Les tactiques GEO clés incluent : l'ajout de données structurées JSON-LD avancées (Organization, LocalBusiness, FAQPage), la publication de contenu autoritaire qui répond à des questions spécifiques dans votre secteur, la création d'un fichier llms.txt qui dit aux crawlers IA de quoi parle votre site, l'assurance de données NAP cohérentes (Nom, Adresse, Téléphone) dans tous les annuaires, et l'obtention de citations dans des médias de haute autorité et des publications sectorielles."}
-        </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "Also important: claim and optimise your Wikipedia entry if eligible, your Wikidata entity and your Google Knowledge Panel. These structured sources are heavily weighted in AI model training data."
-            : "Également important : revendiquer et optimiser votre entrée Wikipedia si éligible, votre entité Wikidata et votre panneau de connaissances Google. Ces sources structurées sont fortement pondérées dans les données d'entraînement des modèles IA."}
-        </p>
-
-        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "The future of search: SEO + GEO together" : "L'avenir de la recherche : SEO + GEO ensemble"}
-        </h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "Within five years, AI-mediated search will account for a significant share of how people discover businesses. Companies that invest in GEO now will have a head start that compounds over time — just as early SEO investors had a decade-long advantage over late movers."
-            : "Dans cinq ans, la recherche médiée par l'IA représentera une part significative de la façon dont les gens découvrent les entreprises. Les entreprises qui investissent dans le GEO maintenant auront une longueur d'avance qui s'accumule avec le temps — tout comme les premiers investisseurs en SEO avaient un avantage d'une décennie sur les retardataires."}
-        </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          {isEn
-            ? "At Mkt Web 360 we have developed our own GEO protocols integrated into every service — from structured data to content strategy, authority building and AI crawler signals. We help you be visible where your customers are already looking."
-            : "Chez Mkt Web 360, nous avons développé nos propres protocoles GEO intégrés dans chaque service — des données structurées à la stratégie de contenu, en passant par la construction d'autorité et les signaux de crawlers IA. Nous vous aidons à être visible là où vos clients cherchent déjà."}
-        </p>
-
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-2">
+          <li>{isEn ? <><strong>Letting the bots see you.</strong> The robots.txt file controls which search and assistant crawlers can access your site. Blocking them by mistake reduces visibility on that platform.</> : <><strong>Laisser les robots vous voir.</strong> Le fichier robots.txt contrôle quels robots de recherche et d&apos;assistants peuvent accéder à votre site. Les bloquer par erreur réduit la visibilité sur cette plateforme.</>}</li>
+          <li>{isEn ? <><strong>Content in the server HTML.</strong> If prices, services or FAQs are only loaded with JavaScript, some automated readers do not see them.</> : <><strong>Contenu dans le HTML du serveur.</strong> Si les prix, services ou FAQ ne se chargent qu&apos;avec JavaScript, certains lecteurs automatiques ne les voient pas.</>}</li>
+          <li>{isEn ? <><strong>Content that answers precisely.</strong> Pages that answer your customers&apos; real questions directly and verifiably, with data you can back up and no unsourced figures.</> : <><strong>Un contenu qui répond avec précision.</strong> Des pages qui répondent directement et de façon vérifiable aux vraies questions de vos clients, avec des données que vous pouvez étayer et sans chiffres sans source.</>}</li>
+          <li>{isEn ? <><strong>A clear, consistent brand identity:</strong> the same name, services, location and profiles on your site, on Google Business Profile and in reliable directories.</> : <><strong>Une identité de marque claire et cohérente :</strong> mêmes nom, services, lieu et profils sur votre site, sur Google Business Profile et dans des annuaires fiables.</>}</li>
+          <li>{isEn ? <><strong>Real external credibility:</strong> mentions in media and trade publications earned on merit, not by paying for links (see <Link href={`/${lang}/${langSlug(lang, "link-building-for-smes")}/`} className="text-accent-500 hover:underline">link building for SMEs</Link>).</> : <><strong>Une crédibilité externe réelle :</strong> des mentions dans des médias et publications sectorielles obtenues au mérite, pas en payant des liens (voir le <Link href={`/${lang}/${langSlug(lang, "link-building-for-smes")}/`} className="text-accent-500 hover:underline">link building pour PME</Link>).</>}</li>
+          <li>{isEn ? <><strong>Correct structured data,</strong> with the same text the user sees. There is no specific schema for generative AI, but it helps search engines understand the page and obtain rich results.</> : <><strong>Des données structurées correctes,</strong> avec le même texte que voit l&apos;utilisateur. Il n&apos;existe pas de schema spécifique à l&apos;IA générative, mais elles aident les moteurs à comprendre la page et à obtenir des résultats enrichis.</>}</li>
+        </ul>
         <BlogBanner variant="geo" lang={lang} />
+
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
+          {isEn ? 'About llms.txt' : 'À propos de llms.txt'}
+        </h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? 'llms.txt is a file with an orienting description of the site meant for AI systems. Google has said its search engine does not use it. It does not control crawler access or guarantee indexing or citation, so we do not offer it as a results service. Creating it for other services does no harm, but it does not replace the work above.' : "llms.txt est un fichier avec une description indicative du site destinée aux systèmes d'IA. Google a indiqué que son moteur de recherche ne l'utilise pas. Il ne contrôle pas l'accès des robots ni ne garantit l'indexation ou la citation ; nous ne le proposons donc pas comme service de résultat. Le créer pour d'autres services ne fait pas de mal, mais il ne remplace pas le travail ci-dessus."}
+        </p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
+          {isEn ? 'How to check your starting point' : 'Comment vérifier votre point de départ'}
+        </h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? 'A simple first diagnosis is to ask several assistants about your sector and area (“which companies would you recommend for [your service]?”) and note whether you appear, how they describe you and which sources they cite. It is not a scientific measurement: answers vary between queries and between days, so it is worth repeating and saving the results with dates. For your website on Google, look in Search Console at the generative AI performance report, which according to Google lets you review CTR and impression share. Paid monitoring tools also exist; before hiring one, check exactly what it measures and how.' : "Un premier diagnostic simple consiste à demander à plusieurs assistants à propos de votre secteur et de votre zone (« quelles entreprises recommanderiez-vous pour [votre service] ? ») et à noter si vous apparaissez, comment ils vous décrivent et quelles sources ils citent. Ce n'est pas une mesure scientifique : les réponses varient d'une requête à l'autre et d'un jour à l'autre ; il faut donc répéter et conserver les résultats avec leur date. Pour votre site sur Google, consultez dans Search Console le rapport de performance des fonctions d'IA générative, qui permet selon Google de consulter le CTR et la part d'impressions. Il existe aussi des outils de suivi payants ; avant d'en choisir un, vérifiez ce qu'il mesure exactement et comment."}
+        </p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
+          {isEn ? 'An honest limit' : 'Une limite honnête'}
+        </h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? 'Doing this work well improves the base of your visibility, but neither Google nor any assistant guarantees a mention. The reasonable approach is to measure your progress with your own data and not to promise positions or citations.' : "Bien faire ce travail améliore la base de votre visibilité, mais ni Google ni aucun assistant ne garantit une mention. L'approche raisonnable consiste à mesurer votre évolution avec vos propres données et à ne promettre ni positions ni citations."}
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          {isEn ? <>To find out how Google and assistants see you today, ask for a free diagnosis or see <Link href={`/${lang}/${langSlug(lang, "geo-generative-engine-optimization")}/`} className="text-accent-500 hover:underline">our GEO service</Link>.</> : <>Pour savoir comment Google et les assistants vous voient aujourd&apos;hui, demandez un diagnostic gratuit ou consultez <Link href={`/${lang}/${langSlug(lang, "geo-generative-engine-optimization")}/`} className="text-accent-500 hover:underline">notre service GEO</Link>.</>}
+        </p>
+        <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
+          {isEn ? 'Sources' : 'Sources'}
+        </h2>
+        <ul className="list-disc pl-6 text-gray-700 leading-relaxed mb-4 space-y-1">
+          <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Search Central: optimizing your website for generative AI features (2026-12-02)</a></li>
+        </ul>
 
         <section className="mw-skin-cta text-white rounded-3xl p-8 mt-12">
           <h2 className="text-2xl font-bold mb-4">
