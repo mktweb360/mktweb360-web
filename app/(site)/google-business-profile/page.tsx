@@ -78,7 +78,7 @@ export default function GoogleBusinessProfilePage() {
               <span className="text-accent-400">aparece cuando te están buscando</span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              El 46% de las búsquedas en Google tienen intención local. Si tu ficha de Google Business Profile no está optimizada, estás regalando clientes a tu competencia cada día.
+              Muchas búsquedas en Google tienen intención local. Si tu ficha de Google Business Profile no está optimizada, estás regalando clientes a tu competencia cada día.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#contacto" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">
@@ -95,8 +95,8 @@ export default function GoogleBusinessProfilePage() {
       <section className="mw-skin-band py-6 px-4">
         <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-white">
           {[
-            { value: "46%", label: "búsquedas con intención local" },
-            { value: "3x", label: "más visitas con ficha optimizada" },
+            { value: "Local", label: "búsquedas con intención local" },
+            { value: "Ficha", label: "optimizada y siempre actualizada" },
             { value: "Reviews", label: "gestión activa de reseñas" },
             { value: "Maps", label: "posicionamiento en Google Maps" },
           ].map((m) => (
@@ -120,7 +120,7 @@ export default function GoogleBusinessProfilePage() {
             Google Business Profile es completamente gratuito, pero la mayoría de empresas tiene la ficha a medias, sin fotos actualizadas, sin responder reseñas, sin publicaciones y con información incorrecta. Eso penaliza directamente su posición en el mapa y destruye la confianza del cliente antes de que te contacte.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Una ficha bien optimizada y gestionada activamente genera un 3x más de visitas al sitio web, más llamadas directas y más solicitudes de ruta — que son las acciones que más se correlacionan con clientes reales. El ROI de optimizar Google Business Profile es de los más altos de cualquier acción de marketing local.
+            Una ficha bien optimizada y gestionada activamente puede traer más visitas al sitio web, llamadas directas y solicitudes de ruta — acciones ligadas a clientes reales. Los resultados dependen del sector y de la competencia.
           </p>
         </section>
 
@@ -210,7 +210,7 @@ export default function GoogleBusinessProfilePage() {
             {[
               { title: "Visibilidad inmediata", desc: "Aparece en Google Maps y en el Local Pack antes que los resultados orgánicos. Es el escaparate digital más visible para búsquedas locales." },
               { title: "Más llamadas directas", desc: "Los clientes te llaman o solicitan ruta directamente desde la ficha sin necesidad de visitar tu web. Menos fricción, más conversiones." },
-              { title: "Confianza con reseñas", desc: "Un negocio con reseñas positivas y gestionadas activamente convierte hasta 3 veces más que uno sin reseñas o con críticas sin responder." },
+              { title: "Confianza con reseñas", desc: "Un negocio con reseñas positivas y gestionadas activamente suele transmitir más confianza que uno sin reseñas o con críticas sin responder." },
             ].map((c) => (
               <div key={c.title} className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                 <h3 className="font-bold text-primary-600 mb-2">{c.title}</h3>

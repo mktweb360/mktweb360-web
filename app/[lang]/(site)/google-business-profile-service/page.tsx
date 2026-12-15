@@ -89,14 +89,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
 
   const metrics = isEn
     ? [
-        { value: "46%", label: "searches with local intent" },
-        { value: "3x", label: "more visits with optimised profile" },
+        { value: "Local", label: "searches with local intent" },
+        { value: "Profile", label: "optimised and kept up to date" },
         { value: "Reviews", label: "active management" },
         { value: "Maps", label: "Google Maps positioning" },
       ]
     : [
-        { value: "46%", label: "recherches à intention locale" },
-        { value: "3x", label: "plus de visites avec profil optimisé" },
+        { value: "Local", label: "recherches à intention locale" },
+        { value: "Fiche", label: "optimisée et toujours à jour" },
         { value: "Avis", label: "gestion active" },
         { value: "Maps", label: "positionnement Google Maps" },
       ];
@@ -173,12 +173,12 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     ? [
         { title: "Immediate visibility", desc: "Appear on Google Maps and in the Local Pack before organic results. It is the most visible digital showcase for local searches." },
         { title: "More direct calls", desc: "Customers call you or request directions directly from the profile without visiting your website. Less friction, more conversions." },
-        { title: "Trust through reviews", desc: "A business with positive, actively managed reviews converts up to 3 times more than one without reviews or with unanswered criticism." },
+        { title: "Trust through reviews", desc: "A business with positive, actively managed reviews usually inspires more trust than one without reviews or with unanswered criticism." },
       ]
     : [
         { title: "Visibilité immédiate", desc: "Apparaissez sur Google Maps et dans le Local Pack avant les résultats organiques. C'est la vitrine digitale la plus visible pour les recherches locales." },
         { title: "Plus d'appels directs", desc: "Les clients vous appellent ou demandent un itinéraire directement depuis la fiche sans visiter votre site. Moins de friction, plus de conversions." },
-        { title: "Confiance grâce aux avis", desc: "Une entreprise avec des avis positifs gérés activement convertit jusqu'à 3 fois plus qu'une sans avis ou avec des critiques sans réponse." },
+        { title: "Confiance grâce aux avis", desc: "Une entreprise avec des avis positifs gérés activement inspire généralement plus de confiance qu'une entreprise sans avis ou avec des critiques sans réponse." },
       ];
 
   return (
@@ -204,8 +204,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
               {isEn
-                ? "46% of Google searches have local intent. If your Google Business Profile is not optimised, you are giving customers to your competition every single day."
-                : "46% des recherches Google ont une intention locale. Si votre fiche Google Business Profile n'est pas optimisée, vous offrez des clients à votre concurrence chaque jour."}
+                ? "Many Google searches have local intent. If your Google Business Profile is not optimised, you are giving customers to your competition every single day."
+                : "De nombreuses recherches Google ont une intention locale. Si votre fiche Google Business Profile n'est pas optimisée, vous offrez des clients à votre concurrence chaque jour."}
             </p>
             <a
               href={`/${lang}/contact/`}
@@ -250,8 +250,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </p>
           <p className="text-gray-700 leading-relaxed">
             {isEn
-              ? "A well-optimised and actively managed profile generates 3x more website visits, more direct calls and more route requests — which are the actions most correlated with real customers. The ROI of optimising Google Business Profile is among the highest of any local marketing action."
-              : "Une fiche bien optimisée et gérée activement génère 3 fois plus de visites sur le site web, plus d'appels directs et plus de demandes d'itinéraire — ce sont les actions les plus corrélées avec de vrais clients. Le ROI de l'optimisation de Google Business Profile est parmi les plus élevés de toute action de marketing local."}
+              ? "A well-optimised and actively managed profile can bring more website visits, direct calls and route requests — actions closely tied to real customers. Results depend on the sector and the competition."
+              : "Une fiche bien optimisée et gérée activement peut générer plus de visites sur le site web, d'appels directs et de demandes d'itinéraire — des actions liées à de vrais clients. Les résultats dépendent du secteur et de la concurrence."}
           </p>
         </section>
 
