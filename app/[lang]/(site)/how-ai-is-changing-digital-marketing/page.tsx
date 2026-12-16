@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         ? "How AI Is Changing Digital Marketing Forever | Mkt Web 360"
         : "Comment l'IA transforme le marketing digital pour toujours | Mkt Web 360",
       description: isEn
-        ? "AI is no longer a trend in marketing: it is the infrastructure. More than 70% of digital marketing interactions will be influenced by AI in 2026."
-        : "L'IA n'est plus une tendance en marketing : c'est l'infrastructure. Plus de 70 % des interactions de marketing digital seront influencées par l'IA en 2026.",
+        ? "AI is no longer a trend in marketing: it is part of the infrastructure. What changes, what does not and what to do, with Google's official sources."
+        : "L'IA n'est plus une tendance en marketing : elle fait partie de l'infrastructure. Ce qui change, ce qui ne change pas et que faire, avec les sources officielles de Google.",
     },
   };
 }
@@ -49,8 +49,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         ? "What budget should an SME dedicate to AI tools in 2026?"
         : "Quel budget une PME devrait-elle consacrer aux outils d'IA en 2026 ?",
       a: isEn
-        ? "Between £50 and £200 per month for basic tools is sufficient to achieve real productivity advantages. The hidden cost is not the tools but the learning and setup time, which can be 20–40 initial hours."
-        : "Entre 50 et 200 € par mois pour les outils de base est suffisant pour obtenir de vrais avantages de productivité. Le coût caché n'est pas dans les outils mais dans le temps d'apprentissage et de configuration, qui peut représenter 20 à 40 heures initiales.",
+        ? "It depends on the tools and how you use them; many have free or paid plans, and prices change often, so check each provider's website. Start with one or two tools and measure the result. The most underestimated cost is not the licence but the time spent learning and setting up."
+        : "Cela dépend des outils et de l'usage que vous en faites ; beaucoup ont une offre gratuite ou payante et les prix changent souvent : consultez le site de chaque fournisseur. Commencez par un ou deux outils et mesurez le résultat. Le coût le plus sous-estimé n'est pas la licence, mais le temps d'apprentissage et de paramétrage.",
     },
     {
       q: isEn
@@ -65,8 +65,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         ? "Should an SME invest in its own AI or use SaaS tools?"
         : "Une PME devrait-elle investir dans sa propre IA ou utiliser des outils SaaS ?",
       a: isEn
-        ? "For 99% of SMEs, SaaS tools are the answer. Developing proprietary AI requires data, infrastructure and specialised talent that no SME can justify. AI SaaS tools in 2026 offer capabilities that only large corporations had 3 years ago."
-        : "Pour 99 % des PME, les outils SaaS sont la réponse. Développer une IA propriétaire nécessite des données, une infrastructure et des talents spécialisés qu'aucune PME ne peut justifier. Les outils SaaS d'IA en 2026 offrent des capacités que seules les grandes entreprises avaient il y a 3 ans.",
+        ? "For most SMEs, using ready-made tools is usually the sensible option. Building your own AI requires data, infrastructure and specialised staff that are rarely justified in a small company, though there are exceptions depending on the case."
+        : "Pour la plupart des PME, utiliser des outils existants est généralement l'option raisonnable. Développer sa propre IA exige des données, une infrastructure et du personnel spécialisé rarement justifiés dans une petite entreprise, avec des exceptions selon le cas.",
     },
   ];
 
@@ -97,8 +97,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "AI is no longer a trend in marketing: it is the infrastructure. More than 70% of digital marketing interactions will be influenced by AI in 2026. We analyse what changes, what does not change and what you need to do."
-            : "L'IA n'est plus une tendance en marketing : c'est l'infrastructure. Plus de 70 % des interactions de marketing digital seront influencées par l'IA en 2026. Nous analysons ce qui change, ce qui ne change pas et ce que vous devez faire."}
+            ? "AI is no longer a trend in marketing: it is part of the infrastructure. We analyse what changes, what does not change and what you need to do."
+            : "L'IA n'est plus une tendance en marketing : elle fait partie de l'infrastructure. Nous analysons ce qui change, ce qui ne change pas et ce que vous devez faire."}
         </p>
 
         <section className="mb-10">
@@ -117,13 +117,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "According to IEBS, more than 70% of digital marketing interactions will be influenced by AI in 2026. This means AI is no longer a channel or a campaign: it is underneath everything, from the search engine deciding which answer to show to the advertising system optimising your investment."
-              : "Selon IEBS, plus de 70 % des interactions de marketing digital seront influencées par l'IA en 2026. Cela signifie que l'IA n'est plus un canal ni une campagne : elle est en dessous de tout, du moteur de recherche qui décide quelle réponse afficher au système publicitaire qui optimise votre investissement."}
+              ? "AI is no longer a channel or a campaign: it is present in search, in advertising and in the tools used to produce content. Google Search has AI features such as AI Overviews and AI Mode, and since 31 August 2026 Search Console offers every site a generative AI performance report. Advertising systems, for their part, increasingly automate bidding and targeting."
+              : "L'IA n'est plus un canal ni une campagne : elle est présente dans la recherche, la publicité et les outils de production de contenu. La recherche Google propose des fonctions d'IA comme les AI Overviews et le mode IA, et depuis le 31 août 2026 la Search Console offre à tous les sites un rapport de performance d'IA générative. Les systèmes publicitaires, eux, automatisent de plus en plus les enchères et le ciblage."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "The underlying data confirms it through investment: IBM notes that 75% of executives plan to invest in agentic AI. When the infrastructure changes, companies that do not adapt do not compete at a disadvantage — they simply disappear from where their customers are searching."
-              : "Les données sous-jacentes le confirment à travers l'investissement : IBM note que 75 % des dirigeants prévoient d'investir dans l'IA agentique. Lorsque l'infrastructure change, les entreprises qui ne s'adaptent pas ne sont pas en désavantage concurrentiel — elles disparaissent simplement des endroits où leur client cherche."}
+              ? "One caveat: Google's official guide says optimising for these AI features is still, in essence, SEO — useful, original, well-organised content on indexed pages. There is no separate trick. We do not give a figure for how many marketing interactions are influenced by AI because we have not found a reliable, verifiable source for it."
+              : "Une précision : le guide officiel de Google indique qu'optimiser pour ces fonctions d'IA reste, pour l'essentiel, du SEO — un contenu utile, original et bien organisé sur des pages indexées. Il n'y a pas d'astuce à part. Nous ne donnons pas de chiffre sur la part des interactions influencées par l'IA, faute de source fiable et vérifiable."}
           </p>
         </section>
 
@@ -135,8 +135,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "AI excels on three concrete fronts. The first is content production: it multiplies the speed of generating drafts, texts and variations up to tenfold. The second is data analysis, where it processes volumes that no human team could handle manually. The third is personalisation at scale, adapting messages to segments that were previously impossible to serve one-to-one."
-              : "L'IA excelle sur trois fronts concrets. Le premier est la production de contenu : elle multiplie jusqu'à dix fois la vitesse de génération de brouillons, textes et variations. Le deuxième est l'analyse de données, où elle traite des volumes qu'aucune équipe humaine ne pourrait gérer manuellement. Le troisième est la personnalisation à grande échelle, en adaptant les messages à des segments qu'il était auparavant impossible de servir individuellement."}
+              ? "AI is strong on three concrete fronts. The first is content production: it greatly speeds up drafts, texts and variations (always with human review). The second is data analysis, where it processes volumes that no human team could handle manually. The third is personalisation at scale, adapting messages to segments that were previously impossible to serve one-to-one."
+              : "L'IA est efficace sur trois fronts concrets. Le premier est la production de contenu : elle accélère fortement brouillons, textes et variantes (toujours avec relecture humaine). Le deuxième est l'analyse de données, où elle traite des volumes qu'aucune équipe ne pourrait gérer à la main. Le troisième est la personnalisation à grande échelle, en adaptant les messages à des segments impossibles à servir un par un auparavant."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
@@ -191,8 +191,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Preparation does not start by buying tools, but by ordering what you already have. Define which repetitive tasks consume the most time, choose one or two tools to tackle them and set aside the initial 20–40 hours of learning that getting started requires. With a budget of between £50 and £200 per month you already obtain real productivity advantages."
-              : "La préparation ne commence pas par l'achat d'outils, mais par l'organisation de ce que vous avez déjà. Définissez quelles tâches répétitives consomment le plus de temps, choisissez un ou deux outils pour les traiter et réservez les 20 à 40 heures initiales d'apprentissage que la mise en route exige. Avec un budget de 50 à 200 € par mois, vous obtenez déjà de vrais avantages de productivité."}
+              ? "Preparation does not start by buying tools, but by ordering what you already have. Define which repetitive tasks consume the most time, choose one or two tools to tackle them and set aside time for learning and set-up, usually the most underestimated cost. Plans and prices change often: always check each provider's own website before deciding."
+              : "La préparation ne commence pas par l'achat d'outils, mais par la mise en ordre de l'existant. Définissez quelles tâches répétitives prennent le plus de temps, choisissez un ou deux outils pour les traiter et prévoyez du temps d'apprentissage et de paramétrage, souvent le coût le plus sous-estimé. Les offres et les prix changent souvent : consultez toujours le site de chaque fournisseur avant de décider."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
@@ -204,20 +204,26 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-primary-600 mb-4">
             {isEn
-              ? "The window of opportunity that is closing"
-              : "La fenêtre d'opportunité qui se referme"}
+              ? "Starting with judgement, without rushing"
+              : "Commencer avec discernement, sans précipitation"}
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Right now there is an advantage for those who move early: most SMEs have not yet seriously integrated AI into their marketing. That window will not last. As SaaS tools put within reach of anyone capabilities that three years ago only large corporations had, the advantage of being early fades."
-              : "En ce moment, il y a un avantage pour ceux qui bougent tôt : la plupart des PME n'ont pas encore intégré l'IA sérieusement dans leur marketing. Cette fenêtre ne durera pas. À mesure que les outils SaaS mettent à la portée de tous des capacités que seules les grandes entreprises avaient il y a trois ans, l'avantage d'être précoce se dilue."}
+              ? "There is no need to chase every novelty. AI tools are increasingly accessible, so the advantage is not in owning the tool but in knowing what you use it for, how you review what it produces and how you connect it to your commercial strategy."
+              : "Inutile de courir après chaque nouveauté. Les outils d'IA sont de plus en plus accessibles : l'avantage n'est pas de posséder l'outil, mais de savoir à quoi il sert, comment vous relisez ce qu'il produit et comment vous le reliez à votre stratégie commerciale."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "The cost of waiting is not just technological, it is competitive. Those who build their AI marketing capability now start with years of experience when this becomes everyone's standard."
-              : "Le coût de l'attente n'est pas seulement technologique, il est concurrentiel. Ceux qui construisent maintenant leur capacité de marketing avec l'IA partent avec des années d'avance quand cela deviendra le standard de tous."}
+              ? "A good starting point is to test one specific task for a month, measure whether it saves time or improves a result, and only then expand. What is not measured cannot be defended."
+              : "Un bon point de départ est de tester une tâche précise pendant un mois, de mesurer si elle fait gagner du temps ou améliore un résultat, puis d'étendre. Ce qui n'est pas mesuré ne peut pas être défendu."}
           </p>
         </section>
+
+        <p className="text-sm text-gray-500 mb-6">
+          {isEn
+            ? <>Sources: <a href="https://developers.google.com/search/docs/appearance/ai-features" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Search Central: AI features and your website</a> · <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Search Central: AI optimization guide</a> · <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Generative AI performance reports in Search Console</a>.</>
+            : <>Sources : <a href="https://developers.google.com/search/docs/appearance/ai-features" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Search Central : fonctions d&apos;IA et votre site</a> · <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Google Search Central : guide d&apos;optimisation pour l&apos;IA</a> · <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Rapports de performance d&apos;IA générative dans la Search Console</a>.</>}
+        </p>
 
         <div className="mw-skin-cta text-white rounded-3xl p-8 mb-10 text-center">
           <h2 className="text-2xl font-bold mb-3">
@@ -227,8 +233,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-primary-200 mb-6">
             {isEn
-              ? "At Mkt Web 360 we help SMEs and freelancers integrate AI into their digital strategy with sound judgement, taking advantage of the window of opportunity before it closes."
-              : "Chez Mkt Web 360, nous aidons les PME et les indépendants à intégrer l'IA dans leur stratégie digitale avec discernement, en profitant de la fenêtre d'opportunité avant qu'elle ne se referme."}
+              ? "At Mkt Web 360 we help SMEs and freelancers integrate AI into their digital strategy with sound judgement, starting with what genuinely adds value to their business."
+              : "Chez Mkt Web 360, nous aidons les PME et indépendants à intégrer l'IA dans leur stratégie digitale avec discernement, en commençant par ce qui apporte vraiment de la valeur à leur activité."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
