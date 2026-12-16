@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         ? "SEO for Clinics and Healthcare Centres: How to Attract Patients on Google | Mkt Web 360"
         : "SEO pour les cliniques et centres de santé : comment attirer des patients sur Google | Mkt Web 360",
       description: isEn
-        ? "74% of patients search Google before calling a clinic. Specific SEO for dental clinics, physiotherapy and healthcare centres."
-        : "74 % des patients cherchent sur Google avant d'appeler une clinique. SEO spécifique pour les cliniques dentaires, la kinésithérapie et les centres de santé.",
+        ? "How patients find a clinic on Google, why the Business Profile matters and what changes in health SEO. For dental, physiotherapy and healthcare centres."
+        : "Comment les patients trouvent une clinique sur Google, pourquoi la fiche Business Profile compte et ce qui change en SEO médical. Pour cliniques dentaires, kinésithérapie et centres de santé.",
     },
   };
 }
@@ -49,24 +49,24 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         ? "How long does it take for a clinic to notice results with SEO?"
         : "Combien de temps faut-il à une clinique pour voir des résultats avec le SEO ?",
       a: isEn
-        ? "With a well-optimised Google Business Profile, local impact is usually visible in 4 to 8 weeks. Organic web ranking for competitive searches takes longer, normally between 4 and 8 months, depending on competition in the area and the initial state."
-        : "Avec une fiche Google Business Profile bien optimisée, l'impact local est généralement visible en 4 à 8 semaines. Le positionnement organique du site pour des recherches concurrentielles prend plus de temps, normalement entre 4 et 8 mois, selon la concurrence dans la zone et l'état initial.",
+        ? "As a reference, not a guarantee: the first effects on a well-optimised Google Business Profile are usually seen in 1 to 2 months, while organic web ranking takes longer (first results at 3 to 6 months and consolidation at 6 to 12), depending on local competition and the starting point. Nobody can promise a position: Google states there is no way to pay for a better local ranking."
+        : "À titre indicatif, sans garantie : les premiers effets sur une fiche Google Business Profile bien optimisée se voient généralement en 1 à 2 mois, tandis que le positionnement organique du site demande plus de temps (premiers résultats à 3-6 mois et consolidation à 6-12), selon la concurrence locale et le point de départ. Personne ne peut promettre une position : Google indique qu'il n'existe aucun moyen de payer pour un meilleur classement local.",
     },
     {
       q: isEn
         ? "Is Google Business Profile essential for a clinic?"
         : "Google Business Profile est-il indispensable pour une clinique ?",
       a: isEn
-        ? "Yes. Around 80% of patients choose between clinics in the Local Pack (the block of three listings with a map) before reaching organic results. Without an optimised profile with reviews, photos, services and hours, a clinic is practically invisible in local search."
-        : "Oui. Environ 80 % des patients choisissent entre les cliniques du Local Pack (le bloc de trois fiches avec carte) avant d'atteindre les résultats organiques. Sans une fiche optimisée avec des avis, photos, services et horaires, une clinique est pratiquement invisible pour la recherche locale.",
+        ? "In practice, yes. For searches with local intent Google shows a block of listings with a map (the Local Pack) above the usual organic results, and that block is fed by Business Profiles. Google says local results depend mainly on relevance, distance and prominence. Without a complete profile (categories, services, photos, opening hours and reviews) a clinic has far fewer chances of appearing there."
+        : "Dans la pratique, oui. Pour les recherches à intention locale, Google affiche un bloc de fiches avec carte (le Local Pack) au-dessus des résultats organiques habituels, et ce bloc s'alimente des fiches Business Profile. Google indique que les résultats locaux dépendent surtout de la pertinence, de la distance et de la notoriété. Sans une fiche complète (catégories, services, photos, horaires et avis), une clinique a beaucoup moins de chances d'y apparaître.",
     },
     {
       q: isEn
         ? "Do reviews influence a clinic's ranking?"
         : "Les avis influencent-ils le positionnement d'une clinique ?",
       a: isEn
-        ? "Very much so. They are a top-tier local ranking factor and, moreover, the main trust driver before the first call. A consistent flow of real, well-managed and responded-to reviews improves both visibility and conversion."
-        : "Énormément. Ce sont un facteur de classement local de premier ordre et, de plus, le principal moteur de confiance avant le premier appel. Un flux constant d'avis réels, bien gérés et auxquels on répond, améliore à la fois la visibilité et la conversion.",
+        ? "They help. Google itself says that more reviews and positive ratings can help a business's local ranking, and for a patient they are a trust signal before the first call. The sensible approach is a steady flow of real reviews that you reply to, never bought or incentivised ones. We cannot promise a specific effect on ranking or on bookings."
+        : "Ils aident. Google indique lui-même que davantage d'avis et de bonnes notes peuvent aider le classement local d'une entreprise, et pour un patient ils sont un signal de confiance avant le premier appel. La bonne approche est un flux régulier d'avis réels auxquels on répond, jamais achetés ni rémunérés. Nous ne pouvons pas promettre un effet précis sur le classement ni sur les rendez-vous.",
     },
     {
       q: isEn
@@ -105,15 +105,15 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "74% of patients search Google before calling a clinic. If your centre does not appear when someone searches for your speciality in your area, that patient ends up at the practice next door. Healthcare SEO has its own rules, and it is worth knowing them."
-            : "74 % des patients cherchent sur Google avant d'appeler une clinique. Si votre centre n'apparaît pas quand quelqu'un cherche votre spécialité dans votre zone, ce patient finit dans le cabinet d'à côté. Le SEO médical a ses propres règles, et il vaut la peine de les connaître."}
+            ? "Many patients look a clinic up on Google before calling. If your centre does not appear when someone searches for your speciality in your area, that person may end up at the practice next door. Healthcare SEO has its own rules, and it is worth knowing them."
+            : "Beaucoup de patients cherchent une clinique sur Google avant d'appeler. Si votre centre n'apparaît pas quand quelqu'un cherche votre spécialité dans votre zone, cette personne peut finir dans le cabinet d'à côté. Le SEO médical a ses propres règles, et il vaut la peine de les connaître."}
         </p>
 
         <section className="mb-10">
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Attracting patients no longer depends on word of mouth or a sign on the facade. According to RankTop (2026), 74% of patients consult Google before deciding which clinic to call. And most do not go beyond the first results. For a dental clinic, a physiotherapy centre or a psychology practice, being visible at that moment determines much of the month's appointments diary."
-              : "Attirer des patients ne dépend plus du bouche-à-oreille ni de l'enseigne en facade. Selon RankTop (2026), 74 % des patients consultent Google avant de décider quelle clinique appeler. Et la plupart ne dépassent pas les premiers résultats. Pour une clinique dentaire, un centre de kinésithérapie ou un cabinet de psychologie, être visible à ce moment décide d'une bonne partie de l'agenda du mois."}
+              ? "Attracting patients no longer depends only on word of mouth or a sign on the facade: many people check a clinic online before deciding whether to call. We do not quote a percentage here because the figures circulating come from sector blogs we cannot verify. What does not need a statistic is the logic: for a dental clinic, a physiotherapy centre or a psychology practice, being visible at the moment the patient searches can make a difference to the appointments diary."
+              : "Attirer des patients ne dépend plus seulement du bouche-à-oreille ni de l'enseigne en façade : beaucoup de personnes se renseignent en ligne sur une clinique avant de décider d'appeler. Nous ne citons pas de pourcentage ici, car les chiffres qui circulent viennent de blogs sectoriels que nous ne pouvons pas vérifier. Ce qui n'a pas besoin de statistique, c'est la logique : pour une clinique dentaire, un centre de kinésithérapie ou un cabinet de psychologie, être visible au moment où le patient cherche peut faire la différence dans l'agenda."}
           </p>
         </section>
 
@@ -125,8 +125,20 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Health is, for Google, a YMYL sector — Your Money or Your Life: content that can affect a person's wellbeing or important decisions. In these topics the search engine raises the bar and demands more E-E-A-T signals (experience, expertise, authority and trustworthiness). A clinic does not just compete for keywords: it competes to demonstrate that it is a trusted medical source. This means team information, qualifications, clear specialities and rigorous content."
-              : "La santé est, pour Google, un secteur YMYL — Your Money or Your Life : des contenus qui peuvent affecter le bien-être d'une personne ou ses décisions importantes. Dans ces thématiques, le moteur de recherche élève la barre et exige plus de signaux E-E-A-T (expérience, expertise, autorité et fiabilité). Une clinique ne rivalise pas seulement pour des mots-clés : elle rivalise pour démontrer qu'elle est une source médicale de confiance. Cela signifie des informations sur l'équipe, les qualifications, des spécialités claires et un contenu rigoureux."}
+              ? "Health is, for Google, a YMYL sector — Your Money or Your Life: content that can affect a person's wellbeing or important decisions. Google says its systems give even more weight to content with strong E-E-A-T (experience, expertise, authoritativeness and trust) on these topics, and that of those aspects trust is the most important. E-E-A-T is not a specific ranking factor in itself, but it guides what good content looks like. A clinic does not just compete for keywords: it has to show it is a trustworthy medical source. In practice that means information about the team and its qualifications, clearly defined specialities and accurate content that matches established medical consensus."
+              : "La santé est, pour Google, un secteur YMYL — Your Money or Your Life : des contenus qui peuvent affecter le bien-être d'une personne ou ses décisions importantes. Google indique que ses systèmes accordent encore plus de poids aux contenus qui présentent un E-E-A-T solide (expérience, expertise, autorité et confiance) sur ces thématiques, et que parmi ces aspects la confiance est le plus important. L'E-E-A-T n'est pas en soi un facteur de classement précis, mais il guide ce qu'est un bon contenu. Une clinique ne rivalise pas seulement pour des mots-clés : elle doit montrer qu'elle est une source médicale digne de confiance. Concrètement : des informations sur l'équipe et ses qualifications, des spécialités clairement définies et un contenu exact, conforme au consensus médical établi."}
+          </p>
+          <p className="text-sm text-gray-500">
+            {isEn ? "Source: " : "Source : "}
+            <a
+              href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent-500 hover:underline"
+            >
+              Google Search Central
+            </a>
+            {isEn ? ", creating helpful, reliable, people-first content." : ", créer du contenu utile, fiable et centré sur les personnes."}
           </p>
         </section>
 
@@ -151,8 +163,20 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "For a clinic, the Google profile is even more important than the website. According to Updent (2026), around 80% of patients choose between clinics in the Local Pack — the block of three listings with a map — before reaching organic results. That is why optimising your Google Business Profile with correct categories, services, real photos, opening hours and a consistent flow of reviews is the most profitable patient acquisition lever a healthcare centre has."
-              : "Pour une clinique, la fiche Google est encore plus importante que le site web. Selon Updent (2026), environ 80 % des patients choisissent entre les cliniques du Local Pack — le bloc de trois fiches avec carte — avant d'atteindre les résultats organiques. C'est pourquoi optimiser votre fiche Google Business Profile avec les bonnes catégories, services, photos réelles, horaires et un flux constant d'avis est le levier d'acquisition de patients le plus rentable qu'un centre de santé possède."}
+              ? "For local searches the Google profile often weighs as much as the website, because the block of listings with a map (the Local Pack) appears before the organic results. Google says local results are mainly based on relevance (how well the profile matches the search), distance and prominence (how well known the business is, including links and reviews), and that it is not possible to pay for a better local ranking. That is why it is worth looking after the profile: correct categories and services, real photos, accurate opening hours and a steady flow of genuine reviews."
+              : "Pour les recherches locales, la fiche Google pèse souvent autant que le site web, car le bloc de fiches avec carte (le Local Pack) apparaît avant les résultats organiques. Google indique que les résultats locaux reposent surtout sur la pertinence (à quel point la fiche correspond à la recherche), la distance et la notoriété (à quel point l'entreprise est connue, y compris via les liens et les avis), et qu'il est impossible de payer pour un meilleur classement local. C'est pourquoi il vaut la peine de soigner la fiche : bonnes catégories et services, photos réelles, horaires exacts et un flux régulier d'avis authentiques."}
+          </p>
+          <p className="text-sm text-gray-500">
+            {isEn ? "Source: " : "Source : "}
+            <a
+              href="https://support.google.com/business/answer/7091?hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent-500 hover:underline"
+            >
+              Google Business Profile Help
+            </a>
+            {isEn ? ", how to improve your local ranking." : ", comment améliorer votre classement local."}
           </p>
         </section>
 
@@ -213,8 +237,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "The good news for clinics is that the local part delivers results quickly. A well-optimised Google Business Profile typically has a visible impact in 4 to 8 weeks. Organic web ranking for competitive terms is slower — 4 to 8 months — but more stable and defensible over time. By combining both, a clinic can start attracting patients from the first month while building a solid foundation in the medium term."
-              : "La bonne nouvelle pour les cliniques est que la partie locale donne des résultats rapidement. Une fiche Google Business Profile bien optimisée a généralement un impact visible en 4 à 8 semaines. Le positionnement organique du site pour des termes compétitifs est plus lent — de 4 à 8 mois — mais plus stable et défendable dans le temps. En combinant les deux, une clinique peut commencer à attirer des patients dès le premier mois tout en construisant une base solide à moyen terme."}
+              ? "The local part usually moves first. As a reference, not a guarantee, the first effects of a well-optimised Google Business Profile tend to be seen in 1 to 2 months. Organic web ranking is slower: first results at 3 to 6 months and consolidation at 6 to 12, depending on local competition and the starting point. Working on both in parallel lets a clinic build visibility in the short term and a solid base for the medium term. We do not promise positions or a number of appointments."
+              : "La partie locale bouge généralement en premier. À titre indicatif, sans garantie, les premiers effets d'une fiche Google Business Profile bien optimisée se voient en 1 à 2 mois. Le positionnement organique du site est plus lent : premiers résultats à 3-6 mois et consolidation à 6-12, selon la concurrence locale et le point de départ. Travailler les deux en parallèle permet de gagner en visibilité à court terme et de construire une base solide à moyen terme. Nous ne promettons ni positions ni nombre de rendez-vous."}
           </p>
         </section>
 

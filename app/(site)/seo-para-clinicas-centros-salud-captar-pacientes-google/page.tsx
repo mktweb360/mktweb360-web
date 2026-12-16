@@ -30,7 +30,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-06-26",
-  dateModified: "2026-06-26",
+  dateModified: "2026-12-16",
   url: "https://www.mktweb360.com/seo-para-clinicas-centros-salud-captar-pacientes-google/",
   mainEntityOfPage: "https://www.mktweb360.com/seo-para-clinicas-centros-salud-captar-pacientes-google/",
   inLanguage: "es-ES",
@@ -40,19 +40,19 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Por qué el SEO de una clínica es diferente al de otros negocios?",
-    a: "Porque la salud es un sector YMYL (Your Money or Your Life) para Google: las decisiones afectan al bienestar de las personas, así que el buscador exige más señales de autoridad y fiabilidad (E-E-A-T). Una clínica debe demostrar experiencia, especialización médica y confianza de forma más explícita que un negocio convencional.",
+    a: "Porque la salud es un sector YMYL (Your Money or Your Life) para Google: las decisiones afectan al bienestar de las personas, así que sus sistemas dan aún más peso al contenido con E-E-A-T sólido (experiencia, pericia, autoridad y confianza). Una clínica debe demostrar experiencia, especialización médica y confianza de forma más explícita que un negocio convencional.",
   },
   {
     q: "¿Cuánto tarda una clínica en notar resultados con SEO?",
-    a: "Con una ficha de Google Business Profile bien optimizada, el impacto local suele verse en 1 a 2 meses. El posicionamiento orgánico de la web para búsquedas competitivas requiere más tiempo, normalmente entre 3 y 6 meses para los primeros resultados, según la competencia de la zona y el estado inicial.",
+    a: "Como referencia, no como garantía: los primeros efectos de una ficha de Google Business Profile bien optimizada suelen verse en 1 a 2 meses. El posicionamiento orgánico de la web requiere más tiempo (primeros resultados a los 3-6 meses y consolidación a los 6-12), según la competencia de la zona y el punto de partida. Nadie puede prometer una posición: Google indica que no se puede pagar por un mejor posicionamiento local.",
   },
   {
     q: "¿Es imprescindible Google Business Profile para una clínica?",
-    a: "Sí. Cerca del 80% de los pacientes elige entre las clínicas del Local Pack (el bloque de tres fichas con mapa) antes de llegar a los resultados orgánicos. Sin una ficha optimizada con reseñas, fotos, servicios y horarios, una clínica es prácticamente invisible para la búsqueda local.",
+    a: "En la práctica, sí. En las búsquedas con intención local Google muestra un bloque de fichas con mapa (el Local Pack) por encima de los resultados orgánicos habituales, y ese bloque se alimenta de las fichas de Google Business Profile. Google indica que los resultados locales dependen sobre todo de la relevancia, la distancia y la prominencia. Sin una ficha completa (categorías, servicios, fotos, horarios y reseñas), una clínica tiene muchas menos opciones de aparecer ahí.",
   },
   {
     q: "¿Las reseñas influyen en el posicionamiento de una clínica?",
-    a: "Mucho. Son un factor de ranking local de primer orden y, además, el principal motor de confianza antes de la primera llamada. Un flujo constante de reseñas reales, bien gestionadas y respondidas, mejora tanto la visibilidad como la conversión.",
+    a: "Ayudan. Google indica que más reseñas y valoraciones positivas pueden ayudar al posicionamiento local de un negocio, y para el paciente son una señal de confianza antes de la primera llamada. Lo sensato es un flujo constante de reseñas reales que se responden, nunca compradas ni incentivadas. No podemos prometer un efecto concreto en el posicionamiento ni en las citas.",
   },
   {
     q: "¿Sirve tener blog en la web de una clínica?",
@@ -89,7 +89,7 @@ export default function SeoClinicasPage() {
             SEO para clínicas y centros de salud: cómo captar pacientes en Google
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El 74% de los pacientes busca en Google antes de llamar a una clínica. Si tu centro no aparece cuando alguien busca tu especialidad en tu zona, ese paciente acaba en la consulta de al lado. El SEO sanitario tiene reglas propias, y conviene conocerlas.
+            Muchos pacientes buscan una clínica en Google antes de llamar. Si tu centro no aparece cuando alguien busca tu especialidad en tu zona, esa persona puede acabar en la consulta de al lado. El SEO sanitario tiene reglas propias, y conviene conocerlas.
           </p>
           <Image
             src="/og-seo-clinicas-centros-salud-captar-pacientes.jpg"
@@ -103,17 +103,17 @@ export default function SeoClinicasPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Captar pacientes ya no depende del boca a boca ni del cartel en la fachada. Según RankTop (2026), el 74% de los pacientes consulta Google antes de decidir a qué clínica llama. Y la mayoría no pasa de los primeros resultados. Para una clínica dental, un centro de fisioterapia o una consulta de psicología, ser visible en ese momento decide buena parte de la agenda del mes.
+            Captar pacientes ya no depende solo del boca a boca ni del cartel en la fachada: mucha gente consulta una clínica en internet antes de decidir si llama. No ponemos aquí un porcentaje porque las cifras que circulan proceden de blogs del sector que no podemos verificar. Lo que no necesita estadística es la lógica: para una clínica dental, un centro de fisioterapia o una consulta de psicología, ser visible en el momento en que el paciente busca puede marcar la diferencia en la agenda.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué el SEO de clínicas es diferente</h2>
-          <p>La salud es, para Google, un sector YMYL —Your Money or Your Life—: contenidos que pueden afectar al bienestar o las decisiones importantes de una persona. En estas temáticas el buscador eleva el listón y exige más señales de E-E-A-T (experiencia, pericia, autoridad y fiabilidad). Una clínica no compite solo por palabras clave: compite por demostrar que es una fuente médica de confianza. Eso significa información del equipo, titulaciones, especialidades claras y contenido con rigor.</p>
+          <p>La salud es, para Google, un sector YMYL —Your Money or Your Life—: contenidos que pueden afectar al bienestar o las decisiones importantes de una persona. Google indica que sus sistemas dan aún más peso al contenido con E-E-A-T sólido (experiencia, pericia, autoridad y confianza) en estas temáticas, y que de todos esos aspectos la confianza es el más importante. El E-E-A-T no es un factor de ranking concreto en sí mismo, pero orienta qué es un buen contenido. Una clínica no compite solo por palabras clave: tiene que demostrar que es una fuente médica fiable. En la práctica, información del equipo y sus titulaciones, especialidades bien definidas y contenido exacto y acorde con el consenso médico establecido. Fuente: <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Google Search Central, contenido útil, fiable y centrado en las personas</a>.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">La triple intención del paciente</h2>
-          <p>Quien busca salud en Google no siempre busca lo mismo. Hay una intención informativa ("por qué duele la mandíbula al masticar"), una local ("dentista cerca de mí abierto hoy") y una transaccional ("pedir cita implante dental Toledo"). Una estrategia de SEO sanitario eficaz cubre las tres: contenido que resuelve dudas, presencia local que capta proximidad y páginas de servicio que convierten la búsqueda en cita. Atender solo una de ellas deja pacientes por el camino.</p>
+          <p>Quien busca salud en Google no siempre busca lo mismo. Hay una intención informativa («por qué duele la mandíbula al masticar»), una local («dentista cerca de mí abierto hoy») y una transaccional («pedir cita implante dental [ciudad]»). Una estrategia de SEO sanitario eficaz cubre las tres: contenido que resuelve dudas, presencia local que capta proximidad y páginas de servicio que convierten la búsqueda en cita. Atender solo una de ellas deja pacientes por el camino.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Google Business Profile: el activo principal</h2>
-          <p>Para una clínica, la ficha de Google es más importante incluso que la web. Según Updent (2026), cerca del 80% de los pacientes elige entre las clínicas del Local Pack —el bloque de tres fichas con mapa— antes de llegar a los resultados orgánicos. Por eso, optimizar tu <Link href="/google-business-profile/" className="text-accent-500 hover:underline">ficha de Google Business Profile</Link> con categorías correctas, servicios, fotos reales, horarios y un flujo constante de reseñas es la palanca de captación más rentable que tiene un centro de salud.</p>
+          <p>En las búsquedas locales la ficha de Google suele pesar tanto como la web, porque el bloque de fichas con mapa (el Local Pack) aparece antes que los resultados orgánicos. Google indica que los resultados locales se basan sobre todo en la relevancia (cuánto encaja la ficha con la búsqueda), la distancia y la prominencia (lo conocido que es el negocio, incluidos enlaces y reseñas), y que no se puede pagar por un mejor posicionamiento local. Por eso merece la pena cuidar tu <Link href="/google-business-profile/" className="text-accent-500 hover:underline">ficha de Google Business Profile</Link>: categorías y servicios correctos, fotos reales, horarios exactos y un flujo constante de reseñas genuinas. Fuente: <a href="https://support.google.com/business/answer/7091?hl=es" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Ayuda de Google Business Profile</a>.</p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
             <p className="font-semibold text-primary-700 mb-2">¿Tu clínica aparece cuando buscan tu especialidad en tu zona?</p>
@@ -124,7 +124,7 @@ export default function SeoClinicasPage() {
           </div>
 
           <h2 className="text-2xl font-bold text-primary-600">Las búsquedas que generan pacientes reales</h2>
-          <p>No todas las visitas valen lo mismo. Las búsquedas con intención local y transaccional —"clínica dental [ciudad]", "urgencias fisioterapia [barrio]", "primera consulta psicología [zona]"— son las que llenan la agenda. El trabajo consiste en identificar esas consultas para cada especialidad y zona, y construir páginas que respondan a ellas con claridad: qué ofreces, para quién, con qué garantías y cómo pedir cita. Una clínica con varias especialidades necesita una página por servicio, no una sola página genérica.</p>
+          <p>No todas las visitas valen lo mismo. Las búsquedas con intención local y transaccional —«clínica dental [ciudad]», «urgencias fisioterapia [barrio]», «primera consulta psicología [zona]»— son las que llenan la agenda. El trabajo consiste en identificar esas consultas para cada especialidad y zona, y construir páginas que respondan a ellas con claridad: qué ofreces, para quién, con qué garantías y cómo pedir cita. Una clínica con varias especialidades necesita una página por servicio, no una sola página genérica.</p>
 
           <BlogBanner variant="seogeogbp" />
 
@@ -132,7 +132,7 @@ export default function SeoClinicasPage() {
           <p>El blog médico mal entendido resta en lugar de sumar. Los errores más comunes: copiar contenido genérico de otras webs (Google penaliza la falta de originalidad, más aún en salud), publicar sin criterio profesional, o redactar para el buscador y no para el paciente. Un buen contenido sanitario responde a una duda real con rigor, transmite confianza y enlaza de forma natural hacia el servicio correspondiente. Calidad y autoridad por encima de cantidad.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Cuánto tarda en notarse</h2>
-          <p>La buena noticia para las clínicas es que la parte local da resultados rápido. Una ficha de Google Business Profile bien optimizada suele tener impacto visible en 1 a 2 meses. El posicionamiento orgánico de la web para términos competitivos es más lento —primeros resultados entre 3 y 6 meses— pero más estable y defendible en el tiempo. Combinando ambos, una clínica puede empezar a captar pacientes desde el primer mes mientras construye una base sólida a medio plazo.</p>
+          <p>La parte local suele moverse primero. Como referencia, no como garantía, los primeros efectos de una ficha de Google Business Profile bien optimizada suelen verse en 1 a 2 meses. El posicionamiento orgánico de la web es más lento: primeros resultados entre 3 y 6 meses y consolidación entre 6 y 12, según la competencia de la zona y el punto de partida. Trabajar ambos en paralelo permite ganar visibilidad a corto plazo y construir una base sólida a medio plazo. No prometemos posiciones ni un número de citas.</p>
 
           <p className="text-sm text-gray-500">
             Ver también: <Link href="/seo-local-empresas-servicios/" className="text-accent-500 hover:underline">SEO local para empresas de servicios</Link> · <Link href="/google-my-business-empresas-guia/" className="text-accent-500 hover:underline">Guía de Google Business Profile</Link>
