@@ -49,8 +49,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "The price of a professional website can range from 500€ to 50,000€. This guide explains what really influences the price and how to get value for money."
-            : "Le prix d'un site web professionnel peut varier de 500€ à 50 000€. Ce guide explique ce qui influence vraiment le prix et comment obtenir un bon rapport qualité-prix."}
+            ? "Two quotes for websites that look alike can differ a lot. This guide explains what really influences the price, what to ask and how to compare quotes, without a one-size-fits-all price list."
+            : "Deux devis pour des sites qui se ressemblent peuvent différer beaucoup. Ce guide explique ce qui influence vraiment le prix, quoi demander et comment comparer les devis, sans grille de prix universelle."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -58,27 +58,27 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "The price depends on the technology used, whether the design is custom or templated, the number of pages and sections, integrations required (payments, CRM, booking systems) and ongoing support. A 500€ website uses a template with minimal customisation. A 10,000€ website is built from scratch with custom design and multiple integrations."
-            : "Le prix dépend de la technologie utilisée, du fait que le design soit personnalisé ou basé sur un modèle, du nombre de pages et de sections, des intégrations requises (paiements, CRM, systèmes de réservation) et du support continu. Un site web à 500€ utilise un modèle avec une personnalisation minimale. Un site web à 10 000€ est construit de zéro avec un design personnalisé et plusieurs intégrations."}
+            ? "The price depends on the technology used, whether the design is custom or templated, the number of pages and sections, who writes the content, whether an existing site must be migrated, integrations required (payments, CRM, booking systems) and ongoing support."
+            : "Le prix dépend de la technologie utilisée, du fait que le design soit personnalisé ou basé sur un modèle, du nombre de pages et de sections, de qui rédige les contenus, de la nécessité de migrer un site existant, des intégrations requises (paiements, CRM, systèmes de réservation) et du support continu."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Another major factor is who builds it. A freelancer working alone charges less but delivers a single person's capacity. An agency has more resources, quality control and continuity — but costs more. Neither is inherently better; it depends on the complexity of your project."
-            : "Un autre facteur majeur est qui le construit. Un freelance travaillant seul facture moins mais livre la capacité d'une seule personne. Une agence a plus de ressources, un contrôle qualité et une continuité — mais coûte plus cher. Ni l'un ni l'autre n'est intrinsèquement meilleur ; cela dépend de la complexité de votre projet."}
+            ? "Another major factor is who builds it. A freelancer or a very small agency offers direct contact but a single person's capacity; a larger agency has more resources and processes, usually at a higher cost. Neither is inherently better; it depends on the scope of your project and on what is agreed in writing."
+            : "Un autre facteur majeur est qui le construit. Un freelance ou une très petite agence offre un contact direct mais la capacité d'une seule personne ; une agence plus grande dispose de plus de ressources et de processus, en général à un coût supérieur. Aucun n'est intrinsèquement meilleur ; cela dépend de la portée de votre projet et de ce qui est convenu par écrit."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
-          {isEn ? "Types of websites and their price ranges" : "Types de sites web et leurs fourchettes de prix"}
+          {isEn ? "Costs that are not always in the quote" : "Coûts qui ne figurent pas toujours dans le devis"}
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Typical market ranges (reference, not Mkt Web 360 rates). Landing page (1 page): 500–1,500€. Simple corporate website (5–8 pages): 1,500–4,000€. Professional corporate website with custom design: 3,000–8,000€. Basic online store (up to 100 products): 2,500–6,000€. Advanced online store with integrations: 5,000–15,000€+."
-            : "Fourchettes habituelles du marché (référence, pas les tarifs de Mkt Web 360). Page d'atterrissage (1 page) : 500 à 1 500€. Site corporate simple (5 à 8 pages) : 1 500 à 4 000€. Site corporate professionnel avec design personnalisé : 3 000 à 8 000€. Boutique en ligne basique (jusqu'à 100 produits) : 2 500 à 6 000€. Boutique en ligne avancée avec intégrations : 5 000 à 15 000€+."}
+            ? "We do not publish a general price list for web design: a number without a defined scope is not useful for comparing. Before comparing figures, check what each quote includes. These items are often left out or renewed every year: domain and hosting (and who is the legal holder), professional email, theme or plugin licences and their renewal, maintenance (updates, backups, security), texts, photos or video if you do not supply them, and how changes after delivery are billed."
+            : "Nous ne publions pas de grille de prix générale pour la création de sites : un chiffre sans périmètre défini ne permet pas de comparer. Avant de comparer des montants, vérifiez ce que chaque devis inclut. Ces éléments sont souvent exclus ou renouvelés chaque année : domaine et hébergement (et qui en est le titulaire), messagerie professionnelle, licences de thèmes ou d'extensions et leur renouvellement, maintenance (mises à jour, sauvegardes, sécurité), textes, photos ou vidéo si vous ne les fournissez pas, et facturation des modifications après la livraison."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "These ranges assume professional development with technical SEO included. If you see prices significantly below these, ask what is NOT included. Hidden costs often come from hosting, domain, SSL, maintenance, updates and post-delivery support."
-            : "Ces fourchettes supposent un développement professionnel avec le SEO technique inclus. Si vous voyez des prix significativement inférieurs, demandez ce qui N'est PAS inclus. Les coûts cachés viennent souvent de l'hébergement, du domaine, du SSL, de la maintenance, des mises à jour et du support post-livraison."}
+            ? "If a price looks unusually low for the scope described, ask what is NOT included. Unexpected costs usually come from hosting, domain, maintenance, updates and post-delivery support."
+            : "Si un prix semble anormalement bas pour la portée décrite, demandez ce qui N'est PAS inclus. Les coûts imprévus viennent souvent de l'hébergement, du domaine, de la maintenance, des mises à jour et du support post-livraison."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -86,13 +86,19 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "At minimum, a professional website must include: custom design (not a template), mobile-first responsive design, technical SEO from day one (meta tags, structured data, speed optimisation), a content management system you can use without technical knowledge, and Core Web Vitals optimised (Google's speed metrics)."
-            : "Au minimum, un site web professionnel doit inclure : un design personnalisé (pas un modèle), un design responsive mobile-first, un SEO technique dès le premier jour (balises meta, données structurées, optimisation de la vitesse), un système de gestion de contenu que vous pouvez utiliser sans connaissances techniques, et des Core Web Vitals optimisés (les métriques de vitesse de Google)."}
+            ? "At minimum, a professional website must include: custom design (not a template), mobile-first responsive design, technical SEO from day one (meta tags, structured data, speed optimisation), a content management system you can use without technical knowledge, and attention to page speed (Google's Core Web Vitals)."
+            : "Au minimum, un site web professionnel doit inclure : un design personnalisé (pas un modèle), un design responsive mobile-first, un SEO technique dès le premier jour (balises meta, données structurées, optimisation de la vitesse), un système de gestion de contenu que vous pouvez utiliser sans connaissances techniques, et une attention à la vitesse des pages (les Core Web Vitals de Google)."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Also insist on: security (SSL, regular backups, updates), training so you can manage the site yourself, post-delivery support for at least 30 days, and clarity on who owns the code and domain when the project ends."
-            : "Insistez également sur : la sécurité (SSL, sauvegardes régulières, mises à jour), une formation pour gérer le site vous-même, un support post-livraison d'au moins 30 jours, et la clarté sur qui possède le code et le domaine à la fin du projet."}
+            ? "Also insist on: security (SSL, regular backups, updates), training so you can manage the site yourself, a defined post-delivery support period, and clarity on who owns the code and domain when the project ends."
+            : "Insistez également sur : la sécurité (SSL, sauvegardes régulières, mises à jour), une formation pour gérer le site vous-même, une période de support post-livraison définie, et la clarté sur qui possède le code et le domaine à la fin du projet."}
+        </p>
+
+        <p className="text-gray-600 leading-relaxed mb-4">
+          {isEn
+            ? <>What Google recommends as a baseline is not expensive or mysterious: clear, unique page titles, useful descriptions, descriptive URLs, original and well-organised content, descriptive link text and a usable mobile site. It is all in Google&apos;s <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">SEO starter guide</a>, a good checklist to confirm a quote covers the basics. No website, however well built, guarantees a specific position in Google.</>
+            : <>Ce que Google recommande comme base n&apos;est ni coûteux ni mystérieux : des titres de page clairs et uniques, des descriptions utiles, des URL descriptives, un contenu original et bien organisé, des textes de lien descriptifs et un site utilisable sur mobile. Tout figure dans le <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">guide de démarrage SEO de Google</a>, une bonne liste pour vérifier qu&apos;un devis couvre l&apos;essentiel. Aucun site, même bien conçu, ne garantit une position précise dans Google.</>}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -100,8 +106,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "DIY platforms (Wix, Squarespace): cheap (10–30€/month) but with severe limitations for SEO, customisation and performance. Acceptable for a temporary or very small presence, not for a serious business. Freelancer: lower cost (30–60% less than an agency) but single point of failure — if they disappear, who maintains the site? Agency: higher investment but team, quality control, accountability and a full service beyond the initial build."
-            : "Plateformes DIY (Wix, Squarespace) : bon marché (10 à 30€/mois) mais avec des limitations sévères pour le SEO, la personnalisation et les performances. Acceptable pour une présence temporaire ou très petite, pas pour une entreprise sérieuse. Freelance : coût inférieur (30 à 60% de moins qu'une agence) mais point de défaillance unique — s'il disparaît, qui maintient le site ? Agence : investissement plus élevé mais équipe, contrôle qualité, responsabilité et service complet au-delà de la construction initiale."}
+            ? "Website-builder platforms (Wix, Squarespace and similar): usually a lower upfront cost and quick to launch, but with limits on customisation and technical control; check the current plans on each provider's own site. They can suit a temporary or very small presence. Freelancer: direct contact, but a single point of failure — agree in writing who has access to the site and how it is maintained if they become unavailable. Agency: depends on its size; ask who exactly will do the work and what support is included after delivery."
+            : "Plateformes de création de sites (Wix, Squarespace et similaires) : en général un coût initial plus faible et un lancement rapide, mais des limites de personnalisation et de contrôle technique ; consultez les offres en vigueur sur le site de chaque fournisseur. Elles peuvent convenir à une présence temporaire ou très petite. Freelance : contact direct, mais point de défaillance unique — convenez par écrit de qui a accès au site et comment il est maintenu en cas d'indisponibilité. Agence : cela dépend de sa taille ; demandez qui fera exactement le travail et quel support est inclus après la livraison."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
