@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Redes sociales para empresas en 2026: qué funciona de verdad según los datos | Mkt Web 360",
     description:
-      "El estudio Social Media 2026 de Cyberclick y Metricool analiza millones de publicaciones. TikTok lidera en impresiones, Instagram en estabilidad, LinkedIn en B2B. Qué significa para tu estrategia.",
+      "El estudio de Cyberclick y Metricool combina 39 millones de publicaciones y una encuesta a 150 profesionales. Qué datos son de rendimiento y cuáles, opiniones.",
     url: "https://www.mktweb360.com/redes-sociales-para-empresas-2026-que-funciona-de-verdad-segun-los-datos/",
     type: "article",
     images: [{ url: "https://www.mktweb360.com/og-smm.jpg", width: 1200, height: 630 }],
@@ -27,7 +27,7 @@ const articleSchema = {
   "@type": "BlogPosting",
   headline: "Redes sociales para empresas en 2026: qué funciona de verdad según los datos",
   description:
-    "El estudio Social Media 2026 de Cyberclick y Metricool analiza millones de publicaciones. TikTok lidera en impresiones, Instagram en estabilidad, LinkedIn en B2B. Qué significa para tu estrategia.",
+    "El estudio de Cyberclick y Metricool combina 39 millones de publicaciones y una encuesta a 150 profesionales. Qué datos son de rendimiento y cuáles, opiniones.",
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
@@ -41,11 +41,11 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Qué red social debo priorizar si tengo poco tiempo?",
-    a: "B2B: LinkedIn es la prioridad clara en 2026. B2C con producto visualmente atractivo: Instagram mantiene mejor estabilidad. TikTok tiene mayor alcance orgánico potencial pero requiere más recursos de producción de vídeo.",
+    a: "Depende de dónde esté tu cliente y de los recursos que tengas. B2B: LinkedIn suele ser el punto de partida. B2C con producto visual: Instagram es más estable. TikTok da más impresiones por publicación, pero exige producción de vídeo constante y su alcance medio está cayendo.",
   },
   {
     q: "¿Sigue funcionando Facebook para empresas en 2026?",
-    a: "Facebook pierde relevancia percibida (46% de marketers cree que perderá relevancia) pero sigue siendo eficaz para audiencias de 35+, grupos locales y retargeting. El error es abandonarlo por tendencia sin analizar si tus clientes están ahí.",
+    a: "En la encuesta del estudio, un 46,34 % de los profesionales cree que Facebook es la red que más relevancia perderá, pero el propio estudio señala que perder relevancia percibida no equivale a perder eficacia: las cuentas que lo trabajan obtienen buenos resultados. El error es abandonarlo por tendencia sin analizar si tus clientes están ahí.",
   },
   {
     q: "¿Necesito estar en todas las redes sociales?",
@@ -53,7 +53,7 @@ const FAQS = [
   },
   {
     q: "¿Cuántas publicaciones debo hacer a la semana?",
-    a: "LinkedIn: 3-5. Instagram: 4-7. TikTok: 5-7 para ganar tracción. Lo más importante es la consistencia: publicar de forma irregular es más perjudicial que publicar menos pero con regularidad.",
+    a: "No hay una frecuencia universal respaldada por datos: depende de tu capacidad y de lo que veas en tus propias métricas. Es preferible una frecuencia que puedas mantener con calidad que un ritmo alto que abandones a las pocas semanas.",
   },
 ];
 
@@ -86,7 +86,7 @@ export default function RedesSocialesEmpresas2026Page() {
             Redes sociales para empresas en 2026: lo que dicen los datos reales sobre qué funciona
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El Estudio Social Media 2026 de Cyberclick y Metricool analiza millones de publicaciones para responder a una pregunta que casi nadie resuelve con datos: qué funciona de verdad. TikTok lidera en impresiones, Instagram gana en estabilidad y LinkedIn es el canal que más crece en B2B. Te ayudamos a traducir esos datos en una <Link href="/smm-social-media-marketing/" className="text-accent-500 hover:underline">estrategia de social media marketing</Link> con criterio.
+            El Estudio Social Media 2026 de Cyberclick y Metricool combina el análisis de 39 millones de publicaciones con una encuesta a 150 profesionales. Separamos lo que son datos de rendimiento de lo que son opiniones, y lo que implica para una pyme. Te ayudamos a traducir esos datos en una <Link href="/smm-social-media-marketing/" className="text-accent-500 hover:underline">estrategia de social media marketing</Link> con criterio.
           </p>
         </header>
 
@@ -96,30 +96,32 @@ export default function RedesSocialesEmpresas2026Page() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Los datos del Estudio Social Media 2026</h2>
-          <p>El Estudio Social Media 2026 elaborado por Cyberclick y Metricool no se basa en opiniones, sino en el análisis de millones de publicaciones reales de empresas y creadores. Esa escala es lo que lo hace útil para una pyme: en lugar de decidir por lo que "se dice" en tu sector, puedes decidir por lo que efectivamente genera impresiones, interacción y crecimiento.</p>
-          <p>La conclusión general del estudio es clara: no hay una red ganadora universal. Hay redes que ganan en alcance, otras en estabilidad y otras en calidad de contacto. La pregunta correcta no es "¿qué red es mejor?", sino "¿qué red es mejor para mi tipo de negocio y mis recursos?".</p>
+          <p>El Estudio Social Media 2026 elaborado por Cyberclick y Metricool combina dos tipos de datos que conviene no mezclar: un análisis de rendimiento de 39 millones de publicaciones, hecho por Metricool, y una encuesta de percepción a unos 150 profesionales, recogida por Cyberclick (36,75 % pymes, 32,48 % autónomos y 30,77 % grandes empresas, sobre todo de España). Lo primero mide lo que ocurrió; lo segundo, lo que los encuestados creen que ocurrirá. Y una muestra de 150 personas orienta, pero no permite generalizar.</p>
+          <p>La conclusión general del estudio es clara: no hay una red ganadora universal. Hay redes que ganan en alcance, otras en estabilidad y otras en calidad de contacto. La pregunta correcta no es «¿qué red es mejor?», sino «¿qué red es mejor para mi tipo de negocio y mis recursos?».</p>
 
-          <h2 className="text-2xl font-bold text-primary-600">TikTok lidera en impresiones pero Instagram domina en estabilidad</h2>
-          <p>Según los datos, TikTok es la plataforma con mayor potencial de alcance orgánico: un 67,48% de los profesionales encuestados cree que ganará todavía más relevancia. Para negocios capaces de producir vídeo corto de forma constante, es el canal con mayor techo de crecimiento en impresiones.</p>
-          <p>Instagram, en cambio, destaca por su estabilidad. No ofrece los picos de alcance de TikTok, pero mantiene un rendimiento sostenido y predecible que lo convierte en una base sólida para marcas B2C con producto visualmente atractivo. Esa previsibilidad es un activo cuando planificas contenido con recursos limitados.</p>
+          <h2 className="text-2xl font-bold text-primary-600">TikTok lidera en impresiones por publicación; Instagram destaca por su estabilidad</h2>
+          <p>En el análisis de rendimiento, TikTok genera más impresiones e interacciones por publicación que el resto de redes. Aparte, un 67,48 % de los profesionales encuestados cree que será la red que más relevancia gane en 2026, pero eso es una opinión, no una medición. Conviene un matiz: otro estudio de Metricool, centrado solo en TikTok y publicado en mayo de 2026 (más de 2,3 millones de publicaciones de más de 92.000 cuentas), midió que las visualizaciones de vídeo cayeron un 31,3 % entre enero-febrero de 2025 y el mismo periodo de 2026, mientras se publicaba mucho más. Es decir, hay más alcance por publicación que en otras redes, pero la saturación lo está reduciendo. Para un negocio que pueda producir vídeo corto con regularidad sigue siendo una opción, no una garantía.</p>
+          <p>Instagram, en cambio, aparece en el estudio como la red más estable en las métricas analizadas y la que más encuestados consideran la más efectiva (un 33,33 %). No ofrece los picos de alcance de TikTok, pero su rendimiento es más predecible, lo que resulta útil cuando planificas contenido con recursos limitados, por ejemplo en marcas con producto visual.</p>
 
-          <h2 className="text-2xl font-bold text-primary-600">LinkedIn: el canal que más crece para B2B</h2>
-          <p>Para las empresas que venden a otras empresas, LinkedIn es el canal con mayor tracción en 2026. La combinación de un algoritmo que premia el contenido de las personas, el auge del vídeo nativo y el Employee Generated Content ha convertido la red en una fuente real de leads cualificados.</p>
-          <p>Si tu cliente es una empresa, LinkedIn debería ser tu prioridad. Lo desarrollamos en profundidad en nuestra <Link href="/linkedin-para-pymes-espanolas-en-2026-guia-practica-para-generar-leads/" className="text-accent-500 hover:underline">guía de LinkedIn para pymes españolas en 2026</Link>, con las tácticas concretas para generar leads sin gastar en publicidad.</p>
+          <h2 className="text-2xl font-bold text-primary-600">LinkedIn: una opción habitual para B2B, con matices</h2>
+          <p>Para las empresas que venden a otras empresas, LinkedIn suele ser una de las redes a considerar: un 25,20 % de los encuestados la señala como la que mejor les funciona, y el estudio recoge que funciona mejor para B2B. Pero los datos también dicen que las impresiones en LinkedIn bajaron un 23 % aunque se publicó más contenido, así que no es una vía fácil ni garantizada para conseguir leads.</p>
+          <p>Si tu cliente es una empresa, LinkedIn merece una prueba seria. Lo desarrollamos en profundidad en nuestra <Link href="/linkedin-para-pymes-espanolas-en-2026-guia-practica-para-generar-leads/" className="text-accent-500 hover:underline">guía de LinkedIn para pymes españolas en 2026</Link>, con las tácticas concretas para generar leads sin gastar en publicidad.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">El vídeo corto ya no es tendencia: es el estándar</h2>
-          <p>Durante años el vídeo corto se presentó como "tendencia emergente". En 2026 ya no lo es: se ha convertido en el estándar de mercado. Reels, TikToks y vídeos de LinkedIn dominan la distribución en prácticamente todas las plataformas, y los algoritmos priorizan sistemáticamente este formato.</p>
-          <p>Esto no significa que tengas que producir vídeos costosos. Significa que la capacidad de grabar vídeo corto con criterio pasa a ser una competencia básica de tu estrategia de contenidos. Integrarlo bien con el resto de tu <Link href="/marketing-de-contenidos/" className="text-accent-500 hover:underline">marketing de contenidos</Link> es lo que marca la diferencia entre publicar por publicar y construir audiencia.</p>
+          <p>El vídeo corto es el formato que más encuestados (un 55,28 %) consideran más efectivo, y el análisis de TikTok de Metricool encontró que el vídeo logra mucho más alcance e interacción que las imágenes. Ya no es una novedad, pero tampoco la única vía: los carruseles de Instagram figuran entre los formatos con más impresiones e interacciones en el estudio.</p>
+          <p>Esto no significa que tengas que producir vídeos costosos. Significa que grabar vídeo corto con criterio es una competencia útil dentro de tu estrategia de contenidos. Integrarlo bien con el resto de tu <Link href="/marketing-de-contenidos/" className="text-accent-500 hover:underline">marketing de contenidos</Link> es lo que marca la diferencia entre publicar por publicar y construir audiencia.</p>
 
           <BlogBanner variant="default" />
 
           <h2 className="text-2xl font-bold text-primary-600">De la cantidad al foco: el cambio estratégico de 2026</h2>
-          <p>El cambio más importante que revela el estudio no es de plataforma, sino de mentalidad: las empresas están pasando del volumen al foco. Publicar mucho en todas partes ha dejado de ser una estrategia; concentrarse en pocas redes y hacerlo bien es lo que produce resultados.</p>
+          <p>El cambio más importante que revela el estudio no es de plataforma, sino de mentalidad: las empresas están pasando del volumen al foco. Publicar mucho en todas partes ha dejado de ser una estrategia; concentrarse en pocas redes y hacerlo bien suele ser más sostenible para una pyme.</p>
           <p>Este giro tiene una lectura práctica para cualquier pyme con recursos limitados: es preferible dominar una o dos redes con consistencia que mantener una presencia mediocre en cinco. El foco reduce el esfuerzo y aumenta el impacto.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Cómo decidir qué red priorizar</h2>
-          <p>La decisión debería depender de dos variables: dónde está tu cliente ideal y qué recursos de producción tienes. Un negocio B2B prioriza LinkedIn; una marca B2C con producto visual, Instagram; un negocio con capacidad de producir vídeo constante, TikTok. Y las redes de pago, como la <Link href="/sem-publicidad-ppc/" className="text-accent-500 hover:underline">publicidad PPC</Link>, entran cuando ya tienes claro qué mensaje convierte.</p>
-          <p>Elige 1-2 canales, defínelos con una frecuencia realista y mide durante un trimestre antes de cambiar de estrategia. La consistencia es la variable que los datos correlacionan de forma más directa con el crecimiento sostenido.</p>
+          <p>La decisión debería depender de dos variables: dónde está tu cliente ideal y qué recursos de producción tienes. Un negocio B2B puede empezar por LinkedIn; una marca B2C con producto visual, por Instagram; un negocio con capacidad de producir vídeo con regularidad puede probar TikTok. Y las redes de pago, como la <Link href="/sem-publicidad-ppc/" className="text-accent-500 hover:underline">publicidad PPC</Link>, entran cuando ya tienes claro qué mensaje convierte.</p>
+          <p>Elige 1-2 canales, defínelos con una frecuencia realista y mide durante un trimestre antes de cambiar de estrategia. Lo importante es decidir con tus propios datos de cada red, no con medias de otras cuentas.</p>
+
+          <p className="text-sm text-gray-500">Fuentes: <a href="https://www.cyberclick.es/numerical-blog/como-estan-usando-las-empresas-las-redes-sociales-en-2026-estudio-social-media-2026-de-cyberclick-y-metricool" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Cyberclick y Metricool: Estudio Social Media 2026</a> · <a href="https://metricool.com/press-release-tiktok-study-2026/" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Metricool: estudio de TikTok 2026 (nota de prensa)</a>. Son estudios de terceros; los datos son de referencia, no una promesa de resultados.</p>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
             <h2 className="text-2xl font-bold mb-3">Convierte los datos en una estrategia de redes con criterio</h2>

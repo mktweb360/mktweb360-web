@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         ? "Social Media for Businesses in 2026: What the Data Actually Says Works | Mkt Web 360"
         : "Réseaux Sociaux pour Entreprises en 2026 : Ce que Disent Vraiment les Données | Mkt Web 360",
       description: isEn
-        ? "The Social Media 2026 study analyses millions of posts. TikTok leads on impressions, Instagram on stability, LinkedIn on B2B. What it means for your strategy."
-        : "L'étude Social Media 2026 analyse des millions de publications. TikTok domine les impressions, Instagram la stabilité, LinkedIn le B2B. Ce que cela signifie pour votre stratégie.",
+        ? "The Cyberclick and Metricool study combines 39 million posts and a survey of 150 professionals. Which data is performance, which is opinion."
+        : "L'étude de Cyberclick et Metricool combine 39 millions de publications et une enquête auprès de 150 professionnels. Quelles données sont de la performance, lesquelles des opinions.",
     },
   };
 }
@@ -95,8 +95,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "The Social Media 2026 Study by Cyberclick and Metricool analyses millions of posts to answer a question almost nobody resolves with data: what actually works? TikTok leads on impressions, Instagram wins on stability and LinkedIn is the fastest-growing channel in B2B. We help you translate that data into a social media strategy built on evidence."
-            : "L'Étude Social Media 2026 de Cyberclick et Metricool analyse des millions de publications pour répondre à une question que presque personne ne résout avec des données : qu'est-ce qui fonctionne vraiment ? TikTok domine les impressions, Instagram gagne en stabilité et LinkedIn est le canal à la plus forte croissance en B2B. Nous vous aidons à traduire ces données en stratégie réseaux sociaux basée sur des preuves."}
+            ? "The Social Media 2026 Study by Cyberclick and Metricool combines the analysis of 39 million posts with a survey of 150 professionals. We separate performance data from opinion, and what it means for an SME. We help you turn it into a social media marketing strategy with sound judgement."
+            : "L'étude Social Media 2026 de Cyberclick et Metricool combine l'analyse de 39 millions de publications et une enquête auprès de 150 professionnels. Nous séparons les données de performance des opinions, et ce que cela implique pour une PME. Nous vous aidons à en faire une stratégie de social media marketing réfléchie."}
         </p>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
@@ -112,8 +112,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The Social Media 2026 Study produced by Cyberclick and Metricool is not based on opinions but on the analysis of millions of real posts from businesses and creators. That scale is what makes it useful for an SME: instead of deciding based on what is 'being said' in your sector, you can decide based on what actually generates impressions, interaction and growth."
-                : "L'Étude Social Media 2026 élaborée par Cyberclick et Metricool ne se base pas sur des opinions, mais sur l'analyse de millions de publications réelles d'entreprises et de créateurs. Cette échelle est ce qui la rend utile pour une PME : au lieu de décider d'après ce qui 'se dit' dans votre secteur, vous pouvez décider d'après ce qui génère effectivement des impressions, des interactions et de la croissance."}
+                ? "The Social Media 2026 Study combines two kinds of data that should not be mixed: a performance analysis of 39 million posts, done by Metricool, and a perception survey of about 150 professionals, collected by Cyberclick (36.75% SMEs, 32.48% freelancers and 30.77% large companies, mostly from Spain). The first measures what happened; the second, what respondents believe will happen. A sample of 150 people guides but does not allow generalisation."
+                : "L'étude Social Media 2026 combine deux types de données qu'il ne faut pas mélanger : une analyse de performance de 39 millions de publications, réalisée par Metricool, et une enquête de perception auprès d'environ 150 professionnels, recueillie par Cyberclick (36,75 % de PME, 32,48 % d'indépendants et 30,77 % de grandes entreprises, surtout en Espagne). La première mesure ce qui s'est passé ; la seconde, ce que les répondants pensent qu'il se passera. Un échantillon de 150 personnes oriente mais ne permet pas de généraliser."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
@@ -125,34 +125,34 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
               {isEn
-                ? "TikTok leads on impressions but Instagram dominates on stability"
-                : "TikTok domine les impressions mais Instagram règne sur la stabilité"}
+                ? "TikTok leads on impressions per post; Instagram stands out for stability"
+                : "TikTok domine en impressions par publication ; Instagram se distingue par sa stabilité"}
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "According to the data, TikTok is the platform with the highest potential for organic reach: 67.48% of the professionals surveyed believe it will gain even more relevance. For businesses capable of producing short video consistently, it is the channel with the highest growth ceiling in terms of impressions."
-                : "Selon les données, TikTok est la plateforme avec le plus grand potentiel de portée organique : 67,48 % des professionnels interrogés pensent qu'elle gagnera encore plus de pertinence. Pour les entreprises capables de produire de la vidéo courte de façon constante, c'est le canal avec le plus grand potentiel de croissance en termes d'impressions."}
+                ? "In the performance analysis, TikTok generates more impressions and interactions per post than the other networks. Separately, 67.48% of the professionals surveyed believe it will gain the most relevance in 2026, but that is an opinion, not a measurement. One caveat: another Metricool study, focused only on TikTok and published in May 2026 (over 2.3 million posts from more than 92,000 accounts), measured a 31.3% fall in video views between January–February 2025 and the same period of 2026, while far more was being published. So there is more reach per post than on other networks, but saturation is eroding it. For a business that can produce short video regularly it remains an option, not a guarantee."
+                : "Dans l'analyse de performance, TikTok génère plus d'impressions et d'interactions par publication que les autres réseaux. Par ailleurs, 67,48 % des professionnels interrogés pensent que ce sera le réseau qui gagnera le plus en pertinence en 2026, mais c'est une opinion, pas une mesure. Une nuance : une autre étude de Metricool, centrée sur TikTok et publiée en mai 2026 (plus de 2,3 millions de publications issues de plus de 92 000 comptes), a mesuré une baisse de 31,3 % des vues vidéo entre janvier-février 2025 et la même période de 2026, alors que l'on publiait bien plus. La portée par publication reste supérieure à celle des autres réseaux, mais la saturation l'érode. Pour une entreprise capable de produire de la vidéo courte régulièrement, cela reste une option, pas une garantie."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "Instagram, on the other hand, stands out for its stability. It does not offer the reach spikes of TikTok, but it maintains a sustained and predictable performance that makes it a solid foundation for B2C brands with visually attractive products. That predictability is an asset when you plan content with limited resources."
-                : "Instagram, en revanche, se distingue par sa stabilité. Il n'offre pas les pics de portée de TikTok, mais il maintient des performances soutenues et prévisibles qui en font une base solide pour les marques B2C avec des produits visuellement attractifs. Cette prévisibilité est un atout quand vous planifiez du contenu avec des ressources limitées."}
+                ? "Instagram, on the other hand, appears in the study as the most stable network across the metrics analysed and the one most respondents consider the most effective (33.33%). It does not offer the reach spikes of TikTok, but its performance is more predictable, which helps when you plan content with limited resources, for example for brands with a visual product."
+                : "Instagram, en revanche, apparaît dans l'étude comme le réseau le plus stable sur les indicateurs analysés et celui que le plus de répondants jugent le plus efficace (33,33 %). Il n'offre pas les pics de portée de TikTok, mais ses performances sont plus prévisibles, ce qui aide quand on planifie du contenu avec des ressources limitées, par exemple pour des marques avec un produit visuel."}
             </p>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
-              {isEn ? "LinkedIn: the fastest-growing channel for B2B" : "LinkedIn : le canal à la plus forte croissance pour le B2B"}
+              {isEn ? "LinkedIn: a common option for B2B, with caveats" : "LinkedIn : une option courante pour le B2B, avec des nuances"}
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "For businesses selling to other businesses, LinkedIn is the channel with the most traction in 2026. The combination of an algorithm that rewards personal content, the rise of native video and Employee Generated Content has turned the network into a genuine source of qualified leads."
-                : "Pour les entreprises qui vendent à d'autres entreprises, LinkedIn est le canal avec la plus forte traction en 2026. La combinaison d'un algorithme qui récompense le contenu des personnes, l'essor de la vidéo native et l'Employee Generated Content a transformé le réseau en une véritable source de leads qualifiés."}
+                ? "For businesses selling to other businesses, LinkedIn is usually one of the networks to consider: 25.20% of respondents say it works best for them, and the study notes it works better for B2B. But the data also show that LinkedIn impressions fell 23% even though more content was published, so it is neither an easy nor a guaranteed route to leads."
+                : "Pour les entreprises qui vendent à d'autres entreprises, LinkedIn est généralement l'un des réseaux à considérer : 25,20 % des répondants disent que c'est celui qui leur réussit le mieux, et l'étude note qu'il fonctionne mieux pour le B2B. Mais les données montrent aussi que les impressions sur LinkedIn ont baissé de 23 % alors que l'on publiait davantage : ce n'est ni une voie facile ni une voie garantie vers des leads."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "If your client is a business, LinkedIn should be your priority. We cover it in depth in our guide to LinkedIn for SMEs in 2026, with concrete tactics for generating leads without spending on advertising."
-                : "Si votre client est une entreprise, LinkedIn devrait être votre priorité. Nous le développons en profondeur dans notre guide LinkedIn pour les PME en 2026, avec des tactiques concrètes pour générer des leads sans dépenser en publicité."}
+                ? "If your client is a business, LinkedIn deserves a serious test. We cover it in depth in our guide to LinkedIn for SMEs in 2026, with concrete tactics for generating leads without spending on advertising."
+                : "Si votre client est une entreprise, LinkedIn mérite un test sérieux. Nous le développons en profondeur dans notre guide LinkedIn pour les PME en 2026, avec des tactiques concrètes pour générer des leads sans dépenser en publicité."}
             </p>
           </section>
 
@@ -162,8 +162,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "For years short video was presented as an 'emerging trend'. In 2026 it no longer is: it has become the market standard. Reels, TikToks and LinkedIn videos dominate distribution on virtually all platforms, and algorithms systematically prioritise this format."
-                : "Pendant des années, la vidéo courte a été présentée comme une « tendance émergente ». En 2026, ce n'est plus le cas : elle est devenue le standard du marché. Les Reels, TikToks et vidéos LinkedIn dominent la distribution sur pratiquement toutes les plateformes, et les algorithmes priorisent systématiquement ce format."}
+                ? "Short video is the format most respondents (55.28%) consider most effective, and Metricool's TikTok analysis found video earns far more reach and interaction than images. It is no longer a novelty, but it is not the only route either: Instagram carousels are among the formats with the most impressions and interactions in the study."
+                : "La vidéo courte est le format que le plus de répondants (55,28 %) jugent le plus efficace, et l'analyse TikTok de Metricool a constaté que la vidéo obtient bien plus de portée et d'interactions que les images. Ce n'est plus une nouveauté, mais ce n'est pas la seule voie : les carrousels Instagram figurent parmi les formats avec le plus d'impressions et d'interactions dans l'étude."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
@@ -182,8 +182,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The most important change the study reveals is not about platform but about mindset: companies are moving from volume to focus. Publishing a lot everywhere has stopped being a strategy; concentrating on fewer networks and doing it well is what produces results."
-                : "Le changement le plus important que révèle l'étude n'est pas de plateforme, mais d'état d'esprit : les entreprises passent du volume au focus. Publier beaucoup partout a cessé d'être une stratégie ; se concentrer sur peu de réseaux et bien le faire est ce qui produit des résultats."}
+                ? "The most important change the study reveals is not about platform but about mindset: companies are moving from volume to focus. Publishing a lot everywhere has stopped being a strategy; concentrating on fewer networks and doing it well is usually more sustainable for an SME."
+                : "Le changement le plus important que révèle l'étude n'est pas de plateforme mais d'état d'esprit : les entreprises passent du volume à la concentration. Publier beaucoup partout n'est plus une stratégie ; se concentrer sur peu de réseaux et bien le faire est en général plus durable pour une PME."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
@@ -198,15 +198,21 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The decision should depend on two variables: where your ideal client is and what production resources you have. A B2B business prioritises LinkedIn; a B2C brand with a visual product, Instagram; a business with the capacity to produce consistent video, TikTok. And paid networks — such as PPC advertising — come in once you know which message converts."
-                : "La décision devrait dépendre de deux variables : où se trouve votre client idéal et quelles ressources de production vous avez. Une entreprise B2B priorise LinkedIn ; une marque B2C avec un produit visuel, Instagram ; une entreprise capable de produire de la vidéo constante, TikTok. Et les réseaux payants — comme la publicité PPC — entrent en jeu une fois que vous savez quel message convertit."}
+                ? "The decision should depend on two variables: where your ideal client is and what production resources you have. A B2B business can start with LinkedIn; a B2C brand with a visual product, with Instagram; a business able to produce video regularly can try TikTok. And paid networks — such as PPC advertising — come in once you know which message converts."
+                : "La décision devrait dépendre de deux variables : où se trouve votre client idéal et quelles ressources de production vous avez. Une entreprise B2B peut commencer par LinkedIn ; une marque B2C avec un produit visuel, par Instagram ; une entreprise capable de produire de la vidéo régulièrement peut essayer TikTok. Et les réseaux payants — comme la publicité PPC — entrent en jeu une fois que vous savez quel message convertit."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "Choose 1–2 channels, define a realistic posting frequency and measure for a quarter before changing strategy. Consistency is the variable that the data correlates most directly with sustained growth."
-                : "Choisissez 1 à 2 canaux, définissez une fréquence de publication réaliste et mesurez pendant un trimestre avant de changer de stratégie. La constance est la variable que les données corrèlent le plus directement avec une croissance soutenue."}
+                ? "Choose 1–2 channels, define a realistic posting frequency and measure for a quarter before changing strategy. What matters is deciding with your own data from each network, not with averages from other accounts."
+                : "Choisissez 1 à 2 canaux, définissez une fréquence de publication réaliste et mesurez pendant un trimestre avant de changer de stratégie. L'important est de décider avec vos propres données de chaque réseau, pas avec des moyennes d'autres comptes."}
             </p>
           </section>
+
+          <p className="text-sm text-gray-500">
+            {isEn
+              ? <>Sources: <a href="https://www.cyberclick.es/numerical-blog/como-estan-usando-las-empresas-las-redes-sociales-en-2026-estudio-social-media-2026-de-cyberclick-y-metricool" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Cyberclick and Metricool: Social Media Study 2026 (in Spanish)</a> · <a href="https://metricool.com/press-release-tiktok-study-2026/" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Metricool: 2026 TikTok study (press release)</a>. These are third-party studies: figures are a reference, not a promise of results.</>
+              : <>Sources : <a href="https://www.cyberclick.es/numerical-blog/como-estan-usando-las-empresas-las-redes-sociales-en-2026-estudio-social-media-2026-de-cyberclick-y-metricool" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Cyberclick et Metricool : étude Social Media 2026 (en espagnol)</a> · <a href="https://metricool.com/press-release-tiktok-study-2026/" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Metricool : étude TikTok 2026 (communiqué)</a>. Ce sont des études de tiers : les chiffres sont une référence, pas une promesse de résultats.</>}
+          </p>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
             <h2 className="text-2xl font-bold mb-3">
