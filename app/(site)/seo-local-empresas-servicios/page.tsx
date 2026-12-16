@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Aprende qué necesita una empresa de servicios para mejorar su presencia local y captar más clientes desde Google en su zona.",
   alternates: alternatesFor("/seo-local-empresas-servicios/") ?? { canonical: "https://www.mktweb360.com/seo-local-empresas-servicios/" },
   openGraph: {
-    title: "SEO local para empresas de servicios: cómo captar clientes en 2025 | Mkt Web 360",
+    title: "SEO local para empresas de servicios: cómo captar clientes en 2026 | Mkt Web 360",
     description: "Aprende qué necesita una empresa de servicios para mejorar su presencia local y captar más clientes desde Google en su zona.",
     url: "https://www.mktweb360.com/seo-local-empresas-servicios/",
     type: "article",
@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2025-03-24",
-  dateModified: "2025-03-24",
+  dateModified: "2026-12-15",
   url: "https://www.mktweb360.com/seo-local-empresas-servicios/",
   mainEntityOfPage: "https://www.mktweb360.com/seo-local-empresas-servicios/",
   inLanguage: "es-ES",
@@ -49,15 +49,15 @@ const FAQS = [
   },
   {
     q: "¿Cuánto tiempo tarda el SEO local?",
-    a: "El SEO local suele dar resultados más rápidos que el SEO nacional. Con una ficha optimizada y trabajo consistente, es posible ver mejoras en Google Maps en 1–2 meses. El posicionamiento orgánico local en webs tarda entre 3 y 6 meses.",
+    a: "Orientativamente, con una ficha bien trabajada y constancia pueden verse mejoras en Google Maps en 1–2 meses, y el posicionamiento orgánico local de la web suele tardar entre 3 y 6 meses. Son plazos de referencia, no una garantía: dependen de la competencia de tu zona y de tu punto de partida.",
   },
   {
     q: "¿Necesito web para hacer SEO local?",
-    a: "No es imprescindible para aparecer en Google Maps, pero sí muy recomendable. Una web con páginas de servicio locales amplía tu visibilidad a las búsquedas orgánicas, que tienen más volumen que el Pack Local. La combinación de ficha + web es la estrategia más completa.",
+    a: "No es imprescindible para aparecer en Google Maps, pero sí muy recomendable. Una web con páginas de servicio claras amplía tu visibilidad a las búsquedas orgánicas y refuerza la confianza. Además, los enlaces de otras webs forman parte de lo que Google considera prominencia. La combinación de ficha + web suele ser la más completa.",
   },
   {
     q: "¿Qué es el pack de 3 de Google?",
-    a: "El pack de 3 (o Local Pack) es el bloque que Google muestra en los resultados de búsqueda con un mapa y tres negocios locales relevantes para la búsqueda. Aparecer aquí es el objetivo principal del SEO local porque tiene una tasa de clic muy alta y alta intención de compra.",
+    a: "El pack de 3 (o Local Pack) es el bloque que Google muestra en algunas búsquedas con un mapa y varios negocios locales relevantes. Aparecer ahí es uno de los objetivos habituales del SEO local, porque pone tu negocio delante de quien busca con intención clara. Qué se muestra depende de la búsqueda, del lugar y de quién busca, y nadie puede garantizar aparecer.",
   },
 ];
 
@@ -90,11 +90,11 @@ export default function SeoLocalPage() {
             SEO local para empresas de servicios: cómo conseguir clientes en tu zona
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Una parte muy relevante de las búsquedas en Google tiene intención local. Si tienes una empresa de servicios y no apareces cuando alguien busca lo que haces en tu zona, estás dejando clientes para la competencia.
+            Muchas búsquedas en Google tienen intención local. Si tienes una empresa de servicios y no apareces cuando alguien busca lo que haces en tu zona, es probable que esa persona acabe contactando con otra empresa.
           </p>
           <Image
             src="/og-seo-local-empresas-servicios.jpg"
-            alt="SEO local para empresas de servicios: cómo captar clientes en 2025"
+            alt="SEO local para empresas de servicios: cómo captar clientes en tu zona"
             width={1200}
             height={630}
             className="w-full rounded-2xl mt-6"
@@ -104,17 +104,17 @@ export default function SeoLocalPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Las búsquedas locales tienen una característica que las hace especialmente valiosas: alta intención de compra. Alguien que busca "instalador de aires acondicionados en Sevilla" no está navegando por curiosidad — está buscando contratar. Estar en las primeras posiciones de esa búsqueda es equivalente a tener el local en la calle más transitada.
+            Las búsquedas locales tienen una característica que las hace valiosas: suelen tener una intención clara. Quien busca «instalador de aires acondicionados» más el nombre de su ciudad normalmente no está navegando por curiosidad, sino buscando a quién contratar. Aparecer bien en esa búsqueda te pone delante de esa persona en el momento oportuno, aunque ninguna posición está garantizada.
           </p>
           <p>
-            Google Business Profile (antes Google My Business) es la palanca más importante del SEO local. Una ficha bien optimizada, con fotos reales, horario correcto, categorías adecuadas y reseñas activas puede generar contactos directos sin necesidad de web ni de publicidad de pago.
+            Google Business Profile (antes Google My Business) es la palanca más importante del SEO local. Una ficha completa y precisa, con fotos reales, horario correcto, categoría principal adecuada y reseñas gestionadas puede generar contactos directos, sin pasar por la web. Google es claro en un punto: no se puede pagar por mejorar el posicionamiento local.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Cómo busca un cliente local</h2>
-          <p>El proceso suele ser bastante directo: detecta una necesidad, busca por servicio y ubicación, compara varias opciones y contacta con una o dos. Esto hace que el SEO local no se gane solo por "estar", sino por aparecer bien y convencer rápido. Por eso importan tanto la ficha, la web, las reseñas y la claridad del servicio.</p>
+          <p>El proceso suele ser bastante directo: detecta una necesidad, busca por servicio y ubicación, compara varias opciones y contacta con una o dos. Esto hace que el SEO local no se gane solo por «estar», sino por aparecer bien y convencer rápido. Por eso importan tanto la ficha, la web, las reseñas y la claridad del servicio.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Los pilares que sí importan</h2>
-          <p>Google Business Profile, la coherencia del NAP, la web orientada a servicio, las páginas bien planteadas por servicio y la reputación visible son las piezas que más suelen marcar la diferencia. También importa mucho que la web deje claro qué haces, a quién ayudas, en qué zona trabajas y cómo se puede contactar sin fricción.</p>
+          <p>Según la propia ayuda de Google, los resultados locales se basan sobre todo en tres factores: relevancia (cuánto se ajusta tu ficha a la búsqueda), distancia (a qué distancia estás de quien busca o del lugar indicado) y prominencia (lo conocido que es tu negocio, que depende en parte de las reseñas y de los enlaces de otras webs). Google mantiene en secreto los detalles del algoritmo. Sobre esa base, Google Business Profile, la coherencia del NAP, la web orientada a servicio, las páginas bien planteadas por servicio y la reputación visible son las piezas que más suelen marcar la diferencia. También importa mucho que la web deje claro qué haces, a quién ayudas, en qué zona trabajas y cómo se puede contactar sin fricción.</p>
           <ul className="space-y-2">
             {["Ficha de Google bien gestionada y actualizada", "Web clara con páginas de servicio útiles y bien enfocadas", "Reseñas y señales de confianza", "Experiencia móvil y medición de llamadas o formularios"].map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-gray-700 py-1">
@@ -131,6 +131,8 @@ export default function SeoLocalPage() {
               Solicitar análisis de SEO local
             </Link>
           </div>
+
+          <p className="text-sm text-gray-500">Fuente: <a href="https://support.google.com/business/answer/7091?hl=es" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Ayuda de Google Business Profile: mejorar tu posicionamiento local en Google</a>.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Errores frecuentes</h2>
           <p>Depender solo de la ficha, tener una web genérica, crear páginas locales vacías, no cuidar la reputación o no medir son fallos muy habituales que reducen bastante el rendimiento local. También es un error intentar forzar decenas de páginas por ciudades sin una lógica real de servicio o sin contenido útil.</p>
