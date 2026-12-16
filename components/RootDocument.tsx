@@ -85,7 +85,7 @@ export function RootDocument({ lang, children }: { lang: string; children: React
     <html lang={lang}>
       <head>
         {/* Verificación del programa de afiliación (Impact / Shopify). Impact da el código con name y value (sin content): se emite igual. */}
-        <meta name="impact-site-verification" {...{ value: "a460b22e-86f7-4b28-8657-964c09b4bb68" }} />
+        <meta name="impact-site-verification" {...{ value: "f687fd2c-a3df-40fc-8d82-7524194cfb17" }} />
         {/* Preconnect para GTM y GA4: reduce latencia cuando el usuario da consentimiento.
             También elimina la advertencia de DevTools "connection not preconnected". */}
         <link rel="preconnect" href="https://www.googletagmanager.com" />
