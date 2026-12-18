@@ -96,7 +96,7 @@ export default function ChatbotEmpresasPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Durante años, "chatbot" fue sinónimo de aquellos formularios rígidos que solo entendían tres frases y frustraban a todo el que intentaba usarlos. Esa etapa terminó. Con más de 800 millones de personas usando ChatGPT cada semana, los usuarios ya están acostumbrados a conversar con una máquina que entiende lenguaje natural. Y esperan lo mismo cuando escriben a tu empresa.
+            Durante años, «chatbot» fue sinónimo de aquellos formularios rígidos que solo entendían tres frases y frustraban a todo el que intentaba usarlos. Esa etapa terminó. Con más de 800 millones de personas usando ChatGPT cada semana, los usuarios ya están acostumbrados a conversar con una máquina que entiende lenguaje natural. Y esperan lo mismo cuando escriben a tu empresa.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué el chatbot empresarial ha cambiado en los últimos dos años</h2>
@@ -110,7 +110,7 @@ export default function ChatbotEmpresasPage() {
           <p>Elegir el nivel correcto es una decisión de negocio, no técnica. Depende de qué consultas recibes y de qué quieres que resuelva sin intervención humana.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">El problema del chatbot genérico que todos van a intentar venderte</h2>
-          <p>En los próximos meses te van a ofrecer decenas de chatbots "con IA". La mayoría son la misma plataforma genérica con tu logo encima. Un chatbot genérico responde con información de internet o con lo que el proveedor decidió cargar, y eso se nota: da respuestas vagas, se equivoca en detalles de tu negocio y genera desconfianza.</p>
+          <p>En los próximos meses te van a ofrecer decenas de chatbots «con IA». La mayoría son la misma plataforma genérica con tu logo encima. Un chatbot genérico responde con información de internet o con lo que el proveedor decidió cargar, y eso se nota: da respuestas vagas, se equivoca en detalles de tu negocio y genera desconfianza.</p>
           <p>La diferencia real está en el entrenamiento. Un chatbot entrenado con tu contenido propio —tus servicios, tus condiciones, tu forma de trabajar— responde como lo haría alguien de tu equipo. Es la misma lógica que aplicamos cuando usamos <Link href="/chatgpt-para-marketing-digital/" className="text-accent-500 hover:underline">ChatGPT para marketing digital</Link>: la herramienta vale lo que vale el contexto que le das.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué puede automatizar un chatbot para tu empresa</h2>
@@ -124,7 +124,7 @@ export default function ChatbotEmpresasPage() {
           <p>Cuando cada consulta atendida a tiempo puede convertirse en una venta o un lead cualificado, el retorno no está solo en el ahorro de horas, sino en las oportunidades que hoy se pierden porque nadie respondió a tiempo. Ese es el cálculo que conviene hacer antes de descartarlo por precio.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Cumplimiento legal: lo que no puedes ignorar</h2>
-          <p>Aquí está la parte que casi nadie te va a contar cuando intente venderte un chatbot. El artículo 50 del Reglamento Europeo de Inteligencia Artificial (AI Act) entra en vigor en agosto de 2026 y establece obligaciones de transparencia concretas para los sistemas que interactúan con personas.</p>
+          <p>Aquí está la parte que casi nadie te va a contar cuando intente venderte un chatbot. El artículo 50 del Reglamento Europeo de Inteligencia Artificial (AI Act) es aplicable desde el 2 de agosto de 2026 y establece obligaciones de transparencia concretas para los sistemas que interactúan con personas.</p>
           <p>En la práctica, tu chatbot debe cumplir cuatro elementos mínimos: informar de forma clara de que el usuario está hablando con una IA y no con una persona, hacerlo de manera comprensible, hacerlo en el momento de la interacción y respetar el tratamiento de datos del usuario. No es un detalle estético: es una obligación legal. Implementar un chatbot sin tener esto resuelto es exponerse a un riesgo innecesario.</p>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
