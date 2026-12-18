@@ -29,7 +29,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-chatgpt-para-marketing-digital.jpg",
   url: "https://www.mktweb360.com/agentes-ia-marketing-que-son-como-usarlos-en-tu-negocio/",
   mainEntityOfPage: "https://www.mktweb360.com/agentes-ia-marketing-que-son-como-usarlos-en-tu-negocio/",
@@ -95,7 +95,7 @@ export default function AgentesIaMarketingPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Qué son los agentes de IA y en qué se diferencian de ChatGPT</h2>
           <p>ChatGPT responde en una conversación: le preguntas y te contesta. Un agente de IA va un paso más allá. Recibe un objetivo — por ejemplo, «resume las menciones de mi marca esta semana y envíame un correo» — y ejecuta por su cuenta los pasos necesarios: busca la información, la ordena, redacta el mensaje y lo envía. No necesitas darle cada instrucción una por una.</p>
-          <p>La diferencia clave es la autonomía. Mientras un chatbot espera tu siguiente pregunta, un agente encadena acciones para cumplir una meta. Por eso el mercado se mueve tan rápido: Gartner estima que el 40% del software empresarial tendrá agentes de IA integrados en 2026, e IBM señala que el 75% de los ejecutivos planea invertir en IA agéntica.</p>
+          <p>La diferencia clave es la autonomía. Mientras un chatbot espera tu siguiente pregunta, un agente encadena acciones para cumplir una meta. Por eso el mercado se mueve tan rápido: <a href="https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Gartner</a> prevé (agosto de 2025) que el 40% de las aplicaciones empresariales incluirán agentes de IA específicos para tareas a finales de 2026, frente a menos del 5% en 2025, e <a href="https://newsroom.ibm.com/2025-06-10-IBM-Study-Businesses-View-AI-Agents-as-Essential,-Not-Just-Experimental" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">IBM</a> publicó en junio de 2025 que el 70% de los 2.900 directivos encuestados considera importante la IA agéntica para el futuro de su organización. Son previsiones y encuestas a grandes empresas, no mediciones de pymes.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué tareas de marketing puede hacer un agente de IA hoy</h2>
           <p>Las aplicaciones prácticas ya son concretas: monitorizar menciones de marca, generar borradores de contenido, clasificar leads según su interés, enviar emails de seguimiento personalizados, crear reportes de campañas o publicar en redes en los horarios programados. También pueden responder preguntas frecuentes de clientes a través del chat de tu web.</p>
