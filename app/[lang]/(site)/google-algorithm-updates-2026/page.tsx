@@ -39,7 +39,7 @@ const FAQS_EN = [
   },
   {
     q: "What are AI Overviews and how do they affect organic traffic?",
-    a: "AI Overviews are AI-generated responses that Google displays above organic results in more than 58% of searches. For informational searches they may reduce clicks. For commercial searches with buying intent the impact is smaller.",
+    a: "AI Overviews are AI-generated responses that Google displays above organic results in part of searches; according to Similarweb (TechCrunch, 27/07/2026) they appeared in around 43%, although the figure varies by study and query type. For informational searches they may reduce clicks. For commercial searches with buying intent the impact is smaller.",
   },
   {
     q: "Does link building still work in 2026?",
@@ -58,7 +58,7 @@ const FAQS_FR = [
   },
   {
     q: "Que sont les AI Overviews et comment affectent-ils le trafic organique ?",
-    a: "Les AI Overviews sont les réponses générées par IA que Google affiche au-dessus des résultats organiques dans plus de 58 % des recherches. Pour les recherches informationnelles, ils peuvent réduire les clics. Pour les recherches commerciales avec une intention d'achat, l'impact est moindre.",
+    a: "Les AI Overviews sont les réponses générées par IA que Google affiche au-dessus des résultats organiques dans une partie des recherches ; selon Similarweb (TechCrunch, 27/07/2026), ils apparaissaient dans environ 43 %, mais le chiffre varie selon l'étude et le type de requête. Pour les recherches informationnelles, ils peuvent réduire les clics. Pour les recherches commerciales avec une intention d'achat, l'impact est moindre.",
   },
   {
     q: "Le link building fonctionne-t-il encore en 2026 ?",
@@ -113,8 +113,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           {isEn
-            ? "This year's updates have followed two clear lines: improving the quality of the responses Google delivers directly to the user and reinforcing detection of low-value content. AI Overviews, now present in more than 58% of searches, have changed how many users interact with results before clicking."
-            : "Les mises à jour de cette année ont suivi deux lignes claires : améliorer la qualité des réponses que Google délivre directement à l'utilisateur et renforcer la détection du contenu de faible valeur. Les AI Overviews, désormais présents dans plus de 58 % des recherches, ont changé la façon dont de nombreux utilisateurs interagissent avec les résultats avant de cliquer."}
+            ? "This year's updates have followed two clear lines: improving the quality of the responses Google delivers directly to the user and reinforcing detection of low-value content. AI Overviews, present according to Similarweb in around 43% of searches (the figure varies by study), have changed how many users interact with results before clicking."
+            : "Les mises à jour de cette année ont suivi deux lignes claires : améliorer la qualité des réponses que Google délivre directement à l'utilisateur et renforcer la détection du contenu de faible valeur. Les AI Overviews, présents selon Similarweb dans environ 43 % des recherches (le chiffre varie selon l'étude), ont changé la façon dont de nombreux utilisateurs interagissent avec les résultats avant de cliquer."}
         </p>
         <p className="text-gray-700 leading-relaxed mb-6">
           {isEn
