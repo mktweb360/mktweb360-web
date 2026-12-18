@@ -49,7 +49,7 @@ const FAQS_EN = [
   },
   {
     q: "How do I know if I am paying too much?",
-    a: "Check whether you can measure the return. According to Esconzeta (2026), 68% of SMEs with an agency are unable to calculate the ROI of their investment. If you do not know what your spend is generating, the problem is not the price — it is the lack of measurement and transparency.",
+    a: "Check whether you can measure the return. Ask from the start what will be measured (calls, forms, sales) and with which tool. If you do not know what your spend is generating, the problem is not the price — it is the lack of measurement and transparency.",
   },
 ];
 
@@ -72,7 +72,7 @@ const FAQS_FR = [
   },
   {
     q: "Comment savoir si je paie trop cher ?",
-    a: "Vérifiez si vous pouvez mesurer le retour. Selon Esconzeta (2026), 68 % des PME avec une agence ne sont pas capables de calculer le ROI de leur investissement. Si vous ne savez pas ce que génère ce que vous payez, le problème n'est pas le prix — c'est le manque de mesure et de transparence.",
+    a: "Vérifiez si vous pouvez mesurer le retour. Demandez dès le départ ce qui sera mesuré (appels, formulaires, ventes) et avec quel outil. Si vous ne savez pas ce que génère ce que vous payez, le problème n'est pas le prix — c'est le manque de mesure et de transparence.",
   },
 ];
 
