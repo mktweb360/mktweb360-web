@@ -29,7 +29,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-seo.jpg",
   url: "https://www.mktweb360.com/seo-en-la-era-de-la-ia-como-posicionarse-cuando-google-usa-gemini/",
   mainEntityOfPage: "https://www.mktweb360.com/seo-en-la-era-de-la-ia-como-posicionarse-cuando-google-usa-gemini/",
@@ -94,7 +94,7 @@ export default function SeoEraIaPage() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué ha cambiado en Google con la integración de Gemini</h2>
-          <p>Con Gemini integrado, Google ha pasado de mostrar diez enlaces azules a construir respuestas sintetizadas a partir de múltiples fuentes. Los AI Overviews aparecen ya en más del 58% de las búsquedas y ocupan el espacio más visible de la página, empujando los resultados orgánicos hacia abajo.</p>
+          <p>Con Gemini integrado, Google ha pasado de mostrar diez enlaces azules a construir respuestas sintetizadas a partir de múltiples fuentes. Según Similarweb (recogido por TechCrunch el 27/07/2026), los AI Overviews aparecían en torno al 43% de las búsquedas, aunque la cifra varía según el estudio y el tipo de consulta. Cuando aparecen, ocupan el espacio más visible de la página y empujan los resultados orgánicos hacia abajo.</p>
           <p>Para el usuario esto suele ser cómodo: obtiene una respuesta inmediata sin navegar. Para las webs, el reto es doble: ya no basta con posicionar, ahora también hay que ser la fuente que la IA elige para construir su respuesta. Es un cambio de mentalidad que conecta el SEO clásico con el <Link href="/geo-posicionamiento-ia/" className="text-accent-500 hover:underline">posicionamiento en IA</Link>.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué tipos de búsquedas siguen generando tráfico orgánico</h2>
