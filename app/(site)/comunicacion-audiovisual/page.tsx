@@ -77,9 +77,9 @@ export default function ComunicacionAudiovisualPage() {
           <h2 className="text-2xl font-bold text-primary-600 mb-4">Por qué el vídeo importa en tu estrategia digital</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-4">
             {[
-              { stat: "82%", label: "del tráfico global de internet es vídeo" },
-              { stat: "6x", label: "más probabilidad de conversión con vídeo en landing page" },
-              { stat: "3x", label: "más engagement en redes sociales frente a imágenes estáticas" },
+              { stat: "Muestra", label: "tu trabajo, tu equipo y tus resultados tal como son" },
+              { stat: "Explica", label: "en minutos lo que un texto necesita páginas para contar" },
+              { stat: "Reutiliza", label: "una misma grabación en web, redes, correo y anuncios" },
             ].map((item) => (
               <div key={item.stat} className="text-center">
                 <p className="text-4xl font-bold text-accent-500 mb-1">{item.stat}</p>
@@ -88,7 +88,7 @@ export default function ComunicacionAudiovisualPage() {
             ))}
           </div>
           <p className="text-gray-700 leading-relaxed mt-4">
-            Una empresa sin presencia audiovisual profesional transmite desconfianza en un entorno digital donde la competencia sí la tiene. El vídeo no es un extra — es un componente esencial de cualquier estrategia de marketing que funcione hoy.
+            En un entorno digital donde muchos competidores ya enseñan su trabajo en vídeo, no hacerlo puede restar confianza. El vídeo no sustituye al resto de la estrategia, pero es una pieza que ayuda a explicar, a generar confianza y a reutilizar contenido en varios canales; su efecto concreto depende de cada negocio y se mide con tus propias analíticas.
           </p>
         </section>
 
