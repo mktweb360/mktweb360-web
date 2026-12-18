@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-chatgpt-para-marketing-digital.jpg",
   url: "https://www.mktweb360.com/atencion-cliente-24-7-pymes-sin-contratar-personal/",
   mainEntityOfPage: "https://www.mktweb360.com/atencion-cliente-24-7-pymes-sin-contratar-personal/",
@@ -96,16 +96,16 @@ export default function AtencionCliente247Page() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">El coste real de no tener atención fuera del horario laboral</h2>
-          <p>Hasta el 70% de los carritos de compra se abandonan, y una parte importante ocurre porque el cliente tiene una duda que nadie resuelve en el momento. Cuando la respuesta llega demasiado tarde, el interés ya se ha enfriado y la venta se pierde.</p>
-          <p>La velocidad de respuesta es determinante: responder en los primeros 5 minutos puede multiplicar por 9 la conversión frente a hacerlo horas después. Fuera del horario laboral, sin un sistema automatizado, ese margen simplemente no existe y cada consulta nocturna es una oportunidad que se evapora.</p>
+          <p>Según la recopilación de estudios de <a href="https://baymard.com/lists/cart-abandonment-rate" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Baymard Institute</a>, la tasa media documentada de abandono de carritos online ronda el 70 %. Los motivos son varios (costes inesperados, registro obligatorio, entrega lenta…) y no podemos atribuir una parte concreta a las dudas sin respuesta, pero una duda que nadie resuelve a tiempo es una de las causas evitables. Cuando la respuesta llega demasiado tarde, el interés se enfría y la venta puede perderse.</p>
+          <p>La rapidez de respuesta importa: cuanto antes contestas a una persona interesada, más probable es que siga contigo. No citamos una cifra concreta porque los estudios que circulan varían mucho según el sector y la forma de medir. Fuera del horario laboral, sin un sistema automatizado, ese margen no existe y cada consulta nocturna queda esperando.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué el chatbot es diferente del live chat y del teléfono de guardia</h2>
           <p>El live chat depende de que haya una persona conectada, y el teléfono de guardia depende de que alguien esté disponible a cualquier hora. Ambos tienen un límite humano: cansancio, horarios y coste. El chatbot no tiene ese límite.</p>
           <p>Un chatbot responde al instante, a cualquier hora, sin importar cuántas personas escriban a la vez. No sustituye la atención humana en los casos complejos, pero se ocupa de todo lo que no requiere criterio, que suele ser la mayoría del volumen. Es una pieza más dentro de una estrategia de <Link href="/ia-aplicada-al-marketing/" className="text-accent-500 hover:underline">IA aplicada al marketing</Link>.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué tipos de consultas puede resolver un chatbot autónomamente</h2>
-          <p>Un chatbot bien configurado resuelve por sí solo entre el 65% y el 70% de las consultas: horarios, precios, disponibilidad, estado de un pedido, preguntas frecuentes, condiciones de un servicio o pasos para completar una compra. Son preguntas repetitivas que consumen mucho tiempo del equipo y que el bot atiende en segundos.</p>
-          <p>Ese porcentaje libera al equipo humano para lo que realmente aporta valor: las conversaciones complejas, las negociaciones y los casos delicados. Además, muchas de esas consultas resueltas se convierten en oportunidades comerciales, algo clave cuando el objetivo es <Link href="/como-generar-leads-calidad-pyme/" className="text-accent-500 hover:underline">generar leads de calidad</Link>.</p>
+          <p>Un chatbot bien configurado puede resolver por sí solo las consultas repetitivas: horarios, disponibilidad, estado de un pedido, preguntas frecuentes, condiciones de un servicio o pasos para completar una compra. El porcentaje exacto depende de tu negocio y de lo bien que esté cargada la información, así que lo razonable es medirlo en tus propias conversaciones durante las primeras semanas en vez de fiarse de una cifra genérica.</p>
+          <p>Resolver esas consultas libera al equipo humano para lo que realmente aporta valor: las conversaciones complejas, las negociaciones y los casos delicados. Además, muchas de esas consultas resueltas se convierten en oportunidades comerciales, algo clave cuando el objetivo es <Link href="/como-generar-leads-calidad-pyme/" className="text-accent-500 hover:underline">generar leads de calidad</Link>.</p>
 
           <BlogBanner variant="default" />
 
