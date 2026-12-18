@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         ? "Why Appearing in ChatGPT and Gemini Matters More Than SEO in 2026 | Mkt Web 360"
         : "Pourquoi Apparaître dans ChatGPT et Gemini Compte Plus que le SEO en 2026 | Mkt Web 360",
       description: isEn
-        ? "Millions of people no longer search on Google. They ask ChatGPT, Perplexity or Gemini. If your business doesn't appear in their responses, you're losing clients without knowing it."
-        : "Des millions de personnes ne cherchent plus sur Google. Ils demandent à ChatGPT, Perplexity ou Gemini. Si votre entreprise n'apparaît pas dans leurs réponses, vous perdez des clients sans le savoir.",
+        ? "More and more people ask ChatGPT, Perplexity or Gemini instead of, or besides, searching on Google. If your business doesn't appear in their responses, you may be missing clients without knowing it."
+        : "De plus en plus de personnes interrogent ChatGPT, Perplexity ou Gemini au lieu de, ou en plus de, chercher sur Google. Si votre entreprise n'apparaît pas dans leurs réponses, vous passez peut-être à côté de clients sans le savoir.",
       type: "article",
       url: `https://www.mktweb360.com/${lang}/why-appearing-in-chatgpt-gemini-matters-more-seo-2026/`,
       images: [{ url: "https://www.mktweb360.com/og-que-es-geo-generative-engine-optimization.jpg", width: 1200, height: 630 }],
@@ -60,7 +60,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         },
         {
           q: "How many people use ChatGPT to search for things in 2026?",
-          a: "ChatGPT surpasses 800 million weekly users in 2026. Millions of people use it to resolve queries, compare products, ask for supplier recommendations and make purchase decisions, especially in B2B sectors and professional services.",
+          a: "OpenAI announced in February 2026 that ChatGPT had reached 900 million weekly active users (reported by TechCrunch). Many people use it to resolve queries, compare products and ask for recommendations; we do not have a verified breakdown of how many do so for purchase decisions or by sector.",
         },
         {
           q: "Can an SME or freelancer appear in ChatGPT's responses?",
@@ -82,7 +82,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         },
         {
           q: "Combien de personnes utilisent ChatGPT pour chercher des informations en 2026 ?",
-          a: "ChatGPT dépasse les 800 millions d'utilisateurs hebdomadaires en 2026. Des millions de personnes l'utilisent pour résoudre des doutes, comparer des produits, demander des recommandations de fournisseurs et prendre des décisions d'achat, notamment dans les secteurs B2B et les services professionnels.",
+          a: "OpenAI a annoncé en février 2026 que ChatGPT avait atteint 900 millions d'utilisateurs actifs hebdomadaires (selon TechCrunch). Beaucoup l'utilisent pour résoudre des doutes, comparer des produits et demander des recommandations ; nous n'avons pas de répartition vérifiée de ceux qui l'utilisent pour des décisions d'achat ou par secteur.",
         },
         {
           q: "Une PME ou un indépendant peut-il apparaître dans les réponses de ChatGPT ?",
@@ -150,9 +150,9 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
               </>
             ) : (
               <>
-                Des millions de personnes ne tapent plus de requêtes dans Google — elles demandent directement à
-                ChatGPT, Perplexity ou Gemini. Si votre entreprise n&apos;apparaît pas dans ces réponses, vous perdez
-                des clients sans même le savoir.{" "}
+                De plus en plus de personnes ne se limitent plus à Google — elles demandent aussi directement à
+                ChatGPT, Perplexity ou Gemini. Si votre entreprise n&apos;apparaît pas dans ces réponses, vous passez
+                peut-être à côté de clients sans même le savoir.{" "}
                 <Link href={`/${lang}/${langSlug(lang, "geo-optimisation-moteurs-generatifs")}/`} className="text-accent-500 hover:underline">
                   Le GEO ou positionnement IA
                 </Link>{" "}
@@ -176,18 +176,18 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p>
             {isEn
-              ? "The behavioural shift is not a forecast: it has already happened. ChatGPT surpasses 800 million weekly users, and a growing portion of those people use it for exactly what they previously used Google for: resolving queries, comparing products and asking for supplier recommendations. Gartner estimates that searches on the traditional search engine will fall by around 25% before the end of 2026, precisely because part of those queries are migrating to conversational assistants."
-              : "Le changement de comportement n'est pas une prévision : il a déjà eu lieu. ChatGPT dépasse les 800 millions d'utilisateurs hebdomadaires, et une partie croissante de ces personnes l'utilise exactement pour ce qu'ils utilisaient Google auparavant : résoudre des doutes, comparer des produits et demander des recommandations de fournisseurs. Gartner estime que les recherches sur le moteur de recherche traditionnel chuteront d'environ 25 % avant la fin 2026, précisément parce qu'une partie de ces requêtes migrent vers les assistants conversationnels."}
+              ? "The behaviour is already changing: OpenAI reported 900 million weekly active ChatGPT users in February 2026, and part of them use it for things they used to do on Google, such as resolving queries or comparing products. In February 2024, Gartner predicted that traditional search engine volume would fall 25% by 2026 as AI chatbots take over some queries. That is a forecast, not a confirmed result, and it has been questioned, so we treat it as a signal of direction, not a fact (sources at the end)."
+              : "Le comportement évolue déjà : OpenAI a annoncé 900 millions d'utilisateurs actifs hebdomadaires de ChatGPT en février 2026, et une partie d'entre eux l'utilise pour ce qu'ils faisaient auparavant sur Google, comme résoudre des doutes ou comparer des produits. En février 2024, Gartner prévoyait que le volume des moteurs de recherche traditionnels baisserait de 25 % d'ici 2026 à mesure que les chatbots IA absorbent une partie des requêtes. C'est une prévision, pas un résultat confirmé, et elle a été contestée : nous la traitons comme un signal d'orientation, pas comme un fait (sources en fin de page)."}
           </p>
           <p>
             {isEn
-              ? "And it is not just about independent assistants. Google integrates its own generative responses — AI Overviews — in 58% of searches. That means even when the user stays in Google, they often get an AI-drafted response before scrolling down to the organic results. The search interface has changed, and with it the rules of visibility."
-              : "Et il ne s'agit pas seulement d'assistants indépendants. Google intègre ses propres réponses génératives, les AI Overviews, dans 58 % des recherches. Cela signifie que même lorsque l'utilisateur reste sur Google, il obtient souvent une réponse rédigée par l'IA avant de faire défiler les résultats organiques. L'interface de la recherche a changé, et avec elle les règles de la visibilité."}
+              ? "And it is not just about independent assistants. Google integrates its own generative responses — AI Overviews. Measurements of how often they appear vary by study and period; Similarweb, for example, reported them in 43% of Google searches in mid-2026. That means that even when the user stays in Google, they may get an AI-drafted response before scrolling down to the organic results. The search interface has changed, and with it the rules of visibility."
+              : "Et il ne s'agit pas seulement d'assistants indépendants. Google intègre ses propres réponses génératives, les AI Overviews. Les mesures de leur fréquence varient selon l'étude et la période ; Similarweb, par exemple, les a observées dans 43 % des recherches Google à la mi-2026. Cela signifie que même lorsque l'utilisateur reste sur Google, il peut obtenir une réponse rédigée par l'IA avant de faire défiler les résultats organiques. L'interface de la recherche a changé, et avec elle les règles de la visibilité."}
           </p>
           <p>
             {isEn
-              ? "In professional decisions the phenomenon is even more pronounced: 94% of B2B buying groups use generative AI before speaking with a supplier. When that buyer asks the machine who can help them, your brand either appears in the response or, simply, does not exist in that conversation."
-              : "Dans les décisions professionnelles, le phénomène est encore plus accentué : 94 % des groupes d'achat B2B utilisent l'IA générative avant de parler à un fournisseur. Quand cet acheteur demande à la machine qui peut l'aider, votre marque apparaît dans la réponse ou, simplement, n'existe pas dans cette conversation."}
+              ? "In professional decisions, Forrester's 2026 Business Buyers' Insights Survey (nearly 17,000 buyers worldwide) found that, among buyers who use AI, 85% said it accelerated the process, but 48% encountered unreliable or inaccurate information and 99% took steps to validate what AI told them. So when a buyer asks an assistant who can help, being mentioned matters, but so does having verifiable information that backs you up."
+              : "Dans les décisions professionnelles, l'enquête 2026 Business Buyers' Insights de Forrester (près de 17 000 acheteurs dans le monde) indique que, parmi les acheteurs qui utilisent l'IA, 85 % estiment qu'elle a accéléré le processus, mais 48 % ont rencontré des informations peu fiables ou inexactes et 99 % ont vérifié ce que l'IA leur disait. Quand un acheteur demande à un assistant qui peut l'aider, être mentionné compte donc, mais avoir des informations vérifiables qui vous appuient aussi."}
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">
@@ -316,6 +316,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             {isEn
               ? "Some wonder whether this means the classic search engine is finished. The short answer is no: it is alive, but now coexists with a new channel where visibility is earned differently. The sensible approach is not to choose between SEO and GEO, but to work both as a single digital presence strategy."
               : "Certains se demandent si cela signifie que le moteur de recherche classique est terminé. La réponse courte est non : il est vivant, mais coexiste désormais avec un nouveau canal où la visibilité se gagne d'une autre façon. L'approche sensée n'est pas de choisir entre SEO et GEO, mais de travailler les deux comme une seule stratégie de présence numérique."}
+          </p>
+
+          <h2 className="text-2xl font-bold text-primary-600">
+            {isEn ? "Sources" : "Sources"}
+          </h2>
+          <p>
+            <a href="https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">TechCrunch — ChatGPT 900M weekly active users (27/02/2026)</a> · <a href="https://www.gartner.com/en/newsroom/press-releases/2024-02-19-gartner-predicts-search-engine-volume-will-drop-25-percent-by-2026-due-to-ai-chatbots-and-other-virtual-agents" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Gartner — forecast of 25% drop in search volume (19/02/2024)</a> · <a href="https://techcrunch.com/2026/07/27/googles-ai-search-is-rapidly-becoming-the-default-new-data-shows/" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">TechCrunch / Similarweb — AI Overviews in 43% of searches (07/2026)</a> · <a href="https://www.forrester.com/blogs/state-of-business-buying-ai-shapes-the-journey-but-trust-drives-decisions/" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Forrester — State of Business Buying 2026</a>
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">
