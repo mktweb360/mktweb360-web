@@ -35,7 +35,7 @@ const FAQS_EN = [
   },
   {
     q: "How does the end of third-party cookies affect attribution?",
-    a: "It complicates things. Cross-session, cross-device and cross-channel attribution becomes more opaque without third-party cookies. Solutions include: conversion modelling (GA4 and Google Ads do this automatically when data gaps exist), Google Enhanced Conversions, and Meta's Conversions API. For SMEs, ensure first-party tracking is correctly set up and rely on trends, not exact attributions.",
+    a: "It complicates things wherever third-party cookies are blocked or consent is not given (Safari, Firefox, users who decline them); Chrome has not removed them so far. Cross-session, cross-device and cross-channel attribution becomes more opaque without third-party cookies. Solutions include: conversion modelling (GA4 and Google Ads do this automatically when data gaps exist), Google Enhanced Conversions, and Meta's Conversions API. For SMEs, ensure first-party tracking is correctly set up and rely on trends, not exact attributions.",
   },
   {
     q: "What is the difference between GA4 and Google Ads in attribution?",
@@ -54,7 +54,7 @@ const FAQS_FR = [
   },
   {
     q: "Comment la fin des cookies tiers affecte-t-elle l'attribution ?",
-    a: "Ça complique les choses. L'attribution inter-sessions, inter-appareils et inter-canaux devient plus opaque sans cookies tiers. Les solutions incluent : la modélisation des conversions (GA4 et Google Ads le font automatiquement), Enhanced Conversions de Google et Conversions API de Meta. Pour les PME, assurez-vous d'avoir un tracking first-party bien configuré.",
+    a: "Ça complique les choses partout où les cookies tiers sont bloqués ou sans consentement (Safari, Firefox, utilisateurs qui les refusent) ; Chrome ne les a pas supprimés pour l'instant. L'attribution inter-sessions, inter-appareils et inter-canaux devient plus opaque sans cookies tiers. Les solutions incluent : la modélisation des conversions (GA4 et Google Ads le font automatiquement), Enhanced Conversions de Google et Conversions API de Meta. Pour les PME, assurez-vous d'avoir un tracking first-party bien configuré.",
   },
   {
     q: "Quelle est la différence entre GA4 et Google Ads en matière d'attribution ?",
