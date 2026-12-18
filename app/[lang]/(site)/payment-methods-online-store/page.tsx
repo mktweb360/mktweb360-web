@@ -59,8 +59,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "In Europe, the most used payment methods for online purchases are: credit/debit card (Visa, Mastercard) — used by 65–75% of buyers, digital wallets (PayPal, Apple Pay, Google Pay) — 25–40%, bank transfer — 10–15%, and instalment payments (Klarna, Sequra) — growing rapidly, especially for purchases over 100€. Not offering a buyer's preferred method is one of the top causes of checkout abandonment."
-            : "En Europe, les méthodes de paiement les plus utilisées pour les achats en ligne sont : carte de crédit/débit (Visa, Mastercard) — utilisée par 65 à 75% des acheteurs, portefeuilles numériques (PayPal, Apple Pay, Google Pay) — 25 à 40%, virement bancaire — 10 à 15%, et paiement en plusieurs fois (Klarna, Sequra) — en forte croissance, surtout pour les achats au-dessus de 100€. Ne pas offrir la méthode préférée d'un acheteur est l'une des principales causes d'abandon de paiement."}
+            ? "The payment methods most used for online purchases in Europe are cards (Visa, Mastercard), digital wallets (PayPal, Apple Pay, Google Pay), bank transfer and, increasingly, instalment payments (Klarna, Sequra and similar). The exact shares vary by country and by study, so check which methods your own customers use. Not offering a buyer's preferred method is a common cause of checkout abandonment."
+            : "Les méthodes de paiement les plus utilisées pour les achats en ligne en Europe sont les cartes (Visa, Mastercard), les portefeuilles numériques (PayPal, Apple Pay, Google Pay), le virement bancaire et, de plus en plus, le paiement échelonné (Klarna, Sequra et similaires). Les parts exactes varient selon le pays et l'étude : vérifiez quelles méthodes utilisent vos propres clients. Ne pas proposer la méthode préférée d'un acheteur est une cause fréquente d'abandon au paiement."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -70,8 +70,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Stripe is the recommended payment gateway for most European online stores. It accepts cards from 195+ countries, supports Apple Pay, Google Pay, SEPA direct debit and many local methods. Commission: 1.4% + 0.25€ for European cards, 2.9% + 0.25€ for non-European cards. No setup fee, no monthly fee, no contract. WooCommerce and Shopify both have official Stripe plugins."
-            : "Stripe est la passerelle de paiement recommandée pour la plupart des boutiques en ligne européennes. Elle accepte les cartes de 195+ pays, prend en charge Apple Pay, Google Pay, le débit SEPA et de nombreuses méthodes locales. Commission : 1,4% + 0,25€ pour les cartes européennes, 2,9% + 0,25€ pour les cartes non européennes. Pas de frais d'installation, pas de frais mensuels, pas de contrat. WooCommerce et Shopify ont tous deux des plugins Stripe officiels."}
+            ? "Stripe is a widely used payment gateway for European online stores. It supports cards, Apple Pay, Google Pay, SEPA direct debit and many local methods. According to its Spanish pricing page, the standard rate for EEA cards is 1.5% + 0.25€ per transaction, with no setup fee; other cards and methods have different rates, so check its current pricing. WooCommerce and Shopify both have official Stripe plugins."
+            : "Stripe est une passerelle de paiement très utilisée par les boutiques en ligne européennes. Elle prend en charge les cartes, Apple Pay, Google Pay, le débit SEPA et de nombreuses méthodes locales. Selon sa page de tarifs en Espagne, le tarif standard pour les cartes de l'EEE est de 1,5% + 0,25€ par transaction, sans frais d'installation ; les autres cartes et méthodes ont d'autres tarifs, consultez donc sa grille actuelle. WooCommerce et Shopify ont tous deux des plugins Stripe officiels."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
@@ -86,8 +86,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "PayPal remains important for buyer confidence — many buyers feel more protected using PayPal and will specifically choose stores that accept it. Commission: 3.49% + 0.49€ per transaction (higher than Stripe for card payments). Apple Pay and Google Pay require no extra setup if you use Stripe — they activate automatically through Stripe's payment element."
-            : "PayPal reste important pour la confiance des acheteurs — de nombreux acheteurs se sentent plus protégés en utilisant PayPal et choisissent spécifiquement les boutiques qui l'acceptent. Commission : 3,49% + 0,49€ par transaction (plus élevé que Stripe pour les paiements par carte). Apple Pay et Google Pay ne nécessitent pas de configuration supplémentaire si vous utilisez Stripe — ils s'activent automatiquement via l'élément de paiement Stripe."}
+            ? "PayPal remains important for buyer confidence — many buyers feel more protected using PayPal. According to its Spanish business fees page, domestic payments received in Spain cost 2.90% + 0.35€, with extra percentages for payments from outside the EEA; card-processing plans have other rates, so check its current fees. Apple Pay and Google Pay can be enabled through Stripe's payment element."
+            : "PayPal reste important pour la confiance des acheteurs — de nombreux acheteurs se sentent plus protégés avec PayPal. Selon sa page de tarifs professionnels en Espagne, les paiements nationaux reçus en Espagne coûtent 2,90% + 0,35€, avec des pourcentages supplémentaires pour les paiements hors EEE ; les formules de traitement de cartes ont d'autres tarifs, consultez donc ses frais actuels. Apple Pay et Google Pay peuvent être activés via le payment element de Stripe."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -97,8 +97,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Buy-now-pay-later (BNPL) significantly increases average order value and conversion for purchases above 100€. Klarna (available across Europe) and Sequra (strong in Spain and Italy) let buyers split payments into 3–12 monthly instalments. The store receives full payment immediately; the BNPL provider assumes the credit risk. Commission: typically 3–5% per transaction."
-            : "Le paiement fractionné (BNPL) augmente significativement la valeur moyenne des commandes et la conversion pour les achats au-dessus de 100€. Klarna (disponible dans toute l'Europe) et Sequra (fort en Espagne et en Italie) permettent aux acheteurs de diviser les paiements en 3 à 12 mensualités. La boutique reçoit le paiement intégral immédiatement ; le prestataire BNPL assume le risque de crédit. Commission : généralement 3 à 5% par transaction."}
+            ? "Buy-now-pay-later (BNPL) can raise average order value and conversion for higher-value purchases, though results depend on the store. Klarna (available across Europe) and Sequra (strong in Spain and Italy) let buyers split payments into 3–12 monthly instalments. The store receives full payment immediately; the BNPL provider assumes the credit risk. Commissions vary by provider and contract: ask each one for its current rates."
+            : "Le paiement fractionné (BNPL) peut augmenter la valeur moyenne des commandes et la conversion pour les achats plus élevés, selon la boutique. Klarna (disponible dans toute l'Europe) et Sequra (fort en Espagne et en Italie) permettent aux acheteurs de diviser les paiements en 3 à 12 mensualités. La boutique reçoit le paiement intégral immédiatement ; le prestataire BNPL assume le risque de crédit. Les commissions varient selon le prestataire et le contrat : demandez à chacun ses tarifs actuels."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-10 mb-4">
@@ -108,13 +108,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Per 1,000€ in sales: Stripe (European cards) ≈ 14.25€. PayPal ≈ 34.90€. Klarna/Sequra ≈ 30–50€. The difference is meaningful at scale. For a store doing 50,000€/month, switching from PayPal-only to Stripe as primary gateway saves approximately 1,000€/month in fees without any loss of conversion — and likely improves conversion due to the better checkout experience."
-            : "Pour 1 000€ de ventes : Stripe (cartes européennes) ≈ 14,25€. PayPal ≈ 34,90€. Klarna/Sequra ≈ 30 à 50€. La différence est significative à l'échelle. Pour une boutique réalisant 50 000€/mois, passer de PayPal seul à Stripe comme passerelle principale économise environ 1 000€/mois en frais sans aucune perte de conversion — et améliore probablement la conversion grâce à la meilleure expérience de paiement."}
+            ? "For a single 1,000€ sale at the published standard rates: Stripe (EEA card) ≈ 15.25€ and PayPal (domestic payment in Spain) ≈ 29.35€. Rates change and your contract may differ, so run the numbers with your own average ticket and volume before choosing a primary gateway; the difference matters more as volume grows."
+            : "Pour une vente unique de 1 000€ aux tarifs standard publiés : Stripe (carte EEE) ≈ 15,25€ et PayPal (paiement national en Espagne) ≈ 29,35€. Les tarifs évoluent et votre contrat peut différer : faites le calcul avec votre panier moyen et votre volume avant de choisir une passerelle principale ; l'écart pèse davantage quand le volume augmente."}
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           {isEn
-            ? "Recommended setup for most European stores: Stripe as primary gateway (cards + Apple Pay + Google Pay + SEPA), PayPal as optional alternative for buyers who prefer it, and Klarna or Sequra for purchases above 80€. This combination covers 95%+ of European buyer payment preferences."
-            : "Configuration recommandée pour la plupart des boutiques européennes : Stripe comme passerelle principale (cartes + Apple Pay + Google Pay + SEPA), PayPal comme alternative optionnelle pour les acheteurs qui le préfèrent, et Klarna ou Sequra pour les achats au-dessus de 80€. Cette combinaison couvre 95%+ des préférences de paiement des acheteurs européens."}
+            ? "A common setup for European stores: Stripe as primary gateway (cards + Apple Pay + Google Pay + SEPA), PayPal as an optional alternative for buyers who prefer it, and an instalment option such as Klarna or Sequra for higher-value purchases. Adjust it to what your own customers use."
+            : "Une configuration courante pour les boutiques européennes : Stripe comme passerelle principale (cartes + Apple Pay + Google Pay + SEPA), PayPal comme alternative optionnelle pour les acheteurs qui le préfèrent, et une option de paiement échelonné comme Klarna ou Sequra pour les achats plus élevés. Adaptez-la à ce qu'utilisent vos propres clients."}
         </p>
 
         <BlogBanner variant="ecommerce" lang={lang} />
