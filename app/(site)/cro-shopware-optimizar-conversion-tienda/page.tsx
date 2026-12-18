@@ -38,7 +38,7 @@ const articleSchema = {
 };
 
 const FAQS = [
-  { q: "¿Cuál es una buena tasa de conversión en ecommerce?", a: "La media global ronda el 2,7%, pero en España está entre el 1% y el 1,4% (DemandSage, 2026). Más que el dato absoluto, importa mejorar el tuyo: subir medio punto puede aumentar las ventas un 50% sin más tráfico." },
+  { q: "¿Cuál es una buena tasa de conversión en ecommerce?", a: "No hay una cifra válida para todos: depende del sector, del precio del producto, del tipo de tráfico y del dispositivo, y las medias que circulan salen de muestras muy distintas. Más que compararte con una media, importa medir y mejorar la tuya: subir medio punto puede aumentar las ventas un 50% sin más tráfico." },
   { q: "¿Qué eventos de GA4 debo medir sí o sí?", a: "Cuatro: view_item, add_to_cart, begin_checkout y purchase. Con ellos se construye el embudo completo y se ve en qué paso exacto se pierde a los compradores." },
   { q: "¿Por qué la gente abandona el carrito?", a: "Por cinco causas habituales: costes inesperados al final, registro obligatorio, checkout largo, desconfianza en el pago e información insuficiente en la ficha. Todas se pueden medir y eliminar." },
   { q: "¿Qué no puede faltar en una ficha de producto?", a: "CTA visible sin scroll en móvil, precio y disponibilidad claros, política de devoluciones en la ficha, de 4 a 6 imágenes reales y reseñas con schema AggregateRating para mostrar estrellas y prueba social." },
@@ -89,7 +89,7 @@ export default function CroShopwarePage() {
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>Atraer tráfico a tu tienda Shopware es solo la mitad del trabajo. La otra mitad —y la más rentable— es conseguir que ese tráfico compre. Subir la conversión no requiere más visitas ni más presupuesto de publicidad: requiere quitar fricción donde el cliente la encuentra. Y casi siempre está en los mismos sitios.</p>
           <h2 className="text-2xl font-bold text-primary-600">La conversión media y por qué la tuya importa</h2>
-          <p>La tasa de conversión media del ecommerce ronda el 2,7% a nivel global, pero en España se sitúa entre el 1% y el 1,4% (DemandSage, 2026). Esto significa que mejorar la conversión tiene un efecto directo y multiplicador: pasar de un 1% a un 1,5% es aumentar las ventas un 50% sin gastar un euro más en captación. Por eso el CRO es la palanca de crecimiento más rentable de una tienda con tráfico.</p>
+          <p>La tasa de conversión de un ecommerce varía mucho según el sector, el precio medio, el tipo de tráfico y el dispositivo, así que conviene medir la propia en lugar de compararse con una media genérica. Lo importante es que mejorar la conversión tiene un efecto directo y multiplicador: pasar de un 1% a un 1,5% es aumentar las ventas un 50% sin gastar un euro más en captación. Por eso el CRO es la palanca de crecimiento más rentable de una tienda con tráfico.</p>
           <h2 className="text-2xl font-bold text-primary-600">Los 4 eventos GA4 imprescindibles</h2>
           <p>No se puede mejorar lo que no se mide. En una tienda Shopware, los cuatro eventos de GA4 que no pueden faltar son: view_item (cuando alguien ve una ficha de producto), add_to_cart (cuando la añade al carrito), begin_checkout (cuando inicia el proceso de compra) y purchase (cuando completa el pedido). Con estos cuatro puntos se construye el embudo y se ve exactamente en qué paso se cae la gente.</p>
           <h2 className="text-2xl font-bold text-primary-600">Las 5 causas reales de abandono</h2>

@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 const FAQS_EN = [
   {
     q: "What is a good conversion rate for an ecommerce store?",
-    a: "The global average is around 2.7%, but in the UK and Spain it ranges between 1% and 1.4% (DemandSage, 2026). More than the absolute figure, what matters is improving your own: gaining half a point can increase sales by 50% without spending more on traffic.",
+    a: "There is no single valid figure: it depends on the sector, the product price, the type of traffic and the device, and the averages in circulation come from very different samples. Rather than comparing yourself to an average, what matters is measuring and improving your own: gaining half a point can increase sales by 50% without spending more on traffic.",
   },
   {
     q: "Which GA4 events should I track without fail?",
@@ -58,7 +58,7 @@ const FAQS_EN = [
 const FAQS_FR = [
   {
     q: "Quel est un bon taux de conversion pour un e-commerce ?",
-    a: "La moyenne mondiale est d'environ 2,7 %, mais en France et en Belgique elle se situe entre 1 % et 1,4 % (DemandSage, 2026). Plus que le chiffre absolu, ce qui compte c'est d'améliorer le vôtre : gagner un demi-point peut augmenter les ventes de 50 % sans dépenser plus en acquisition.",
+    a: "Il n'existe pas de chiffre valable pour tous : cela dépend du secteur, du prix du produit, du type de trafic et de l'appareil, et les moyennes qui circulent proviennent d'échantillons très différents. Plutôt que de vous comparer à une moyenne, l'important est de mesurer et d'améliorer la vôtre : gagner un demi-point peut augmenter les ventes de 50 % sans dépenser plus en acquisition.",
   },
   {
     q: "Quels événements GA4 dois-je mesurer absolument ?",
@@ -115,8 +115,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           {isEn
-            ? "The global average ecommerce conversion rate is around 2.7%, but in the UK and Spain it sits between 1% and 1.4% (DemandSage, 2026). This means improving conversion has a direct multiplier effect: going from 1% to 1.5% means 50% more sales without spending an extra pound on acquisition. That is why CRO is the most profitable growth lever for a store that already has traffic."
-            : "Le taux de conversion moyen du e-commerce est d'environ 2,7 % à l'échelle mondiale, mais en France et en Belgique il se situe entre 1 % et 1,4 % (DemandSage, 2026). Cela signifie qu'améliorer la conversion a un effet multiplicateur direct : passer de 1 % à 1,5 % représente 50 % de ventes supplémentaires sans dépenser un euro de plus en acquisition. C'est pourquoi le CRO est le levier de croissance le plus rentable d'une boutique qui reçoit déjà du trafic."}
+            ? "An ecommerce conversion rate varies a lot by sector, average price, type of traffic and device, so it is better to measure your own than to compare yourself with a generic average. What matters is that improving conversion has a direct multiplier effect: going from 1% to 1.5% means 50% more sales without spending an extra euro on acquisition. That is why CRO is the most profitable growth lever for a store that already has traffic."
+            : "Le taux de conversion d'un e-commerce varie beaucoup selon le secteur, le prix moyen, le type de trafic et l'appareil : mieux vaut mesurer le sien que se comparer à une moyenne générique. L'essentiel est qu'améliorer la conversion a un effet multiplicateur direct : passer de 1 % à 1,5 % représente 50 % de ventes supplémentaires sans dépenser un euro de plus en acquisition. C'est pourquoi le CRO est le levier de croissance le plus rentable d'une boutique qui reçoit déjà du trafic."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-8 mb-3">

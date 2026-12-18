@@ -41,7 +41,7 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Por qué WooCommerce y no Shopify?",
-    a: "Shopify cobra entre el 0,5% y el 2% de cada venta además de su cuota mensual (desde 29€/mes). Con WooCommerce sobre WordPress no pagas comisiones por venta ni licencias mensuales de plataforma. La tienda es tuya, sin ataduras, y puedes migrar de hosting cuando quieras.",
+    a: "Shopify cobra entre el 0,2% y el 2% de cada venta (según el plan y si no usas su pasarela de pago) además de su cuota mensual. Con WooCommerce sobre WordPress no pagas comisiones por venta ni licencias mensuales de plataforma. La tienda es tuya, sin ataduras, y puedes migrar de hosting cuando quieras.",
   },
   {
     q: "¿Cuántos productos puedo tener en la tienda?",
@@ -97,7 +97,7 @@ export default function DisenoWebTiendaOnlinePage() {
 
           <h2 className="text-2xl font-bold text-primary-600">WooCommerce vs Shopify: la diferencia que nadie te cuenta</h2>
           <p>
-            Shopify es una plataforma SaaS: pagas una suscripción mensual (desde 29€ hasta 299€ según el plan) y además cedes entre el 0,5% y el 2% de cada venta que haces a través de la plataforma. Parece poco, pero si vendes 5.000€ al mes y pagas un 1% de comisión, son 50€ extra al mes solo en comisiones — 600€ al año que se suman a la cuota de la plataforma.
+            Shopify es una plataforma SaaS: pagas una suscripción mensual (el importe depende del plan y del país) y además, si no usas su pasarela de pago, cedes entre un 0,2% y un 2% de cada venta según el plan, según su página de precios. Parece poco, pero si vendes 5.000€ al mes y pagas un 1% de comisión, son 50€ extra al mes solo en comisiones — 600€ al año que se suman a la cuota de la plataforma.
           </p>
           <p>
             <strong>WooCommerce es de código abierto y gratuito.</strong> Se instala sobre WordPress, que también es gratuito. Solo pagas el hosting (desde 8-15€/mes para una tienda pequeña) y el dominio. Sin cuotas mensuales de plataforma. Sin comisiones por venta. La tienda es completamente tuya y puedes llevártela a cualquier servidor cuando quieras.
