@@ -256,6 +256,20 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
 
+      <section className="py-16 px-4">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl font-bold text-primary-700 mb-3">
+            {isEn ? "Consent: the condition for messaging on WhatsApp" : "Consentement : la condition pour écrire sur WhatsApp"}
+          </h2>
+          <p className="text-gray-700 leading-relaxed">
+            {isEn
+              ? "According to Meta's official documentation, a business may message someone on the WhatsApp Business Platform only if it has their number and they have confirmed they want messages from that specific business. Each business chooses how to collect it (website, SMS, signed form…) as long as it meets those requirements and applicable law. That is why we plan campaigns only with contacts who have given consent. Source: "
+              : "Selon la documentation officielle de Meta, une entreprise ne peut écrire à une personne sur la WhatsApp Business Platform que si elle dispose de son numéro et que cette personne a confirmé vouloir recevoir des messages de cette entreprise précise. Chaque entreprise choisit la méthode de recueil (site web, SMS, formulaire signé…) tant qu'elle respecte ces exigences et la loi applicable. C'est pourquoi nous ne planifions des campagnes qu'avec des contacts consentants. Source : "}
+            <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in" className="text-accent-600 underline" rel="noopener noreferrer" target="_blank">Meta for Developers, «Get opt-in for WhatsApp»</a>.
+          </p>
+        </div>
+      </section>
+
       <section className="py-16 px-4 mw-skin-band text-white">
         <div className="max-w-3xl mx-auto text-center mb-10">
           <h2 className="text-3xl font-bold mb-4">

@@ -203,6 +203,13 @@ export default function WhatsAppMarketingPage() {
         </section>
 
         {/* Contacto */}
+        <section className="mb-16">
+          <h2 className="text-2xl font-bold text-primary-700 mb-3">Consentimiento: la condición para escribir por WhatsApp</h2>
+          <p className="text-gray-700 leading-relaxed">
+            Según la documentación oficial de Meta, una empresa solo puede escribir a una persona en WhatsApp Business Platform si tiene su número y esa persona ha confirmado que quiere recibir mensajes de esa empresa concreta. El método para recogerlo lo elige cada negocio (web, SMS, formulario firmado…), siempre que cumpla esos requisitos y la ley aplicable. Por eso nuestras campañas se plantean solo con contactos que han dado su consentimiento. Fuente: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in" className="text-accent-600 underline" rel="noopener noreferrer" target="_blank">Meta for Developers, «Get opt-in for WhatsApp»</a>.
+          </p>
+        </section>
+
         <section id="contacto" className="mw-skin-cta text-white rounded-3xl p-8">
           <h2 className="text-2xl font-bold mb-4">Tu próximo cliente está en WhatsApp</h2>
           <p className="text-primary-200 mb-6">Cuéntanos tu negocio y diseñamos una estrategia de WhatsApp Marketing adaptada a tus objetivos.</p>
