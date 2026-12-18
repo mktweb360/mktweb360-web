@@ -32,7 +32,7 @@ const FAQS = [
   { q: "¿Podéis eliminar reseñas negativas de Google?",
     a: "Las reseñas solo se pueden eliminar si incumplen las políticas de Google: contenido falso, spam, conflicto de intereses o lenguaje inapropiado. Tramitamos la solicitud de eliminación ante Google cuando procede. Para el resto, la mejor estrategia es responder de forma profesional y generar un volumen de reseñas positivas que diluya el impacto de las negativas." },
   { q: "¿Cuánto tiempo tarda en mejorar la reputación online?",
-    a: "Los primeros resultados visibles suelen verse en 60-90 días: mejora en la valoración media, más reseñas recientes y respuestas profesionales a todas las existentes. La mejora en el posicionamiento local de Google Maps como resultado de una mejor reputación tarda entre 3 y 6 meses." },
+    a: "Los primeros cambios (más reseñas recientes y respuestas profesionales a las existentes) pueden notarse en 1-2 meses; la consolidación y el efecto en el posicionamiento local de Google Maps llevan más, orientativamente 3-6 meses. Son plazos de referencia, no una garantía: dependen del punto de partida y del sector." },
   { q: "¿Qué pasa si recibo una reseña negativa falsa de un competidor?",
     a: "Es más frecuente de lo que parece. Documentamos la situación, tramitamos la denuncia ante Google con las pruebas disponibles y aplicamos la respuesta más adecuada mientras se resuelve. También te asesoramos sobre las acciones legales disponibles si el daño es significativo." },
   { q: "¿Gestionáis la reputación en redes sociales también?",
@@ -52,7 +52,7 @@ const faqSchema = {
   "@type": "FAQPage",
   mainEntity: [
     { "@type": "Question", name: "¿Podéis eliminar reseñas negativas de Google?", acceptedAnswer: { "@type": "Answer", text: "Las reseñas solo se pueden eliminar si incumplen las políticas de Google: contenido falso, spam, conflicto de intereses o lenguaje inapropiado. Tramitamos la solicitud de eliminación ante Google cuando procede. Para el resto, la mejor estrategia es responder de forma profesional y generar un volumen de reseñas positivas que diluya el impacto de las negativas." } },
-    { "@type": "Question", name: "¿Cuánto tiempo tarda en mejorar la reputación online?", acceptedAnswer: { "@type": "Answer", text: "Los primeros resultados visibles suelen verse en 60-90 días: mejora en la valoración media, más reseñas recientes y respuestas profesionales a todas las existentes. La mejora en el posicionamiento local de Google Maps como resultado de una mejor reputación tarda entre 3 y 6 meses." } },
+    { "@type": "Question", name: "¿Cuánto tiempo tarda en mejorar la reputación online?", acceptedAnswer: { "@type": "Answer", text: "Los primeros cambios (más reseñas recientes y respuestas profesionales a las existentes) pueden notarse en 1-2 meses; la consolidación y el efecto en el posicionamiento local de Google Maps llevan más, orientativamente 3-6 meses. Son plazos de referencia, no una garantía: dependen del punto de partida y del sector." } },
     { "@type": "Question", name: "¿Qué pasa si recibo una reseña negativa falsa de un competidor?", acceptedAnswer: { "@type": "Answer", text: "Es más frecuente de lo que parece. Documentamos la situación, tramitamos la denuncia ante Google con las pruebas disponibles y aplicamos la respuesta más adecuada mientras se resuelve. También te asesoramos sobre las acciones legales disponibles si el daño es significativo." } },
     { "@type": "Question", name: "¿Gestionáis la reputación en redes sociales también?", acceptedAnswer: { "@type": "Answer", text: "Sí. Monitorizamos menciones en Instagram, Facebook, X (Twitter) y LinkedIn, además de foros y webs de opinión del sector. La gestión de reseñas en Google es el núcleo del servicio, pero la monitorización es completa en todos los canales donde tu marca puede ser mencionada." } },
     { "@type": "Question", name: "¿Cuántas reseñas necesito para posicionar bien en Google Maps?", acceptedAnswer: { "@type": "Answer", text: "No hay un número mínimo oficial, pero Google valora especialmente la combinación de cantidad, valoración media, frecuencia y respuestas del propietario. En sectores de baja competencia local pueden bastar 20-30 reseñas con una media superior a 4,5. En sectores más competitivos (clínicas, restaurantes, servicios del hogar) conviene estar por encima de 50 y mantener un flujo constante de nuevas reseñas." } },
@@ -93,10 +93,10 @@ export default function ReputacionOnlinePage() {
       <section className="mw-skin-band py-6 px-4">
         <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-white">
           {[
-            { value: "93%", label: "consumidores lee reseñas antes de comprar" },
-            { value: "60-90 días", label: "primeros resultados visibles" },
-            { value: "7 plataformas", label: "monitorizadas de forma continua" },
-            { value: "3-6 meses", label: "mejora en Google Maps" },
+            { value: "97%", label: "de consumidores leen reseñas de negocios locales (EE. UU., BrightLocal 2026)" },
+            { value: "1-2 meses", label: "primeros cambios (orientativo, sin garantía)" },
+            { value: "Google y más", label: "plataformas de reseñas y menciones" },
+            { value: "3-6 meses", label: "consolidación (orientativo, sin garantía)" },
           ].map((m) => (
             <div key={m.label}>
               <div className="text-xl font-bold text-accent-400">{m.value}</div>
@@ -112,10 +112,10 @@ export default function ReputacionOnlinePage() {
         <section className="mb-16">
           <h2 className="text-2xl font-bold text-primary-600 mb-6">Por qué la reputación online define tus ventas</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            El 93% de los consumidores lee reseñas online antes de tomar una decisión de compra. Una sola reseña negativa sin respuesta puede costar decenas de clientes potenciales. Y no se trata solo de Google — las menciones en redes sociales, foros y directorios forman una imagen que el usuario construye en segundos antes de decidir si confía en tu empresa.
+            Según la encuesta Local Consumer Review Survey 2026 de BrightLocal (1.002 consumidores adultos de EE. UU.), el 97% lee reseñas de negocios locales y el 89% espera que el propietario las responda; no hay una cifra equivalente publicada para España, así que es una referencia, no un dato local. Una reseña negativa sin respuesta puede restar confianza a quien te está evaluando. Y no se trata solo de Google — las menciones en redes sociales, foros y directorios forman una imagen que el usuario construye en segundos antes de decidir si confía en tu empresa.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            La reputación online no es un activo pasivo — requiere gestión activa y estrategia. Las empresas que responden a todas sus reseñas, positivas y negativas, generan hasta un 45% más de confianza que las que no lo hacen. Y las que mantienen un flujo constante de reseñas recientes posicionan mejor en Google Maps que las que tienen muchas reseñas antiguas sin actividad.
+            La reputación online no es un activo pasivo — requiere gestión activa y estrategia. Responder a las reseñas, positivas y negativas, es lo que los consumidores esperan según esa misma encuesta, y el 74% solo tiene en cuenta reseñas de los últimos tres meses, así que un flujo constante de reseñas recientes importa. Google indica que las reseñas y las valoraciones pueden ayudar al posicionamiento local, pero no se puede pagar ni pedir un mejor posicionamiento. Fuentes: <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">BrightLocal, Local Consumer Review Survey 2026</a> y <a href="https://support.google.com/business/answer/7091?hl=es" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Ayuda de Google Business Profile</a>.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Gestionamos tanto la parte reactiva — responder reseñas de forma profesional, incluyendo las negativas — como la proactiva: generar un sistema de captación de reseñas que funcione de forma automática y sostenida. El objetivo es que cualquier cliente potencial que busque tu empresa encuentre una imagen de confianza antes del primer contacto.
@@ -185,8 +185,8 @@ export default function ReputacionOnlinePage() {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { sector: "Clínicas y salud", desc: "El paciente investiga al médico, dentista o terapeuta antes de pedir cita. Una valoración baja o reseñas sin responder puede suponer perder decenas de nuevos pacientes cada mes." },
-              { sector: "Hostelería y restauración", desc: "El 94% de los comensales revisa las reseñas antes de reservar. En Tripadvisor, Google y The Fork, la gestión activa de la reputación es directamente proporcional a la ocupación." },
+              { sector: "Clínicas y salud", desc: "El paciente investiga al médico, dentista o terapeuta antes de pedir cita. Una valoración baja o reseñas sin responder pueden restar confianza a quien está eligiendo clínica." },
+              { sector: "Hostelería y restauración", desc: "Quien elige dónde comer consulta las reseñas antes de reservar. En Tripadvisor, Google y The Fork, la gestión activa de la reputación ayuda a que te elijan, aunque no podemos prometer una ocupación concreta." },
               { sector: "Servicios profesionales", desc: "Abogados, asesores, consultores. La reputación online es el equivalente digital del boca a boca. Una mala reseña visible puede anular meses de inversión en captación." },
               { sector: "Comercio local y retail", desc: "Las tiendas físicas con mejor reputación en Google Maps reciben más visitas. La valoración media y el número de reseñas influyen directamente en el posicionamiento local." },
               { sector: "Ecommerce", desc: "Las reseñas de producto y de la tienda son el principal factor de conversión en compras online. Gestionamos la reputación tanto en Google como en marketplaces y plataformas de opinión." },
