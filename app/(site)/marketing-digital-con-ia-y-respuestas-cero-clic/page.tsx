@@ -34,7 +34,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-08-04",
-  dateModified: "2026-08-04",
+  dateModified: "2026-12-18",
   url: URL_CANONICAL,
   mainEntityOfPage: URL_CANONICAL,
   inLanguage: "es-ES",
@@ -118,10 +118,10 @@ export default function CeroClicPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Qué es el cero clic y cómo llegamos aquí</h2>
           <p>
-            El término "cero clic" describe las búsquedas que Google (u otro motor) resuelve directamente en la página de resultados sin que el usuario visite ninguna web. Existía antes de la IA — los featured snippets ya lo hacían — pero la generación de respuestas por IA lo amplifica de forma radical.
+            El término «cero clic» describe las búsquedas que Google (u otro motor) resuelve directamente en la página de resultados sin que el usuario visite ninguna web. Existía antes de la IA — los featured snippets ya lo hacían — pero la generación de respuestas por IA lo amplifica de forma radical.
           </p>
           <p>
-            Según datos de SparkToro, más del 60% de las búsquedas en Google ya terminaban en cero clics en 2023. Con la implantación de los AI Overviews, esa proporción ha crecido en búsquedas informacionales. La diferencia ahora es que no es solo Google: ChatGPT tiene cientos de millones de usuarios que preguntan directamente a la IA en lugar de buscar en Google.
+            Según el <a href="https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">estudio de SparkToro de 2024</a> (datos de Datos, de septiembre de 2022 a mayo de 2024), el 59,7 % de las búsquedas en Google en la UE y el 58,5 % en EE. UU. terminaban sin ningún clic; es una muestra de paneles de dispositivos, no una medición de España. Desde entonces los AI Overviews han ampliado las respuestas dentro del buscador, aunque la proporción depende del estudio y de cómo se mida. La diferencia ahora es que no es solo Google: OpenAI declaró en febrero de 2026 que <a href="https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">ChatGPT supera los 900 millones de usuarios semanales</a>, y muchos preguntan directamente a la IA en lugar de buscar en Google.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
@@ -139,10 +139,10 @@ export default function CeroClicPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Qué significa realmente para tu tráfico web</h2>
           <p>
-            El impacto del cero clic no es uniforme. Las búsquedas informacionales — "qué es X", "cómo funciona Y", "diferencia entre A y B" — son las más afectadas. Las búsquedas de fondo de embudo — "comprar X en Madrid", "precio de servicio Y" — mantienen tasas de clic relativamente estables porque el usuario quiere ir a un sitio concreto, no solo una respuesta.
+            El impacto del cero clic no es uniforme. Las búsquedas informacionales — «qué es X», «cómo funciona Y», «diferencia entre A y B» — son las más afectadas. Las búsquedas de fondo de embudo — «comprar X en Madrid», «precio de servicio Y» — mantienen tasas de clic relativamente estables porque el usuario quiere ir a un sitio concreto, no solo una respuesta.
           </p>
           <p>
-            Para una empresa de servicios o una PYME, el efecto más visible es la caída del tráfico de blog en artículos puramente informativos. La visita llega menos, aunque la marca haya aparecido en la respuesta de IA. El reto es que la visibilidad ya no se traduce siempre en clics — y la métrica de "posición en Google" deja de ser suficiente.
+            Para una empresa de servicios o una PYME, el efecto más visible es la caída del tráfico de blog en artículos puramente informativos. La visita llega menos, aunque la marca haya aparecido en la respuesta de IA. El reto es que la visibilidad ya no se traduce siempre en clics — y la métrica de «posición en Google» deja de ser suficiente.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Estrategias para seguir captando clientes</h2>
@@ -160,7 +160,7 @@ export default function CeroClicPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">El GEO como nueva capa de visibilidad</h2>
           <p>
-            Aparecer en la respuesta de ChatGPT cuando alguien pregunta "¿cuál es la mejor agencia de marketing digital en Toledo?" es el equivalente moderno del posicionamiento en la primera página de Google. No siempre genera un clic inmediato — pero construye reconocimiento, credibilidad y, con el tiempo, búsquedas directas de marca.
+            Aparecer en la respuesta de ChatGPT cuando alguien pregunta «¿cuál es la mejor agencia de marketing digital en Toledo?» es el equivalente moderno del posicionamiento en la primera página de Google. No siempre genera un clic inmediato — pero construye reconocimiento, credibilidad y, con el tiempo, búsquedas directas de marca.
           </p>
           <p>
             El GEO no reemplaza al SEO — lo complementa. Las técnicas que favorecen la citación por parte de los modelos de IA son en gran medida las mismas que Google ya valoraba: autoridad, claridad, estructura, datos y experiencia real. Lo que cambia es el canal de distribución del resultado.
