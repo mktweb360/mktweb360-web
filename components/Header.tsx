@@ -86,7 +86,7 @@ const NAV: Record<string, NavContent> = {
         group: "Comunidad",
         services: [
           { key: "social",    label: "Redes Sociales",          href: "/smm-social-media-marketing/",              desc: "Gestión profesional de tus redes" },
-          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/whatsapp-marketing/",                      desc: "98% de tasa de apertura" },
+          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/whatsapp-marketing/",                      desc: "Campañas y automatización con API oficial" },
           { key: "content",   label: "Marketing de Contenidos", href: "/marketing-de-contenidos/",                 desc: "Contenido que posiciona y atrae" },
         ],
       },
@@ -141,7 +141,7 @@ const NAV: Record<string, NavContent> = {
         group: "Community",
         services: [
           { key: "social",    label: "Social Media",            href: "/en/social-media-marketing/",              desc: "Professional social media management" },
-          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/en/whatsapp-marketing-service/",           desc: "98% open rate" },
+          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/en/whatsapp-marketing-service/",           desc: "Campaigns and automation with the official API" },
           { key: "content",   label: "Content Marketing",       href: "/en/content-marketing/",                    desc: "Content that positions and attracts" },
         ],
       },
@@ -196,7 +196,7 @@ const NAV: Record<string, NavContent> = {
         group: "Communauté",
         services: [
           { key: "social",    label: "Réseaux Sociaux",         href: "/fr/marketing-reseaux-sociaux/",              desc: "Gestion professionnelle de vos réseaux" },
-          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/fr/service-whatsapp-marketing/",           desc: "98% de taux d'ouverture" },
+          { key: "whatsapp",  label: "WhatsApp Marketing",      href: "/fr/service-whatsapp-marketing/",           desc: "Campagnes et automatisation via l'API officielle" },
           { key: "content",   label: "Marketing de Contenu",    href: "/fr/marketing-de-contenu/",                 desc: "Contenu qui positionne et attire" },
         ],
       },

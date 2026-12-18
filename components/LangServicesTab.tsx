@@ -42,7 +42,7 @@ const SERVICE_TABS_LANG: Record<string, LangServiceTab[]> = {
       servicios: [
         { title: "Google Ads", desc: "Generate potential customers from day one. Campaigns optimised for your sector.", href: "/en/google-ads-management/", icon: "🎯" },
         { title: "Email Marketing", desc: "The channel with the highest ROI in digital marketing. Automated sequences that convert.", href: "/en/email-marketing-campaigns/", icon: "✉️" },
-        { title: "WhatsApp Marketing", desc: "98% open rate. Communicate with your customers where they already are.", href: "/en/whatsapp-marketing-service/", icon: "💬" },
+        { title: "WhatsApp Marketing", desc: "Campaigns and automation on the official API. Reach your customers where they already are.", href: "/en/whatsapp-marketing-service/", icon: "💬" },
       ],
     },
     {
@@ -117,7 +117,7 @@ const SERVICE_TABS_LANG: Record<string, LangServiceTab[]> = {
       servicios: [
         { title: "Google Ads", desc: "Générez des clients potentiels dès le premier jour.", href: "/fr/gestion-google-ads/", icon: "🎯" },
         { title: "Email Marketing", desc: "Le canal avec le meilleur ROI du marketing digital.", href: "/fr/campagnes-email-marketing/", icon: "✉️" },
-        { title: "WhatsApp Marketing", desc: "98% de taux d'ouverture. Communiquez où vos clients se trouvent.", href: "/fr/service-whatsapp-marketing/", icon: "💬" },
+        { title: "WhatsApp Marketing", desc: "Campagnes et automatisation via l'API officielle. Communiquez où vos clients se trouvent.", href: "/fr/service-whatsapp-marketing/", icon: "💬" },
       ],
     },
     {

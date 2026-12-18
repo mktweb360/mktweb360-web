@@ -11,10 +11,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const isEn = lang === "en";
   return {
     title: isEn
-      ? "WhatsApp Marketing Service: 98% Open Rate"
-      : "WhatsApp Marketing : 98 % de taux d'ouverture",
+      ? "WhatsApp Marketing Service for Businesses"
+      : "WhatsApp Marketing pour entreprises : API et automatisation",
     description: isEn
-      ? "WhatsApp Business API marketing service for businesses. 98% open rate, automated sequences and segmented campaigns to convert more customers."
+      ? "WhatsApp Business API marketing service for businesses: automated sequences, segmented campaigns with customer consent and lead follow-up to sell more."
       : "Marketing WhatsApp pour entreprises avec l'API WhatsApp Business : séquences automatisées, campagnes segmentées et cas d'usage par secteur pour vendre plus.",
     openGraph: openGraphIntl(lang, "whatsapp-marketing-service"),
     alternates: alternatesFor(`/${lang}/whatsapp-marketing-service/`) ?? {
@@ -51,14 +51,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
 
   const metrics = isEn
     ? [
-        { value: "98%", label: "open rate" },
-        { value: "3x", label: "more conversions than email" },
+        { value: "Direct", label: "conversation channel" },
+        { value: "Opt-in", label: "only contacts who agree" },
         { value: "Instant", label: "response in minutes" },
         { value: "API", label: "official WhatsApp Business" },
       ]
     : [
-        { value: "98%", label: "taux d'ouverture" },
-        { value: "3x", label: "plus de conversions que l'email" },
+        { value: "Direct", label: "canal de conversation" },
+        { value: "Opt-in", label: "uniquement les contacts consentants" },
         { value: "Immédiat", label: "réponse en minutes" },
         { value: "API", label: "WhatsApp Business officiel" },
       ];
@@ -122,15 +122,15 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
               ]}
             />
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight mt-4">
-              {isEn ? "The channel with" : "Le canal avec"}<br />
+              {isEn ? "WhatsApp marketing:" : "WhatsApp marketing :"}<br />
               <span className="text-accent-400">
-                {isEn ? "98% open rate" : "98% de taux d'ouverture"}
+                {isEn ? "the channel your customers already use" : "le canal que vos clients utilisent déjà"}
               </span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
               {isEn
-                ? "Email has a 20% open rate. WhatsApp has 98%. If you are not using WhatsApp to communicate with your customers, you are leaving conversations — and sales — on the table."
-                : "L'email a un taux d'ouverture de 20%. WhatsApp a 98%. Si vous n'utilisez pas WhatsApp pour communiquer avec vos clients, vous laissez des conversations — et des ventes — de côté."}
+                ? "Your customers already use WhatsApp every day and expect quick answers. If you do not use it with a method (with their consent and useful messages), you are leaving conversations — and sales — on the table."
+                : "Vos clients utilisent déjà WhatsApp au quotidien et attendent des réponses rapides. Si vous ne l'utilisez pas avec méthode (avec leur consentement et des messages utiles), vous laissez des conversations — et des ventes — de côté."}
             </p>
             <a
               href={`/${lang}/contact/`}
