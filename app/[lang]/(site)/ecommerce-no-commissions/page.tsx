@@ -42,7 +42,7 @@ const COMPARISON = {
   en: {
     title: "WooCommerce vs Shopify: the difference nobody tells you about",
     paragraphs: [
-      "Shopify is a SaaS platform: you pay a monthly subscription (from €29 to €299 depending on the plan) and you also give up between 0.5% and 2% of every sale you make through the platform. It may not seem much, but if you sell €5,000 a month and pay a 1% commission, that is an extra €50 a month in commissions alone — €600 a year on top of the platform fee.",
+      "Shopify is a SaaS platform: you pay a monthly subscription (the amount depends on the plan and country) and, if you do not use its own payment gateway, you also give up between 0.2% and 2% of every sale depending on the plan, according to its pricing page. It may not seem much, but if you sell €5,000 a month and pay a 1% commission, that is an extra €50 a month in commissions alone — €600 a year on top of the platform fee.",
       "WooCommerce is open source and free. It is installed on WordPress, which is also free. You only pay for hosting (from €8–15 a month for a small store) and the domain. No monthly platform fees. No commission per sale. The store is entirely yours and you can move it to any server whenever you like.",
       "Shopify has the advantage of an easier initial learning curve — it is simpler for someone without technical knowledge. But for anyone who is serious about their store, WooCommerce offers more flexibility, no commissions and no risk of the platform changing its fees and leaving you without options.",
     ],
@@ -50,7 +50,7 @@ const COMPARISON = {
   fr: {
     title: "WooCommerce ou Shopify : la différence dont personne ne vous parle",
     paragraphs: [
-      "Shopify est une plateforme SaaS : vous payez un abonnement mensuel (de 29 € à 299 € selon la formule) et vous cédez en plus entre 0,5 % et 2 % de chaque vente réalisée via la plateforme. Cela semble peu, mais si vous vendez 5 000 € par mois et payez 1 % de commission, cela représente 50 € de plus par mois rien qu'en commissions, soit 600 € par an qui s'ajoutent à l'abonnement.",
+      "Shopify est une plateforme SaaS : vous payez un abonnement mensuel (le montant dépend de la formule et du pays) et, si vous n'utilisez pas sa passerelle de paiement, vous cédez en plus entre 0,2 % et 2 % de chaque vente selon la formule, d'après sa page de tarifs. Cela semble peu, mais si vous vendez 5 000 € par mois et payez 1 % de commission, cela représente 50 € de plus par mois rien qu'en commissions, soit 600 € par an qui s'ajoutent à l'abonnement.",
       "WooCommerce est open source et gratuit. Il s'installe sur WordPress, lui aussi gratuit. Vous ne payez que l'hébergement (à partir de 8 à 15 € par mois pour une petite boutique) et le nom de domaine. Pas d'abonnement à une plateforme. Pas de commission par vente. La boutique vous appartient entièrement et vous pouvez la transférer vers n'importe quel serveur quand vous le souhaitez.",
       "L'avantage de Shopify réside dans sa prise en main initiale, plus simple pour une personne sans connaissances techniques. Mais pour qui prend sa boutique au sérieux, WooCommerce offre plus de souplesse, aucune commission et aucun risque de voir la plateforme modifier ses tarifs en vous laissant sans alternative.",
     ],
@@ -118,13 +118,13 @@ const OFFER = {
 
 const FAQS = {
   en: [
-    { q: "Why WooCommerce and not Shopify?", a: "Shopify charges between 0.5% and 2% of every sale in addition to its monthly fee (from €29/month). With WooCommerce on WordPress you pay no commission per sale and no monthly platform licence. The store is yours, with no ties, and you can change hosting whenever you like." },
+    { q: "Why WooCommerce and not Shopify?", a: "Shopify charges between 0.2% and 2% of every sale, depending on the plan and if you do not use its own payment gateway, in addition to its monthly fee. With WooCommerce on WordPress you pay no commission per sale and no monthly platform licence. The store is yours, with no ties, and you can change hosting whenever you like." },
     { q: "How many products can I have in the store?", a: "No limit. WooCommerce handles anything from 10-product stores to catalogues of thousands of items. We can import your existing catalogue by CSV if your products are already in another system." },
     { q: "Which payment methods can you integrate?", a: "We integrate the most common payment methods in Spain: credit/debit card via Redsys or Stripe, PayPal, bank transfer, cash on delivery and Bizum. We can also integrate instalment financing with Aplazame or Sequra if your average order value justifies it." },
     { q: "Will the store be optimised for SEO from the start?", a: "Yes. We configure the URL structure, product and category metadata, the sitemap, product schema (for rich snippets on Google), loading speed and the mobile version. Technical SEO is included in the build from day one." },
   ],
   fr: [
-    { q: "Pourquoi WooCommerce et pas Shopify ?", a: "Shopify prélève entre 0,5 % et 2 % de chaque vente en plus de son abonnement mensuel (à partir de 29 €/mois). Avec WooCommerce sur WordPress, vous ne payez ni commission par vente ni licence mensuelle de plateforme. La boutique vous appartient, sans engagement, et vous pouvez changer d'hébergeur quand vous le voulez." },
+    { q: "Pourquoi WooCommerce et pas Shopify ?", a: "Shopify prélève entre 0,2 % et 2 % de chaque vente, selon la formule et si vous n'utilisez pas sa passerelle de paiement, en plus de son abonnement mensuel. Avec WooCommerce sur WordPress, vous ne payez ni commission par vente ni licence mensuelle de plateforme. La boutique vous appartient, sans engagement, et vous pouvez changer d'hébergeur quand vous le voulez." },
     { q: "Combien de produits puis-je avoir dans la boutique ?", a: "Aucune limite. WooCommerce gère aussi bien des boutiques de 10 produits que des catalogues de plusieurs milliers de références. Nous pouvons importer votre catalogue existant au format CSV si vos produits se trouvent déjà dans un autre système." },
     { q: "Quels moyens de paiement pouvez-vous intégrer ?", a: "Nous intégrons les moyens de paiement les plus courants en Espagne : carte bancaire via Redsys ou Stripe, PayPal, virement, paiement à la livraison et Bizum. Nous pouvons aussi intégrer le paiement en plusieurs fois avec Aplazame ou Sequra si votre panier moyen le justifie." },
     { q: "La boutique sera-t-elle optimisée pour le SEO dès le départ ?", a: "Oui. Nous configurons la structure des URL, les métadonnées des produits et des catégories, le sitemap, le schéma produit (pour les rich snippets sur Google), la vitesse de chargement et la version mobile. Le SEO technique est inclus dans le développement dès le premier jour." },
