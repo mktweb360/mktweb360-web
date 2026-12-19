@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       ? "LinkedIn for SMEs: Generating Leads in 2026"
       : "LinkedIn pour PME : générer des leads en 2026",
     description: isEn
-      ? "LinkedIn for SMEs in 2026: the new algorithm, formats that work, employee content and social selling to generate leads without spending on advertising."
-      : "LinkedIn pour PME en 2026 : nouvel algorithme, formats qui marchent, contenu des employés et social selling pour générer des leads sans payer de publicité.",
+      ? "LinkedIn for SMEs in 2026: what the Metricool study shows about formats, personal profiles and employee content, plus social selling to generate leads."
+      : "LinkedIn pour PME en 2026 : ce que montre l'étude Metricool sur les formats, les profils personnels et le contenu des employés, plus le social selling pour générer des leads.",
     alternates: alternatesFor(`/${lang}/linkedin-for-smes-lead-generation-2026/`) ?? {
       canonical: `https://www.mktweb360.com/${lang}/linkedin-for-smes-lead-generation-2026/`,
     },
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         ? "LinkedIn for SMEs: Practical Guide to Generating Leads in 2026 | Mkt Web 360"
         : "LinkedIn pour les PME : Guide Pratique pour Générer des Leads en 2026 | Mkt Web 360",
       description: isEn
-        ? "LinkedIn has changed more in 2026 than in the previous five years. New algorithm, video as the dominant format, Employee Generated Content and social selling."
-        : "LinkedIn a plus changé en 2026 que lors des cinq années précédentes. Nouvel algorithme, vidéo dominant, EGC et social selling. Comment l'exploiter pour votre PME.",
+        ? "What the 2026 Metricool LinkedIn study (673,658 posts) shows for SMEs: personal profiles, carousels, video, Employee Generated Content and social selling."
+        : "Ce que montre l'étude LinkedIn 2026 de Metricool (673 658 publications) pour les PME : profils personnels, carrousels, vidéo, EGC et social selling.",
     },
   };
 }
@@ -33,38 +33,38 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 const FAQS_EN = [
   {
     q: "How much does it cost to advertise on LinkedIn for an SME?",
-    a: "The recommended minimum budget for LinkedIn Ads is £300–500/month. It is more expensive than Meta Ads, but the quality of the lead in B2B usually compensates for this. For SMEs with a limited budget, an organic strategy based on EGC can generate results without ad spend.",
+    a: "The cost depends on your targeting, objective and competition, so we do not quote a fixed figure here: LinkedIn sets the budget you choose in Campaign Manager. Advertising on LinkedIn is usually more expensive per click than on other networks, so it only pays off when a B2B lead is worth enough. For SMEs with a limited budget, an organic strategy based on employee content is the place to start; we can size a paid test after a free diagnosis.",
   },
   {
     q: "Is it better to post from a personal profile or a company page?",
-    a: "The LinkedIn algorithm in 2026 clearly favours personal profiles. Content published by individuals generates 8 times more engagement than that from corporate pages, because people connect with people, not logos. The correct strategy: activate the founder or sales team as content creators.",
+    a: "In Metricool's 2026 LinkedIn study (673,658 posts from 63,108 accounts), personal profiles had an average engagement rate 63% higher than company pages and drove noticeably more comments, while company pages were shared more. This is an observed pattern, not a promise of results. A sensible approach: keep the company page as a showcase and activate the founder or sales team as content creators.",
   },
   {
     q: "How often should I post on LinkedIn?",
-    a: "3–5 posts per week is the optimal frequency for building an audience. Below 3, the algorithm reduces distribution. Consistency matters more than the exact frequency.",
+    a: "There is no official ideal number. In the Metricool study, personal profiles averaged about 3 posts per week and company pages about 2.3, but that is what accounts do, not a proven optimum. Pick a rhythm you can sustain for months: consistency matters more than the exact frequency.",
   },
   {
     q: "Does video work on LinkedIn for SMEs?",
-    a: "Native video on LinkedIn grew 30% year-on-year in 2026 and the algorithm actively prioritises it. Videos of 60–90 seconds recorded on a smartphone, with good lighting and clear audio, perform better than highly produced corporate videos.",
+    a: "Not as much as you might expect. Metricool's 2026 study found that video adoption has outpaced its performance: carousels and multi-image posts outperformed standard image and video posts on most key metrics. Video can still help to show people and expertise, but test it against carousels rather than assuming it wins.",
   },
 ];
 
 const FAQS_FR = [
   {
     q: "Combien coûte la publicité sur LinkedIn pour une PME ?",
-    a: "Le budget minimum recommandé pour LinkedIn Ads est de 300 à 500 €/mois. C'est plus cher que Meta Ads, mais la qualité du lead en B2B compense généralement. Pour les PME avec un budget limité, la stratégie organique basée sur l'EGC peut générer des résultats sans investissement publicitaire.",
+    a: "Le coût dépend du ciblage, de l'objectif et de la concurrence ; nous ne donnons donc pas de chiffre fixe ici : le budget est celui que vous définissez dans Campaign Manager. La publicité LinkedIn est généralement plus chère au clic que sur d'autres réseaux ; elle n'est rentable que si un lead B2B vaut suffisamment. Pour les PME au budget limité, la stratégie organique basée sur le contenu des employés est le point de départ ; un test payant peut être dimensionné après un diagnostic gratuit.",
   },
   {
     q: "Vaut-il mieux publier depuis le profil personnel ou la page d'entreprise ?",
-    a: "L'algorithme de LinkedIn en 2026 favorise clairement les profils personnels. Le contenu publié par des personnes génère 8 fois plus d'engagement que celui des pages d'entreprise, car les gens se connectent aux personnes, pas aux logos. La bonne stratégie : activer le fondateur ou l'équipe commerciale comme créateurs de contenu.",
+    a: "Dans l'étude LinkedIn 2026 de Metricool (673 658 publications de 63 108 comptes), les profils personnels avaient un taux d'engagement moyen supérieur de 63 % à celui des pages d'entreprise et généraient nettement plus de commentaires, tandis que les pages d'entreprise étaient plus partagées. C'est une tendance observée, pas une promesse de résultats. Approche raisonnable : garder la page d'entreprise comme vitrine et activer le fondateur ou l'équipe commerciale comme créateurs de contenu.",
   },
   {
     q: "À quelle fréquence dois-je publier sur LinkedIn ?",
-    a: "3 à 5 publications par semaine est la fréquence optimale pour construire une audience. En dessous de 3, l'algorithme réduit la distribution. La régularité importe plus que la fréquence exacte.",
+    a: "Il n'existe pas de nombre idéal officiel. Dans l'étude Metricool, les profils personnels publiaient environ 3 fois par semaine et les pages d'entreprise environ 2,3, mais c'est ce que font les comptes, pas un optimum prouvé. Choisissez un rythme tenable pendant des mois : la régularité compte plus que la fréquence exacte.",
   },
   {
     q: "La vidéo fonctionne-t-elle sur LinkedIn pour les PME ?",
-    a: "La vidéo native sur LinkedIn a crû de 30 % d'une année sur l'autre en 2026 et l'algorithme la priorise activement. Les vidéos de 60 à 90 secondes enregistrées avec un smartphone, avec un bon éclairage et un audio clair, fonctionnent mieux que les vidéos corporate très produites.",
+    a: "Moins qu'on ne le croit. L'étude 2026 de Metricool constate que l'adoption de la vidéo a dépassé sa performance : les carrousels et les publications multi-images ont fait mieux que les images simples et la vidéo sur la plupart des indicateurs. La vidéo peut aider à montrer les personnes et l'expertise, mais testez-la face aux carrousels au lieu de supposer qu'elle gagne.",
   },
 ];
 
@@ -95,15 +95,15 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "LinkedIn has changed more in 2026 than in the previous five years: new algorithm, dominant video, employee content and social selling. Used well, it is today one of the most cost-effective channels for generating quality leads without relying on advertising."
-            : "LinkedIn a plus changé en 2026 que lors des cinq années précédentes : nouvel algorithme, vidéo dominante, contenu des employés et social selling. Bien exploité, c'est aujourd'hui l'un des canaux les plus rentables pour générer des leads de qualité sans dépendre de la publicité."}
+            ? "What does the data say about LinkedIn in 2026 for a small business? We review the Metricool study (673,658 posts): which formats do better, how personal profiles compare with company pages, and how employee content and social selling can help you generate leads without relying on advertising."
+            : "Que disent les données sur LinkedIn en 2026 pour une petite entreprise ? Nous analysons l'étude Metricool (673 658 publications) : quels formats font mieux, comment les profils personnels se comparent aux pages d'entreprise, et comment le contenu des employés et le social selling peuvent aider à générer des leads sans dépendre de la publicité."}
         </p>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
             {isEn
-              ? "Many SMEs still see LinkedIn as a simple CV database. That is a costly mistake. In 2026, LinkedIn is the B2B platform with the highest organic growth, and for businesses selling to other businesses, it is a channel capable of generating qualified enquiries without investing a single pound in ads. The key is understanding how it works today."
-              : "Beaucoup de PME voient encore LinkedIn comme une simple base de données de CV. C'est une erreur coûteuse. En 2026, LinkedIn est la plateforme B2B avec la plus forte croissance organique, et pour les entreprises qui vendent à d'autres entreprises, c'est un canal capable de générer des demandes qualifiées sans investir un seul euro en publicité. La clé est de comprendre comment cela fonctionne aujourd'hui."}
+              ? "Many SMEs still see LinkedIn as a simple CV database. That is a costly mistake. For businesses selling to other businesses, LinkedIn can generate qualified enquiries without ad spend, although results depend on consistency and on what you publish. The key is understanding what the data shows today."
+              : "Beaucoup de PME voient encore LinkedIn comme une simple base de données de CV. C'est une erreur coûteuse. Pour les entreprises qui vendent à d'autres entreprises, LinkedIn peut générer des demandes qualifiées sans dépense publicitaire, même si les résultats dépendent de la régularité et de ce que vous publiez. La clé est de comprendre ce que montrent les données aujourd'hui."}
           </p>
 
           <section className="mb-10">
@@ -112,13 +112,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The data says it all: according to Metricool, the number of active company accounts on LinkedIn grew 88% in the last analysed period. More and more brands understand that their B2B client is here, and the algorithm has evolved to reward content that generates real conversation — not content that merely seeks visibility."
-                : "Les données parlent d'elles-mêmes : selon Metricool, le nombre de comptes d'entreprise actifs sur LinkedIn a crû de 88 % lors de la dernière période analysée. De plus en plus de marques comprennent que leur client B2B est ici, et l'algorithme a évolué pour récompenser le contenu qui génère une vraie conversation — pas celui qui cherche simplement la visibilité."}
+                ? "The best recent data comes from Metricool's 2026 LinkedIn study, which analysed 673,658 posts from 63,108 accounts worldwide, comparing January–February 2025 with January–February 2026. Overall engagement rose nearly 14%, but likes, comments and shares per post fell, which points to people interacting less visibly. Only 7% of company pages grew enough to move up a follower tier: reach on LinkedIn has to be earned."
+                : "Les meilleures données récentes viennent de l'étude LinkedIn 2026 de Metricool, qui a analysé 673 658 publications de 63 108 comptes dans le monde, en comparant janvier–février 2025 à janvier–février 2026. L'engagement global a augmenté de près de 14 %, mais les j'aime, commentaires et partages par publication ont baissé, signe d'interactions moins visibles. Seules 7 % des pages d'entreprise ont gagné assez d'abonnés pour passer à la tranche supérieure : la portée sur LinkedIn se mérite."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "Three changes stand out above all others: the rise of native video (growing 30% year-on-year), the dominance of personal profiles over company pages in terms of reach, and the consolidation of Employee Generated Content (EGC) as the most powerful organic strategy."
-                : "Trois changements se démarquent par-dessus tout : la montée de la vidéo native (en croissance de 30 % d'une année sur l'autre), la domination des profils personnels sur les pages d'entreprise en termes de portée, et la consolidation de l'Employee Generated Content (EGC) comme stratégie organique la plus puissante."}
+                ? "Three findings matter most for an SME: video adoption has outpaced its performance, carousels and multi-image posts do better than standard formats, and personal profiles get a higher engagement rate than company pages. Employee Generated Content (EGC) builds on that last point, but we have no study that proves it is the most powerful organic strategy, so we present it as a sensible approach rather than a fact."
+                : "Trois constats comptent le plus pour une PME : l'adoption de la vidéo a dépassé sa performance, les carrousels et les publications multi-images font mieux que les formats standards, et les profils personnels ont un taux d'engagement supérieur à celui des pages d'entreprise. L'Employee Generated Content (EGC) prolonge ce dernier point, mais aucune étude ne prouve que ce soit la stratégie organique la plus puissante : nous le présentons comme une approche raisonnable, pas comme un fait."}
             </p>
           </section>
 
@@ -130,8 +130,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The company page remains necessary as a showcase, but the real engine of reach in 2026 is personal profiles. Content published by individuals generates up to 8 times more engagement than that from corporate pages, because people connect with people — not logos."
-                : "La page d'entreprise reste nécessaire comme vitrine, mais le vrai moteur de la portée en 2026 est le profil personnel. Le contenu publié par des personnes génère jusqu'à 8 fois plus d'engagement que celui des pages d'entreprise, car les gens se connectent avec des personnes — pas avec des logos."}
+                ? "The company page remains necessary as a showcase, but in the study personal profiles had an average engagement rate of 2.60% against 1.60% for company pages, and impressions per post were similar. The study does not explain why; a plausible reading (our interpretation) is that people connect with people more than with logos. Note one nuance: posts with links got more impressions on company pages and fewer on personal profiles."
+                : "La page d'entreprise reste nécessaire comme vitrine, mais dans l'étude les profils personnels avaient un taux d'engagement moyen de 2,60 % contre 1,60 % pour les pages d'entreprise, avec des impressions par publication similaires. L'étude n'explique pas pourquoi ; une lecture plausible (notre interprétation) est que les gens se connectent davantage avec des personnes qu'avec des logos. Nuance : les publications avec lien ont obtenu plus d'impressions sur les pages d'entreprise et moins sur les profils personnels."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
@@ -148,13 +148,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The numbers point the way. Carousels generate 278% more interaction than text-only posts, making them the star format for explaining processes, sharing learnings or breaking down a case study step by step. Native video, meanwhile, grew 30% year-on-year and the algorithm actively prioritises it."
-                : "Les chiffres montrent la voie. Les carrousels génèrent 278 % plus d'interactions que les publications uniquement textuelles, ce qui en fait le format vedette pour expliquer des processus, partager des apprentissages ou décomposer un cas étape par étape. La vidéo native, quant à elle, a crû de 30 % d'une année sur l'autre et l'algorithme la priorise activement."}
+                ? "In the study, carousels and multi-image posts outperformed standard image and video posts across most key metrics, which makes carousels a good format for explaining a process, sharing learnings or breaking down a case step by step. Video was the most-used format on personal profiles yet underperformed carousels, image and multi-image posts. Polls were under 1% of posts but got the highest average impressions on company pages."
+                : "Dans l'étude, les carrousels et les publications multi-images ont fait mieux que les images simples et la vidéo sur la plupart des indicateurs clés, ce qui fait du carrousel un bon format pour expliquer un processus, partager des apprentissages ou décomposer un cas étape par étape. La vidéo était le format le plus utilisé sur les profils personnels, mais elle a fait moins bien que les carrousels, les images et les multi-images. Les sondages représentaient moins de 1 % des publications mais obtenaient le plus d'impressions moyennes sur les pages d'entreprise."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The good news for an SME is that big production values are not required: videos of 60–90 seconds recorded on a smartphone, with good lighting and clear audio, outperform highly produced corporate pieces. Authenticity outperforms perfection."
-                : "La bonne nouvelle pour une PME est qu'une grande production n'est pas nécessaire : les vidéos de 60 à 90 secondes enregistrées avec un smartphone, avec un bon éclairage et un audio clair, fonctionnent mieux que les pièces corporate très produites. L'authenticité dépasse la perfection."}
+                ? "The practical consequence for an SME: you do not need a big production budget. Start with carousels built from your own knowledge, and add short videos only where seeing the person adds something. Measure your own results before committing to a format."
+                : "La conséquence pratique pour une PME : pas besoin d'un gros budget de production. Commencez par des carrousels construits à partir de votre propre savoir-faire, et ajoutez des vidéos courtes seulement quand voir la personne apporte quelque chose. Mesurez vos propres résultats avant de vous engager sur un format."}
             </p>
           </section>
 
@@ -163,18 +163,18 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
               {isEn
-                ? "Employee Generated Content: the trend creating the most opportunity"
-                : "Employee Generated Content : la tendance qui crée le plus d'opportunités"}
+                ? "Employee Generated Content: letting the team speak"
+                : "Employee Generated Content : laisser l'équipe s'exprimer"}
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "Employee Generated Content (EGC) — content created by employees themselves — is one of the biggest opportunities of 2026. When several team members share company-related content from their personal profiles, the brand multiplies its reach at zero advertising cost and with far greater credibility."
-                : "L'Employee Generated Content (EGC) — le contenu généré par les employés eux-mêmes — est l'une des plus grandes opportunités de 2026. Quand plusieurs membres de l'équipe partagent du contenu lié à l'entreprise depuis leurs profils personnels, la marque multiplie sa portée sans coût publicitaire et avec beaucoup plus de crédibilité."}
+                ? "Employee Generated Content (EGC) — content created by employees themselves — is a sensible approach given the study's data on personal profiles. When several team members share company-related content from their personal profiles, the brand can widen its reach without ad spend; results depend on the quality and consistency of what they publish."
+                : "L'Employee Generated Content (EGC) — le contenu généré par les employés eux-mêmes — est une approche raisonnable au vu des données de l'étude sur les profils personnels. Quand plusieurs membres de l'équipe partagent du contenu lié à l'entreprise depuis leurs profils personnels, la marque peut élargir sa portée sans dépense publicitaire ; les résultats dépendent de la qualité et de la régularité des publications."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "For an SME, activating three or four team members as content creators can have more impact than any paid campaign. The coordination is simple: shared themes, freedom of style and consistency. The result is a distributed, authentic presence that no corporate page can match."
-                : "Pour une PME, activer trois ou quatre membres de l'équipe comme créateurs de contenu peut avoir plus d'impact que n'importe quelle campagne payante. La coordination est simple : des thèmes communs, la liberté de style et la constance. Le résultat est une présence distribuée et authentique qu'aucune page d'entreprise ne peut égaler."}
+                ? "For an SME, activating three or four team members as content creators is worth testing before paying for ads. The coordination is simple: shared themes, freedom of style and consistency. The aim is a distributed, authentic presence that complements the company page."
+                : "Pour une PME, activer trois ou quatre membres de l'équipe comme créateurs de contenu mérite d'être testé avant de payer de la publicité. La coordination est simple : des thèmes communs, la liberté de style et la constance. L'objectif est une présence distribuée et authentique, complémentaire de la page d'entreprise."}
             </p>
           </section>
 
@@ -204,13 +204,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </h2>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The most common mistake is inconsistency. Many SMEs start with energy, publish for two weeks and abandon the effort when they do not see immediate results. LinkedIn is a medium-term building channel: below 3–5 posts per week, the algorithm reduces distribution and the effort is diluted."
-                : "L'erreur la plus commune est l'inconstance. Beaucoup de PME commencent avec énergie, publient pendant deux semaines et abandonnent en ne voyant pas de résultats immédiats. LinkedIn est un canal de construction à moyen terme : en dessous de 3 à 5 publications par semaine, l'algorithme réduit la distribution et l'effort se dilue."}
+                ? "The most common mistake is inconsistency. Many SMEs start with energy, publish for two weeks and abandon the effort when they do not see immediate results. LinkedIn is a medium-term building channel: results come from sustained, useful posting, not from two weeks of effort."
+                : "L'erreur la plus commune est l'inconstance. Beaucoup de PME commencent avec énergie, publient pendant deux semaines et abandonnent en ne voyant pas de résultats immédiats. LinkedIn est un canal de construction à moyen terme : les résultats viennent d'une publication utile et soutenue, pas de deux semaines d'effort."}
             </p>
             <p className="text-gray-600 mb-4 leading-relaxed">
               {isEn
-                ? "The second mistake is turning the profile into a self-promotion catalogue. LinkedIn rewards those who teach, contribute and engage in conversation — not those who only broadcast. The rule is simple: deliver value most of the time and sell explicitly only occasionally."
-                : "La deuxième erreur est de transformer le profil en catalogue d'autopromotion. LinkedIn récompense ceux qui enseignent, apportent et conversent — pas ceux qui font uniquement de la publicité. La règle est simple : apporter de la valeur la plupart du temps et vendre explicitement seulement de temps en temps."}
+                ? "The second mistake is turning the profile into a self-promotion catalogue. In our experience, what works on LinkedIn is teaching, contributing and joining the conversation, not only broadcasting. The rule is simple: deliver value most of the time and sell explicitly only occasionally."
+                : "La deuxième erreur est de transformer le profil en catalogue d'autopromotion. Selon notre expérience, ce qui fonctionne sur LinkedIn, c'est enseigner, apporter et converser, pas seulement diffuser. La règle est simple : apporter de la valeur la plupart du temps et vendre explicitement seulement de temps en temps."}
             </p>
           </section>
 
@@ -240,6 +240,20 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
               </a>
             </div>
           </div>
+
+          <section className="mb-10">
+            <h2 className="text-2xl font-bold text-primary-600 mb-4">
+              {isEn ? "Sources" : "Sources"}
+            </h2>
+            <p className="text-gray-600 leading-relaxed">
+              <a href="https://metricool.com/press-release-linkedin-study-2026/" className="text-accent-600 underline" rel="noopener noreferrer" target="_blank">Metricool, 2026 LinkedIn Study (press release)</a>
+              {" · "}
+              <a href="https://metricool.com/linkedin-trends/" className="text-accent-600 underline" rel="noopener noreferrer" target="_blank">Metricool, LinkedIn Trends 2026</a>
+              {isEn
+                ? ". Sample: 673,658 posts from 63,108 accounts; the study compares January–February 2025 with January–February 2026."
+                : ". Échantillon : 673 658 publications de 63 108 comptes ; l'étude compare janvier–février 2025 à janvier–février 2026."}
+            </p>
+          </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-primary-600 mb-4">
