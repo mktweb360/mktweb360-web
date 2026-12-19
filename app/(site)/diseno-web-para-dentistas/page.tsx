@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-06-25",
-  dateModified: "2026-06-25",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-diseno-web-para-dentistas.jpg",
   url: "https://www.mktweb360.com/diseno-web-para-dentistas/",
   mainEntityOfPage: "https://www.mktweb360.com/diseno-web-para-dentistas/",
@@ -100,10 +100,10 @@ export default function DisenoWebDentistaPage() {
             La web de una clínica dental cumple tres funciones simultáneas que no puede cubrir ninguna otra herramienta digital: <strong>generar confianza antes del primer contacto</strong>, <strong>posicionarse en búsquedas locales</strong> y <strong>convertir visitas en citas</strong>.
           </p>
           <p>
-            Un paciente que busca "dentista en [ciudad]" va a comparar varias clínicas antes de decidirse. En esa comparación, la web es el elemento que más pesa después de las reseñas. Una web anticuada, lenta o con poca información comunica exactamente lo contrario de lo que una clínica dental necesita transmitir: profesionalidad, higiene, confianza y modernidad.
+            Un paciente que busca «dentista en [ciudad]» va a comparar varias clínicas antes de decidirse. En esa comparación, la web es el elemento que más pesa después de las reseñas. Una web anticuada, lenta o con poca información comunica exactamente lo contrario de lo que una clínica dental necesita transmitir: profesionalidad, higiene, confianza y modernidad.
           </p>
           <p>
-            Además, Google Business Profile — la ficha que aparece en Google Maps — funciona mucho mejor cuando está respaldada por una web bien estructurada. Las clínicas con web optimizada aparecen más en el llamado "pack local" de tres resultados que Google muestra antes que los resultados orgánicos.
+            Además, Google Business Profile — la ficha que aparece en Google Maps — funciona mucho mejor cuando está respaldada por una web bien estructurada. Las clínicas con web optimizada aparecen más en el llamado «pack local» de tres resultados que Google muestra antes que los resultados orgánicos.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué debe tener la web de una clínica dental</h2>
@@ -112,20 +112,20 @@ export default function DisenoWebDentistaPage() {
             <li><strong>Página de servicios detallada:</strong> ortodoncia, implantes, blanqueamiento, estética dental, endodoncia... cada servicio en su propia página con información real y precios orientativos si es posible.</li>
             <li><strong>Equipo médico:</strong> nombre, foto, formación y especialización de cada dentista. Los pacientes quieren saber quién les va a atender antes de ir.</li>
             <li><strong>Galería de casos:</strong> antes y después de tratamientos (con consentimiento del paciente). Es el argumento visual más potente en odontología estética.</li>
-            <li><strong>Reseñas y testimonios:</strong> integradas desde Google o mostradas directamente en la web. El 90% de los pacientes lee reseñas antes de elegir dentista.</li>
-            <li><strong>Formulario de cita o reserva online:</strong> accesible desde cualquier página, especialmente desde móvil. El 60% del tráfico de estas búsquedas viene de smartphone.</li>
+            <li><strong>Reseñas y testimonios:</strong> integradas desde Google o mostradas directamente en la web. Según la <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">encuesta de BrightLocal de 2026</a> (muestra de EE. UU., no específica de dentistas), el 97 % de los consumidores lee reseñas de negocios locales.</li>
+            <li><strong>Formulario de cita o reserva online:</strong> accesible desde cualquier página, especialmente desde móvil; comprueba en Google Analytics 4 qué parte de tus visitas llega desde smartphone.</li>
             <li><strong>Datos de contacto visibles:</strong> teléfono, dirección con mapa, horario actualizado y WhatsApp si se usa.</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-primary-600">SEO local para dentistas</h2>
           <p>
-            El SEO local es la estrategia que permite aparecer en Google cuando alguien busca "dentista cerca de mí" o "clínica dental en [tu ciudad]". Tiene dos pilares fundamentales:
+            El SEO local es la estrategia que permite aparecer en Google cuando alguien busca «dentista cerca de mí» o «clínica dental en [tu ciudad]». Tiene dos pilares fundamentales:
           </p>
           <p>
-            <strong>Google Business Profile optimizado:</strong> nombre correcto, categoría principal ("Dentista"), descripción con keywords locales, horario actualizado, fotos de la clínica y el equipo, y gestión activa de reseñas. Responder a las reseñas — especialmente a las negativas — es una señal de confianza tanto para Google como para los potenciales pacientes.
+            <strong>Google Business Profile optimizado:</strong> nombre correcto, categoría principal («Dentista»), descripción con keywords locales, horario actualizado, fotos de la clínica y el equipo, y gestión activa de reseñas. Responder a las reseñas — especialmente a las negativas — es una señal de confianza tanto para Google como para los potenciales pacientes.
           </p>
           <p>
-            <strong>Web con keywords locales:</strong> los textos de la web deben mencionar la ciudad y el barrio de forma natural. "Clínica dental en el centro de Guadalajara" posiciona mejor que "Clínica dental" sin contexto geográfico. Cada servicio importante puede tener su propia página optimizada con la localización.
+            <strong>Web con keywords locales:</strong> los textos de la web deben mencionar la ciudad y el barrio de forma natural. «Clínica dental en el centro de Guadalajara» posiciona mejor que «Clínica dental» sin contexto geográfico. Cada servicio importante puede tener su propia página optimizada con la localización.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">

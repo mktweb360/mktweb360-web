@@ -181,14 +181,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             <li>
               <strong>{isEn ? "Reviews and testimonials:" : "Avis et témoignages :"}</strong>{" "}
               {isEn
-                ? "integrated from Google or shown directly on the website. 90% of patients read reviews before choosing a dentist."
-                : "intégrés depuis Google ou affichés directement sur le site. 90 % des patients lisent les avis avant de choisir un dentiste."}
+                ? "integrated from Google or shown directly on the website. according to BrightLocal's 2026 survey (a US sample, not dentist-specific), 97% of consumers read reviews of local businesses."
+                : "intégrés depuis Google ou affichés directement sur le site. selon l'enquête BrightLocal 2026 (échantillon américain, non spécifique aux dentistes), 97 % des consommateurs lisent les avis des commerces locaux."}
             </li>
             <li>
               <strong>{isEn ? "Appointment form or online booking:" : "Formulaire de rendez-vous ou réservation en ligne :"}</strong>{" "}
               {isEn
-                ? "accessible from any page, especially on mobile. 60% of traffic from these searches comes from smartphones."
-                : "accessible depuis n'importe quelle page, surtout sur mobile. 60 % du trafic provenant de ces recherches vient des smartphones."}
+                ? "accessible from any page, especially on mobile; check in Google Analytics 4 what share of your visits comes from smartphones."
+                : "accessible depuis n'importe quelle page, surtout sur mobile ; vérifiez dans Google Analytics 4 quelle part de vos visites vient des smartphones."}
             </li>
             <li>
               <strong>{isEn ? "Visible contact details:" : "Coordonnées visibles :"}</strong>{" "}
