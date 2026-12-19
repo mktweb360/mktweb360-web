@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2025-04-07",
-  dateModified: "2025-04-07",
+  dateModified: "2026-12-18",
   url: "https://www.mktweb360.com/senales-web-necesita-rediseno/",
   mainEntityOfPage: "https://www.mktweb360.com/senales-web-necesita-rediseno/",
   inLanguage: "es-ES",
@@ -57,7 +57,7 @@ const FAQS = [
   },
   {
     q: "¿Cómo sé si mi web tiene tasa de rebote alta?",
-    a: "En Google Analytics 4, revisa la métrica 'Tasa de rebote' o 'Porcentaje de rebote'. Una tasa por encima del 70-80% en páginas de captación indica que los usuarios llegan y se van sin interactuar. Valores aceptables dependen del sector, pero por encima del 80% casi siempre hay un problema.",
+    a: "En Google Analytics 4, la tasa de rebote es el porcentaje de sesiones que no fueron «sesiones con interacción» (según Google, las que duran más de 10 segundos, tienen un evento de conversión o ven al menos dos páginas); es el complemento de la tasa de interacción. No existe un umbral universal: depende del tipo de página y del sector. Lo útil es comparar tus páginas de captación entre sí y con tu propio histórico: si una página que debería convertir tiene un rebote claramente peor que el resto o que hace unos meses, merece revisión.",
   },
 ];
 
