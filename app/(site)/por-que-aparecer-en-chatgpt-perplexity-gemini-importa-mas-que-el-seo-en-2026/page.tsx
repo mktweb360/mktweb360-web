@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: alternatesFor("/por-que-aparecer-en-chatgpt-perplexity-gemini-importa-mas-que-el-seo-en-2026/") ?? { canonical: "https://www.mktweb360.com/por-que-aparecer-en-chatgpt-perplexity-gemini-importa-mas-que-el-seo-en-2026/" },
   openGraph: {
     title: "Por qué aparecer en ChatGPT y Gemini importa más que el SEO en 2026 | Mkt Web 360",
-    description: "Millones de personas ya no buscan en Google. Preguntan a ChatGPT, Perplexity o Gemini. Si tu negocio no aparece en sus respuestas, estás perdiendo clientes sin saberlo. Guía GEO 2026.",
+    description: "Cada vez más personas preguntan a ChatGPT, Perplexity o Gemini en lugar de (o además de) buscar en Google. Si tu negocio no aparece en sus respuestas, puede que estés perdiendo clientes sin saberlo. Guía GEO 2026.",
     url: "https://www.mktweb360.com/por-que-aparecer-en-chatgpt-perplexity-gemini-importa-mas-que-el-seo-en-2026/",
     type: "article",
     images: [{ url: "https://www.mktweb360.com/og-que-es-geo-generative-engine-optimization.jpg", width: 1200, height: 630 }],
@@ -25,7 +25,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Por qué aparecer en ChatGPT y Gemini importa más que el SEO en 2026",
-  description: "Millones de personas ya no buscan en Google. Preguntan a ChatGPT, Perplexity o Gemini. Si tu negocio no aparece en sus respuestas, estás perdiendo clientes sin saberlo. Guía GEO 2026.",
+  description: "Cada vez más personas preguntan a ChatGPT, Perplexity o Gemini en lugar de (o además de) buscar en Google. Si tu negocio no aparece en sus respuestas, puede que estés perdiendo clientes sin saberlo. Guía GEO 2026.",
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "¿Cuánta gente usa ChatGPT para buscar cosas en 2026?",
-    a: "ChatGPT supera los 800 millones de usuarios semanales en 2026. Millones de personas lo usan para resolver dudas, comparar productos, pedir recomendaciones de proveedores y tomar decisiones de compra, especialmente en sectores B2B y servicios profesionales.",
+    a: "OpenAI anunció en febrero de 2026 que ChatGPT había llegado a 900 millones de usuarios activos semanales (según TechCrunch). Mucha gente lo usa para resolver dudas, comparar productos y pedir recomendaciones; no tenemos un desglose verificado de cuántos lo hacen para decisiones de compra ni por sector.",
   },
   {
     q: "¿Puede una pyme o autónomo aparecer en las respuestas de ChatGPT?",
@@ -88,7 +88,7 @@ export default function AparecerEnChatGPTGeminiPage() {
             Por qué aparecer en ChatGPT, Perplexity y Gemini importa más que el SEO en 2026
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Millones de personas ya no escriben en Google: le preguntan directamente a ChatGPT, Perplexity o Gemini. Si tu negocio no aparece en esas respuestas, estás perdiendo clientes sin ni siquiera saberlo. El <Link href="/geo-posicionamiento-ia/" className="text-accent-500 hover:underline">GEO o posicionamiento en IA</Link> es la disciplina que decide si la máquina te menciona o menciona a tu competencia.
+            Cada vez más personas no se limitan a Google: también le preguntan directamente a ChatGPT, Perplexity o Gemini. Si tu negocio no aparece en esas respuestas, puede que estés perdiendo clientes sin ni siquiera saberlo. El <Link href="/geo-posicionamiento-ia/" className="text-accent-500 hover:underline">GEO o posicionamiento en IA</Link> es la disciplina que decide si la máquina te menciona o menciona a tu competencia.
           </p>
         </header>
 
@@ -98,9 +98,9 @@ export default function AparecerEnChatGPTGeminiPage() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Cómo busca la gente en 2026: el cambio que ya ocurrió</h2>
-          <p>El cambio de hábito no es una previsión: ya ha pasado. ChatGPT supera los 800 millones de usuarios semanales, y una parte creciente de esa gente lo usa exactamente para lo que antes usaba Google: resolver dudas, comparar productos y pedir recomendaciones de proveedores. Gartner estima que las búsquedas en el buscador tradicional caerán en torno a un 25% antes de finales de 2026, precisamente porque parte de esas consultas migran a asistentes conversacionales.</p>
-          <p>Y no solo se trata de asistentes independientes. Google integra sus propias respuestas generativas, los AI Overviews, en el 58% de las búsquedas. Es decir, incluso cuando el usuario sigue en Google, muchas veces obtiene una respuesta redactada por IA antes de bajar a los resultados orgánicos. El interfaz de la búsqueda ha cambiado, y con él las reglas de la visibilidad.</p>
-          <p>En decisiones profesionales el fenómeno es todavía más acusado: el 94% de los grupos de compra B2B usan IA generativa antes de hablar con un proveedor. Cuando ese comprador pregunta a la máquina quién puede ayudarle, tu marca o aparece en la respuesta o, sencillamente, no existe en esa conversación.</p>
+          <p>El hábito ya está cambiando: OpenAI comunicó 900 millones de usuarios activos semanales de ChatGPT en febrero de 2026, y parte de ellos lo usan para lo que antes hacían en Google, como resolver dudas o comparar productos. En febrero de 2024, Gartner pronosticó que el volumen de los buscadores tradicionales caería un 25 % hacia 2026 a medida que los chatbots de IA absorben parte de las consultas. Es una previsión, no un resultado confirmado, y ha sido cuestionada: la tratamos como señal de dirección, no como un hecho (fuentes al final).</p>
+          <p>Y no solo se trata de asistentes independientes. Google integra sus propias respuestas generativas, los AI Overviews. Las mediciones de con qué frecuencia aparecen varían según el estudio y el periodo; Similarweb, por ejemplo, los detectó en el 43 % de las búsquedas de Google a mediados de 2026. Es decir, incluso cuando el usuario sigue en Google, puede obtener una respuesta redactada por IA antes de bajar a los resultados orgánicos. El interfaz de la búsqueda ha cambiado, y con él las reglas de la visibilidad.</p>
+          <p>En decisiones profesionales, la encuesta Business Buyers&apos; Insights 2026 de Forrester (casi 17.000 compradores de todo el mundo) indica que, entre los compradores que usan IA, el 85 % dice que aceleró el proceso, pero el 48 % encontró información poco fiable o inexacta y el 99 % tomó medidas para validar lo que la IA le decía. Así que cuando un comprador pregunta a un asistente quién puede ayudarle, que te mencionen importa, pero también tener información verificable que te respalde.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué es el GEO y por qué no es lo mismo que el SEO</h2>
           <p>El GEO (Generative Engine Optimization) es la disciplina que optimiza tu contenido para que los modelos de IA te citen en sus respuestas. Comparte fundamentos con el <Link href="/seo-posicionamiento-web-organico/" className="text-accent-500 hover:underline">SEO orgánico</Link>, pero persigue un objetivo distinto: no pelear por un puesto en una lista, sino ser la fuente que la máquina elige para construir su explicación.</p>
@@ -134,6 +134,11 @@ export default function AparecerEnChatGPTGeminiPage() {
           <h2 className="text-2xl font-bold text-primary-600">El riesgo de no hacer nada</h2>
           <p>El coste de ignorar el GEO no se ve en una factura, sino en las oportunidades que nunca llegan. Cuando un cliente potencial le pregunta a la IA por soluciones de tu sector y tu marca no aparece, esa venta se decide sin que tú entres siquiera en la conversación. Es una pérdida silenciosa, difícil de medir precisamente porque no deja rastro en tus analíticas.</p>
           <p>Hay quien se pregunta si esto significa que el buscador clásico está acabado. La respuesta corta es no, y merece la pena leer con calma el análisis sobre si <Link href="/ha-muerto-el-seo-con-la-ia/" className="text-accent-500 hover:underline">ha muerto el SEO con la IA</Link>: sigue vivo, pero convive ahora con un nuevo canal donde la visibilidad se gana de otra forma. Lo sensato no es elegir entre SEO y GEO, sino trabajar ambos como una sola estrategia de presencia digital.</p>
+
+          <h2 className="text-2xl font-bold text-primary-600">Fuentes</h2>
+          <p>
+            <a href="https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">TechCrunch — ChatGPT, 900 M de usuarios semanales (27/02/2026)</a> · <a href="https://www.gartner.com/en/newsroom/press-releases/2024-02-19-gartner-predicts-search-engine-volume-will-drop-25-percent-by-2026-due-to-ai-chatbots-and-other-virtual-agents" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Gartner — previsión de caída del 25 % en búsquedas (19/02/2024)</a> · <a href="https://techcrunch.com/2026/07/27/googles-ai-search-is-rapidly-becoming-the-default-new-data-shows/" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">TechCrunch / Similarweb — AI Overviews en el 43 % de búsquedas (07/2026)</a> · <a href="https://www.forrester.com/blogs/state-of-business-buying-ai-shapes-the-journey-but-trust-drives-decisions/" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Forrester — State of Business Buying 2026</a>
+          </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Preguntas frecuentes sobre GEO y posicionamiento en IA</h2>
           <div className="space-y-3">
