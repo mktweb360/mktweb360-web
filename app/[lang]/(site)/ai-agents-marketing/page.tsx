@@ -120,8 +120,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </p>
         <p className="text-gray-700 leading-relaxed mb-6">
           {isEn
-            ? "The key difference is autonomy. While a chatbot waits for your next question, an agent chains actions to achieve a goal. That is why the market is moving so fast: Gartner estimates that 40% of enterprise software will have integrated AI agents by 2026, and IBM reports that 75% of executives plan to invest in agentic AI."
-            : "La différence clé est l'autonomie. Alors qu'un chatbot attend votre prochaine question, un agent enchaîne des actions pour atteindre un objectif. C'est pourquoi le marché évolue si vite : Gartner estime que 40 % des logiciels d'entreprise auront des agents IA intégrés en 2026, et IBM indique que 75 % des dirigeants prévoient d'investir dans l'IA agentique."}
+            ? "The key difference is autonomy. While a chatbot waits for your next question, an agent chains actions to achieve a goal. That is why the market is moving so fast: Gartner predicted in August 2025 that 40% of enterprise applications will include task-specific AI agents by the end of 2026, up from less than 5% in 2025, and IBM reported in June 2025 that 70% of the 2,900 executives surveyed consider agentic AI important to their organization's future. These are forecasts and surveys of large companies, not measurements of SMEs."
+            : "La différence clé est l'autonomie. Alors qu'un chatbot attend votre prochaine question, un agent enchaîne des actions pour atteindre un objectif. C'est pourquoi le marché évolue si vite : Gartner prévoyait en août 2025 que 40 % des applications d'entreprise intégreront des agents IA spécifiques à des tâches d'ici fin 2026, contre moins de 5 % en 2025, et IBM indiquait en juin 2025 que 70 % des 2 900 dirigeants interrogés jugent l'IA agentique importante pour l'avenir de leur organisation. Ce sont des prévisions et des enquêtes auprès de grandes entreprises, pas des mesures sur les PME."}
         </p>
 
         <h2 className="text-2xl font-bold text-primary-600 mt-8 mb-3">
