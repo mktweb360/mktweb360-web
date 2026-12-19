@@ -49,7 +49,7 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "¿Tenéis equipo propio o subcontratáis la producción?", acceptedAnswer: { "@type": "Answer", text: "Trabajamos con un equipo de producción propio para proyectos en la zona de Castilla-La Mancha y Madrid, y con colaboradores especializados en otras provincias. En todos los casos, la dirección creativa, el guión y la estrategia los gestionamos nosotros directamente." } },
+    { "@type": "Question", name: "¿Tenéis equipo propio o subcontratáis la producción?", acceptedAnswer: { "@type": "Answer", text: "La producción la resolvemos con colaboradores de confianza, según lo que necesite cada proyecto. En todos los casos, la dirección creativa, el guion y la estrategia los gestionamos nosotros directamente." } },
     { "@type": "Question", name: "¿Cuánto tarda en entregarse un vídeo corporativo?", acceptedAnswer: { "@type": "Answer", text: "El plazo estándar desde el briefing hasta la entrega del vídeo final es de 2 a 3 semanas. Incluye reunión de briefing, redacción de guión, rodaje, montaje y revisiones. Para proyectos más complejos con animaciones o varios días de rodaje, el plazo se ajusta antes de empezar." } },
     { "@type": "Question", name: "¿Qué formatos de entrega incluís?", acceptedAnswer: { "@type": "Answer", text: "Entregamos la pieza en todos los formatos necesarios para cada canal: versión horizontal para web y YouTube, versión vertical para Instagram Reels y TikTok, versión cuadrada para feed de Instagram, y versiones adaptadas a las especificaciones de cada plataforma publicitaria." } },
     { "@type": "Question", name: "¿Podemos usar el vídeo en campañas de Google Ads o Meta Ads?", acceptedAnswer: { "@type": "Answer", text: "Sí, y lo recomendamos. Producimos las piezas teniendo en cuenta los requisitos técnicos y creativos de cada plataforma publicitaria. Si además gestionamos tus campañas de Ads, coordinamos la producción con la estrategia publicitaria para maximizar el rendimiento de cada pieza." } },
@@ -168,7 +168,7 @@ export default function ComunicacionAudiovisualPage() {
           <div className="space-y-4">
             {[
               { q: "¿Tenéis equipo propio o subcontratáis la producción?",
-                a: "Trabajamos con un equipo de producción propio para proyectos en la zona de Castilla-La Mancha y Madrid, y con colaboradores especializados en otras provincias. En todos los casos, la dirección creativa, el guión y la estrategia los gestionamos nosotros directamente." },
+                a: "La producción la resolvemos con colaboradores de confianza, según lo que necesite cada proyecto. En todos los casos, la dirección creativa, el guion y la estrategia los gestionamos nosotros directamente." },
               { q: "¿Cuánto tarda en entregarse un vídeo corporativo?",
                 a: "El plazo estándar desde el briefing hasta la entrega del vídeo final es de 2 a 3 semanas. Incluye reunión de briefing, redacción de guión, rodaje, montaje y revisiones. Para proyectos más complejos con animaciones o varios días de rodaje, el plazo se ajusta antes de empezar." },
               { q: "¿Qué formatos de entrega incluís?",
