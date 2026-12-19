@@ -195,8 +195,8 @@ export default async function ContentMarketingPage({ params }: { params: Promise
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
             {isEn
-              ? "Content marketing generates 3 times more leads than traditional outbound marketing and costs 62% less. Companies that publish content regularly receive up to 55% more organic traffic to their website."
-              : "Le marketing de contenu génère 3 fois plus de leads que le marketing outbound traditionnel et coûte 62% moins cher. Les entreprises qui publient du contenu régulièrement reçoivent jusqu'à 55% plus de trafic organique sur leur site web."}
+              ? "Unlike an ad, which stops working when you stop paying for it, well-planned content keeps attracting visits and enquiries for as long as it is kept up to date. The effect is cumulative: each piece builds on the previous ones and on the authority the website gains. It is not a quick route: in SEO the first results usually appear after 3 to 6 months and consolidation after 6 to 12, with no guarantee of rankings, and it depends on the sector, the competition and the quality of the content."
+              : "Contrairement à une annonce, qui cesse de fonctionner quand vous cessez de la payer, un contenu bien conçu continue d'attirer des visites et des demandes tant qu'il reste à jour. L'effet est cumulatif : chaque contenu s'appuie sur les précédents et sur l'autorité que gagne le site. Ce n'est pas une voie rapide : en SEO, les premiers résultats apparaissent généralement entre 3 et 6 mois et la consolidation entre 6 et 12 mois, sans garantie de positions, et cela dépend du secteur, de la concurrence et de la qualité du contenu."}
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             {isEn

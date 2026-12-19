@@ -83,7 +83,7 @@ export default function ContentMarketingPage() {
         <section className="mb-16">
           <h2 className="text-2xl font-bold text-primary-600 mb-6">Por qué el marketing de contenidos es la inversión más rentable a largo plazo</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            El marketing de contenidos genera 3 veces más leads que el outbound marketing tradicional y cuesta un 62% menos. Las empresas que publican contenido de forma regular reciben hasta un 55% más de tráfico orgánico en su web.
+            A diferencia de un anuncio, que deja de funcionar cuando dejas de pagarlo, un contenido bien planteado sigue atrayendo visitas y consultas mientras se mantenga actualizado. El efecto es acumulativo: cada pieza se apoya en las anteriores y en la autoridad que va ganando la web. No es una vía rápida: en SEO los primeros resultados suelen verse entre los 3 y los 6 meses y la consolidación entre los 6 y los 12, sin garantía de posiciones, y depende del sector, la competencia y la calidad del contenido.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             A diferencia de la publicidad de pago, el contenido trabaja para tu negocio de forma acumulativa y permanente. Un artículo bien posicionado puede atraer visitas durante años sin coste adicional. Y cada pieza de contenido que publicas construye la autoridad temática de tu dominio, lo que mejora el posicionamiento de toda la web.
