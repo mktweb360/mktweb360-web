@@ -43,11 +43,11 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Desde cuándo exige la ley que los tratamientos con finalidad sanitaria los realice personal titulado?",
-    a: "La modificación del Real Decreto 1277/2003 entra en vigor el 1 de julio de 2026 y exige que los centros cuenten con profesionales sanitarios con titulación oficial para los tratamientos que tengan esa finalidad, reforzando la lucha contra el intrusismo profesional.",
+    a: "La modificación del Real Decreto 1277/2003 entró en vigor el 1 de julio de 2026, según el Ministerio de Sanidad, y exige que los centros y servicios sanitarios aseguren que la atención la prestan solo profesionales con la titulación y competencias adecuadas. Los centros tienen seis meses desde esa fecha para actualizar la información y los expedientes de su personal. Si tu centro hace tratamientos con finalidad sanitaria, confirma con un asesor o con tu comunidad autónoma cómo te afecta.",
   },
   {
     q: "¿Qué titulación conviene mostrar en la web para dar confianza?",
-    a: "La formación reglada de referencia es el Técnico en Estética y Belleza (Grado Medio) o el Grado Superior en Estética Integral, según el Real Decreto 256/2022, además del Certificado de Profesionalidad de Nivel 3 en los servicios que corresponda.",
+    a: "La formación reglada de referencia es el Técnico en Estética y Belleza (Grado Medio) o el Grado Superior en Estética Integral, según el Real Decreto 256/2011 y el Real Decreto 881/2011, respectivamente, además del Certificado de Profesionalidad de Nivel 3 en los servicios que corresponda.",
   },
   {
     q: "¿Es obligatorio registrar el centro en Sanidad?",
@@ -88,7 +88,7 @@ export default function FactoresWebPeluqueriasEsteticaPage() {
             5 factores clave a tener en cuenta en la web de una peluquería o centro de estética
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El sector de la estética se enfrenta a una reforma normativa que entra en vigor en 2026 y a una desconfianza creciente sobre el intrusismo profesional. La web de una peluquería o centro de estética puede ser la diferencia entre transmitir garantías o generar dudas.
+            El sector de la estética se enfrenta a una reforma normativa que entró en vigor en julio de 2026 y a una desconfianza creciente sobre el intrusismo profesional. La web de una peluquería o centro de estética puede ser la diferencia entre transmitir garantías o generar dudas.
           </p>
           <div className="mt-6 bg-gray-50 border-l-4 border-accent-500 rounded-r-xl p-5">
             <p className="font-semibold text-primary-700 mb-2">En resumen: los 5 factores clave</p>
@@ -119,12 +119,12 @@ export default function FactoresWebPeluqueriasEsteticaPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">1. Cualificación profesional visible</h2>
           <p>
-            La formación reglada de referencia en el sector es el Técnico en Estética y Belleza (Grado Medio) o el Grado Superior en Estética Integral, según el Real Decreto 256/2022, junto con el Certificado de Profesionalidad de Nivel 3 en los servicios que corresponda. Mostrar esta cualificación con claridad en la web —no solo en el local— combate el intrusismo del sector y es exactamente lo que un cliente exigente busca antes de reservar un tratamiento.
+            La formación reglada de referencia en el sector es el Técnico en Estética y Belleza (Grado Medio) o el Grado Superior en Estética Integral, según el Real Decreto 256/2011 y el Real Decreto 881/2011, respectivamente, junto con el Certificado de Profesionalidad de Nivel 3 en los servicios que corresponda. Mostrar esta cualificación con claridad en la web —no solo en el local— combate el intrusismo del sector y es exactamente lo que un cliente exigente busca antes de reservar un tratamiento.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">2. La reforma del RD 1277/2003 sobre tratamientos con finalidad sanitaria</h2>
           <p>
-            La modificación del Real Decreto 1277/2003, que entra en vigor el 1 de julio de 2026, exige que los centros cuenten con profesionales sanitarios con titulación oficial para los tratamientos que tengan una finalidad sanitaria. Dejar claro en la web qué tratamientos requieren esa supervisión —y quién la ofrece en el centro— no es solo cumplimiento normativo: es la garantía que diferencia un centro serio de uno que opera en el límite de la legalidad.
+            La modificación del Real Decreto 1277/2003, que entró en vigor el 1 de julio de 2026 según el Ministerio de Sanidad, exige que los centros y servicios sanitarios aseguren que la atención la prestan solo profesionales con la titulación y competencias adecuadas, y les da seis meses desde esa fecha para actualizar la información y los expedientes de su personal. Si tu centro hace tratamientos con finalidad sanitaria, confirma con un asesor o con tu comunidad autónoma cómo te afecta. Dejar claro en la web qué tratamientos requieren esa supervisión —y quién la ofrece en el centro— no es solo cumplimiento normativo: es la garantía que diferencia un centro serio de uno que opera en el límite de la legalidad.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
