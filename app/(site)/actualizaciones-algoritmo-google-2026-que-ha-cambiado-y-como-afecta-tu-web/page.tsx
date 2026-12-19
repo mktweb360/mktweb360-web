@@ -29,7 +29,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-seo.jpg",
   url: "https://www.mktweb360.com/actualizaciones-algoritmo-google-2026-que-ha-cambiado-y-como-afecta-tu-web/",
   mainEntityOfPage: "https://www.mktweb360.com/actualizaciones-algoritmo-google-2026-que-ha-cambiado-y-como-afecta-tu-web/",
@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "¿Qué son los AI Overviews y cómo afectan al tráfico orgánico?",
-    a: "Los AI Overviews son las respuestas generadas por IA que Google muestra encima de los resultados orgánicos en más del 58% de las búsquedas. Para búsquedas informacionales pueden reducir clics. Para búsquedas comerciales con intención de compra el impacto es menor.",
+    a: "Los AI Overviews son las respuestas generadas por IA que Google muestra encima de los resultados orgánicos en una parte de las búsquedas; según Similarweb (TechCrunch, 27/07/2026) aparecían en torno al 43 %, aunque la cifra varía según el estudio y el tipo de búsqueda. Para búsquedas informacionales pueden reducir clics. Para búsquedas comerciales con intención de compra el impacto es menor.",
   },
   {
     q: "¿Sigue funcionando el link building en 2026?",
@@ -94,7 +94,7 @@ export default function AlgoritmoGoogle2026Page() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Las principales actualizaciones de Google en 2026</h2>
-          <p>Las actualizaciones de este año han seguido dos líneas claras: mejorar la calidad de las respuestas que Google entrega directamente al usuario y reforzar la detección de contenido de bajo valor. Los AI Overviews, presentes ya en más del 58% de las búsquedas, han cambiado la forma en que muchos usuarios interactúan con los resultados antes de hacer clic.</p>
+          <p>Las actualizaciones de este año han seguido dos líneas claras: mejorar la calidad de las respuestas que Google entrega directamente al usuario y reforzar la detección de contenido de bajo valor. Los AI Overviews, presentes según Similarweb en torno al 43 % de las búsquedas (la cifra varía según el estudio), han cambiado la forma en que muchos usuarios interactúan con los resultados antes de hacer clic.</p>
           <p>Ninguna de estas actualizaciones ha sido una ruptura brusca. Google sigue premiando lo mismo que antes, pero con más precisión: páginas que resuelven una intención concreta, cargan rápido y provienen de una fuente con autoridad demostrable. Si has notado movimientos en tu tráfico, lo primero es diagnosticar el origen con una <Link href="/auditoria-seo-basica/" className="text-accent-500 hover:underline">auditoría SEO básica</Link> antes de tocar nada.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">El E-E-A-T en 2026: cómo ha evolucionado</h2>
