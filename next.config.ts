@@ -164,6 +164,9 @@ const nextConfig: NextConfig = {
       { source: '/fr/seo-bilbao/', destination: '/fr/local-seo-services/', permanent: true },
       { source: '/fr/marketing-digital-barcelona/', destination: '/fr/local-seo-services/', permanent: true },
       { source: '/en/marketing-digital-barcelona/', destination: '/en/local-seo-services/', permanent: true },
+      // 19/12/2026 (Site Audit de Semrush): /index/ se servía como página (200) con hreflang y schema propios; la portada es «/».
+      { source: '/index', destination: '/', permanent: true },
+      { source: '/index/', destination: '/', permanent: true },
       // URL antigua de WordPress enlazada desde larepublica.es (T8 auditoría Semrush 2-oct-2026): la raíz daba 404.
       { source: '/posicionamiento-web-buscadores/', destination: '/seo-posicionamiento-web-organico/', permanent: true },
       { source: '/posicionamiento-web-buscadores/seo-posicionamiento-web-organico/', destination: '/seo-posicionamiento-web-organico/', permanent: true },
