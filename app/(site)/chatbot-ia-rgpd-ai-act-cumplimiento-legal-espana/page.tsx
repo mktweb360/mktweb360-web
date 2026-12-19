@@ -41,7 +41,7 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿El AI Act ya está en vigor?",
-    a: "El AI Act fue aprobado y entró en vigor en 2024. Las obligaciones de transparencia del artículo 50 que afectan a los chatbots entran en aplicación el 2 de agosto de 2026.",
+    a: "El AI Act fue aprobado y entró en vigor en 2024. Las obligaciones de transparencia del artículo 50 que afectan a los chatbots son aplicables desde el 2 de agosto de 2026.",
   },
   {
     q: "¿Qué pasa si mi chatbot actual no cumple?",
@@ -86,7 +86,7 @@ export default function ChatbotRgpdAiActPage() {
             Chatbot con IA y cumplimiento legal en España: RGPD, AI Act y lo que cambia en agosto de 2026
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El 2 de agosto de 2026 entran en aplicación las obligaciones de transparencia del AI Act que afectan directamente a los chatbots. Cumplir con el RGPD y el AI Act no es solo evitar sanciones: es una ventaja competitiva. Si estás pensando en <Link href="/que-es-un-chatbot-para-empresas-y-por-que-lo-necesitas-en-2026/" className="text-accent-500 hover:underline">implementar un chatbot en tu empresa</Link>, este es el momento de hacerlo bien.
+            Desde el 2 de agosto de 2026 son aplicables las obligaciones de transparencia del AI Act que afectan directamente a los chatbots. Cumplir con el RGPD y el AI Act no es solo evitar sanciones: es una ventaja competitiva. Si estás pensando en <Link href="/que-es-un-chatbot-para-empresas-y-por-que-lo-necesitas-en-2026/" className="text-accent-500 hover:underline">implementar un chatbot en tu empresa</Link>, este es el momento de hacerlo bien.
           </p>
         </header>
 
@@ -96,7 +96,7 @@ export default function ChatbotRgpdAiActPage() {
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué dice el AI Act sobre los chatbots</h2>
-          <p>El artículo 50 del AI Act establece obligaciones de transparencia para los sistemas de inteligencia artificial que interactúan con personas. En la práctica significa que el usuario debe saber, de forma clara, que está hablando con un sistema automatizado y no con una persona. Estas obligaciones entran en aplicación el 2 de agosto de 2026.</p>
+          <p>El artículo 50 del AI Act establece obligaciones de transparencia para los sistemas de inteligencia artificial que interactúan con personas. En la práctica significa que el usuario debe saber, de forma clara, que está hablando con un sistema automatizado y no con una persona. Estas obligaciones son aplicables desde el 2 de agosto de 2026.</p>
           <p>En España, el organismo encargado de supervisar el cumplimiento es la AESIA (Agencia Española de Supervisión de la Inteligencia Artificial). A partir de esa fecha, la AESIA puede iniciar investigaciones y aplicar sanciones. El incumplimiento de las obligaciones de transparencia puede llegar hasta el 3% de la facturación global anual de la empresa, una cifra que convierte el cumplimiento en una prioridad y no en un extra opcional.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué dice la AEPD sobre los chatbots y el RGPD</h2>

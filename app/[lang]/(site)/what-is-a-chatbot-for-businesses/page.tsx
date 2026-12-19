@@ -216,8 +216,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Here is the part almost nobody tells you when trying to sell you a chatbot. Article 50 of the European AI Act comes into force in August 2026 and establishes concrete transparency obligations for systems that interact with people."
-              : "Voici la partie que presque personne ne vous dira quand il essaiera de vous vendre un chatbot. L'article 50 du Règlement européen sur l'intelligence artificielle (AI Act) entre en vigueur en août 2026 et établit des obligations de transparence concrètes pour les systèmes qui interagissent avec des personnes."}
+              ? "Here is the part almost nobody tells you when trying to sell you a chatbot. Article 50 of the European AI Act has applied since 2 August 2026 and establishes concrete transparency obligations for systems that interact with people."
+              : "Voici la partie que presque personne ne vous dira quand il essaiera de vous vendre un chatbot. L'article 50 du Règlement européen sur l'intelligence artificielle (AI Act) est applicable depuis le 2 août 2026 et établit des obligations de transparence concrètes pour les systèmes qui interagissent avec des personnes."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn

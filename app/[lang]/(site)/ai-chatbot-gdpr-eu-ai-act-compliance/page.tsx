@@ -39,7 +39,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     ? [
         {
           q: "Is the EU AI Act already in force?",
-          a: "The EU AI Act was approved and entered into force in 2024. The transparency obligations under Article 50 that apply to chatbots come into application on 2 August 2026.",
+          a: "The EU AI Act was approved and entered into force in 2024. The transparency obligations under Article 50 that apply to chatbots have applied since 2 August 2026.",
         },
         {
           q: "What happens if my current chatbot does not comply?",
@@ -57,7 +57,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     : [
         {
           q: "L'AI Act européen est-il déjà en vigueur ?",
-          a: "L'AI Act européen a été approuvé et est entré en vigueur en 2024. Les obligations de transparence de l'article 50 qui s'appliquent aux chatbots entrent en application le 2 août 2026.",
+          a: "L'AI Act européen a été approuvé et est entré en vigueur en 2024. Les obligations de transparence de l'article 50 qui s'appliquent aux chatbots sont applicables depuis le 2 août 2026.",
         },
         {
           q: "Que se passe-t-il si mon chatbot actuel n'est pas conforme ?",
@@ -98,8 +98,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
 
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "On 2 August 2026 the AI Act transparency obligations that directly affect chatbots come into application. Complying with the GDPR and the EU AI Act is not just about avoiding fines — it is a competitive advantage. If you are thinking about deploying a chatbot for your business, this is the moment to do it right."
-            : "Le 2 août 2026 entrent en application les obligations de transparence de l'AI Act qui concernent directement les chatbots. Respecter le RGPD et l'AI Act européen ne consiste pas seulement à éviter des sanctions : c'est un avantage concurrentiel. Si vous envisagez de déployer un chatbot pour votre entreprise, c'est le moment de le faire correctement."}
+            ? "Since 2 August 2026 the AI Act transparency obligations that directly affect chatbots have applied. Complying with the GDPR and the EU AI Act is not just about avoiding fines — it is a competitive advantage. If you are thinking about deploying a chatbot for your business, this is the moment to do it right."
+            : "Depuis le 2 août 2026 sont applicables les obligations de transparence de l'AI Act qui concernent directement les chatbots. Respecter le RGPD et l'AI Act européen ne consiste pas seulement à éviter des sanctions : c'est un avantage concurrentiel. Si vous envisagez de déployer un chatbot pour votre entreprise, c'est le moment de le faire correctement."}
         </p>
 
         <p className="text-gray-600 mb-6 leading-relaxed">
@@ -116,8 +116,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Article 50 of the EU AI Act establishes transparency obligations for AI systems that interact with people. In practice this means the user must know, clearly, that they are interacting with an automated system and not with a person. These obligations come into application on 2 August 2026."
-              : "L'article 50 de l'AI Act européen établit des obligations de transparence pour les systèmes d'intelligence artificielle qui interagissent avec des personnes. En pratique, cela signifie que l'utilisateur doit savoir clairement qu'il interagit avec un système automatisé et non avec une personne. Ces obligations entrent en application le 2 août 2026."}
+              ? "Article 50 of the EU AI Act establishes transparency obligations for AI systems that interact with people. In practice this means the user must know, clearly, that they are interacting with an automated system and not with a person. These obligations have applied since 2 August 2026."
+              : "L'article 50 de l'AI Act européen établit des obligations de transparence pour les systèmes d'intelligence artificielle qui interagissent avec des personnes. En pratique, cela signifie que l'utilisateur doit savoir clairement qu'il interagit avec un système automatisé et non avec une personne. Ces obligations sont applicables depuis le 2 août 2026."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
