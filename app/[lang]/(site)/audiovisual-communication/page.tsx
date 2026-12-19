@@ -156,19 +156,19 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-4">
             {[
               {
-                stat: "82%",
-                labelEn: "of global internet traffic is video",
-                labelFr: "du trafic internet mondial est de la vidéo",
+                stat: isEn ? "Show" : "Montrez",
+                labelEn: "your work, your team and your results as they are",
+                labelFr: "votre travail, votre équipe et vos résultats tels qu'ils sont",
               },
               {
-                stat: "6x",
-                labelEn: "higher conversion probability with video on landing page",
-                labelFr: "plus de probabilité de conversion avec une vidéo sur une page d'atterrissage",
+                stat: isEn ? "Explain" : "Expliquez",
+                labelEn: "in minutes what text needs pages to say",
+                labelFr: "en quelques minutes ce que le texte met des pages à dire",
               },
               {
-                stat: "3x",
-                labelEn: "more engagement on social media vs static images",
-                labelFr: "plus d'engagement sur les réseaux sociaux par rapport aux images statiques",
+                stat: isEn ? "Reuse" : "Réutilisez",
+                labelEn: "one recording across web, social, email and ads",
+                labelFr: "un même enregistrement sur le web, les réseaux, l'email et les annonces",
               },
             ].map((item) => (
               <div key={item.stat} className="text-center">
@@ -179,8 +179,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </div>
           <p className="text-gray-700 leading-relaxed mt-4">
             {isEn
-              ? "A company without professional audiovisual presence conveys distrust in a digital environment where the competition already has it. Video is not an extra — it is an essential component of any marketing strategy that works today."
-              : "Une entreprise sans présence audiovisuelle professionnelle transmet de la méfiance dans un environnement numérique où la concurrence en dispose déjà. La vidéo n'est pas un supplément — c'est un composant essentiel de toute stratégie marketing qui fonctionne aujourd'hui."}
+              ? "In a digital environment where many competitors already show their work on video, not doing so can reduce trust. Video does not replace the rest of the strategy, but it helps explain, build trust and reuse content across channels; its concrete effect depends on each business and is measured with your own analytics."
+              : "Dans un environnement numérique où de nombreux concurrents montrent déjà leur travail en vidéo, ne pas le faire peut réduire la confiance. La vidéo ne remplace pas le reste de la stratégie, mais elle aide à expliquer, à instaurer la confiance et à réutiliser le contenu sur plusieurs canaux ; son effet concret dépend de chaque entreprise et se mesure avec vos propres analyses."}
           </p>
         </section>
 
