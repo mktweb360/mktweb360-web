@@ -99,7 +99,7 @@ export default function SeoSocialPage() {
             SEO social: Instagram, TikTok y LinkedIn como motores de búsqueda en 2026
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El 40% de la Generación Z ya busca en TikTok antes que en Google. Instagram, LinkedIn y TikTok son motores de búsqueda activos con millones de consultas diarias. Optimizar para ellos — el SEO social — es ya una disciplina imprescindible para cualquier estrategia de contenido.
+            Parte de los jóvenes ya empieza sus búsquedas en TikTok o Instagram en lugar de en Google. Instagram, LinkedIn y TikTok funcionan también como buscadores. Optimizar para ellos — el SEO social — es ya una disciplina imprescindible para cualquier estrategia de contenido.
           </p>
           <Image
             src={`/og-${SLUG}.jpg`}
@@ -113,7 +113,7 @@ export default function SeoSocialPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Las redes sociales dejaron de ser solo canales de distribución de contenido para convertirse en motores de búsqueda con comportamientos propios. Un usuario que busca "restaurante japonés en Madrid" puede hacerlo en Google, pero también en Instagram (para ver fotos reales) o en TikTok (para ver vídeos de experiencias). Si solo estás optimizando para Google, no estás presente en una parte creciente del proceso de decisión.
+            Las redes sociales dejaron de ser solo canales de distribución de contenido para convertirse en motores de búsqueda con comportamientos propios. Un usuario que busca «restaurante japonés en Madrid» puede hacerlo en Google, pero también en Instagram (para ver fotos reales) o en TikTok (para ver vídeos de experiencias). Si solo estás optimizando para Google, no estás presente en una parte creciente del proceso de decisión.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué es el SEO social y por qué importa</h2>
@@ -121,7 +121,7 @@ export default function SeoSocialPage() {
             El SEO social es la optimización de tu presencia en redes sociales para aparecer en los buscadores internos de cada plataforma. Igual que el SEO web optimiza para Google, el SEO social optimiza para los algoritmos de búsqueda de Instagram, TikTok y LinkedIn.
           </p>
           <p>
-            Según datos de Google (2023), el 40% de los usuarios de 18-24 años prefieren buscar en TikTok o Instagram antes que en Google. Adobe encontró que el 42% de los consumidores han comprado algo que descubrieron en TikTok. LinkedIn procesa más de 1.400 millones de búsquedas al mes. Son cifras que ninguna estrategia de contenido seria puede ignorar.
+            En julio de 2022, Prabhakar Raghavan, directivo de Google, explicó en la conferencia Brainstorm Tech de <a href="https://fortune.com/2022/07/13/google-tiktok-instagram-search-engine-brainstorm-tech" className="text-accent-500 hover:underline" rel="noopener noreferrer" target="_blank">Fortune</a> que casi el 40% de los jóvenes, cuando buscan un sitio para comer, no van a Google Maps ni a Búsqueda sino a TikTok o Instagram. Es un dato interno de Google, de una encuesta a usuarios de 18 a 24 años en EE. UU. y con ya más de cuatro años de antigüedad: indica una dirección, no el comportamiento actual del público español. Aun así, es una razón suficiente para que una estrategia de contenido no ignore estas plataformas.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
@@ -142,7 +142,7 @@ export default function SeoSocialPage() {
             Instagram indexa texto en varios lugares: la biografía, los títulos de contenido, los alt texts de imágenes y — desde 2022 — las palabras clave en los captions. Para posicionarte en el buscador de Instagram, necesitas: una biografía que incluya términos de búsqueda relevantes (sin sacrificar claridad), captions que usen lenguaje natural con las palabras clave de tu tema, y hashtags estratégicos que actúan como categorías de búsqueda.
           </p>
           <p>
-            Un restaurante japonés en Madrid debería tener en su bio algo como "Cocina japonesa tradicional en Madrid · Sushi · Ramen · Reservas" — términos que alguien buscaría. Sus posts deberían incluir captions que mencionen de forma natural "sushi en Madrid", "ramen artesanal" y similares. No se trata de rellenar texto con keywords, sino de escribir como lo haría alguien que quiere ser encontrado.
+            Un restaurante japonés en Madrid debería tener en su bio algo como «Cocina japonesa tradicional en Madrid · Sushi · Ramen · Reservas» — términos que alguien buscaría. Sus posts deberían incluir captions que mencionen de forma natural «sushi en Madrid», «ramen artesanal» y similares. No se trata de rellenar texto con keywords, sino de escribir como lo haría alguien que quiere ser encontrado.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">SEO social en TikTok</h2>
@@ -150,17 +150,17 @@ export default function SeoSocialPage() {
             TikTok es el caso más interesante porque indexa el audio. Su sistema de transcripción automática convierte lo que dices en el vídeo en texto indexable. Esto significa que mencionar las palabras clave de tu tema en el vídeo — no solo en el caption — tiene impacto directo en la visibilidad de búsqueda.
           </p>
           <p>
-            La estructura recomendada para un vídeo optimizado para búsqueda en TikTok: empieza con un hook que incluya la keyword principal ("Te voy a enseñar cómo conseguir clientes sin publicidad de pago"), desarrolla el contenido con menciones naturales al tema, cierra con un CTA claro. El caption debe incluir la keyword y 3-5 hashtags relevantes — ni más ni menos.
+            La estructura recomendada para un vídeo optimizado para búsqueda en TikTok: empieza con un hook que incluya la keyword principal («Te voy a enseñar cómo conseguir clientes sin publicidad de pago»), desarrolla el contenido con menciones naturales al tema, cierra con un CTA claro. El caption debe incluir la keyword y 3-5 hashtags relevantes — ni más ni menos.
           </p>
 
           <BlogBanner variant="geo" />
 
           <h2 className="text-2xl font-bold text-primary-600">SEO social en LinkedIn</h2>
           <p>
-            LinkedIn tiene el buscador de mayor intención comercial entre las tres plataformas. Sus usuarios buscan proveedores, expertos, soluciones y contenido profesional. Las áreas a optimizar son: el titular de tu perfil (equivale al H1 del SEO web), la sección "Acerca de" (donde puedes incluir términos de búsqueda de forma natural), los artículos nativos de LinkedIn (indexados en su buscador y en Google) y los posts que generan conversación.
+            LinkedIn tiene el buscador de mayor intención comercial entre las tres plataformas. Sus usuarios buscan proveedores, expertos, soluciones y contenido profesional. Las áreas a optimizar son: el titular de tu perfil (equivale al H1 del SEO web), la sección «Acerca de» (donde puedes incluir términos de búsqueda de forma natural), los artículos nativos de LinkedIn (indexados en su buscador y en Google) y los posts que generan conversación.
           </p>
           <p>
-            Para una empresa, los artículos nativos de LinkedIn sobre temas sectoriales específicos posicionan tanto en el buscador de LinkedIn como en Google, con autoridad de dominio alta. Una agencia de marketing que publica regularmente artículos sobre "estrategia digital para pymes" tiene visibilidad de doble canal con el mismo contenido.
+            Para una empresa, los artículos nativos de LinkedIn sobre temas sectoriales específicos posicionan tanto en el buscador de LinkedIn como en Google, con autoridad de dominio alta. Una agencia de marketing que publica regularmente artículos sobre «estrategia digital para pymes» tiene visibilidad de doble canal con el mismo contenido.
           </p>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">

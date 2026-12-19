@@ -100,8 +100,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
             {isEn
-              ? "40% of Gen Z searches on TikTok before Google. Instagram, LinkedIn and TikTok are active search engines with millions of daily queries. Optimising for them — social SEO — is now an essential discipline for any content strategy."
-              : "40% de la Génération Z cherche sur TikTok avant Google. Instagram, LinkedIn et TikTok sont des moteurs de recherche actifs avec des millions de requêtes quotidiennes. Les optimiser — le SEO social — est désormais une discipline incontournable pour toute stratégie de contenu."}
+              ? "Part of the younger audience already starts searches on TikTok or Instagram instead of Google. Instagram, LinkedIn and TikTok also work as search engines. Optimising for them — social SEO — is now an essential discipline for any content strategy."
+              : "Une partie des jeunes commence déjà ses recherches sur TikTok ou Instagram plutôt que sur Google. Instagram, LinkedIn et TikTok fonctionnent aussi comme des moteurs de recherche. Les optimiser — le SEO social — est désormais une discipline incontournable pour toute stratégie de contenu."}
           </p>
           <Image
             src="/og-seo-social-instagram-tiktok-linkedin-como-buscadores.jpg"
@@ -130,8 +130,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </p>
           <p>
             {isEn
-              ? "According to Google data (2023), 40% of users aged 18-24 prefer to search on TikTok or Instagram before Google. Adobe found that 42% of consumers have purchased something they discovered on TikTok. LinkedIn processes more than 1.4 billion searches per month. These are figures that no serious content strategy can ignore."
-              : "Selon les données de Google (2023), 40% des utilisateurs de 18-24 ans préfèrent chercher sur TikTok ou Instagram avant Google. Adobe a constaté que 42% des consommateurs ont acheté quelque chose découvert sur TikTok. LinkedIn traite plus de 1,4 milliard de recherches par mois. Ce sont des chiffres qu'aucune stratégie de contenu sérieuse ne peut ignorer."}
+              ? "In July 2022, Google executive Prabhakar Raghavan said at Fortune's Brainstorm Tech conference that almost 40% of young people, when looking for a place for lunch, do not go to Google Maps or Search but to TikTok or Instagram. It is internal Google data from a survey of US users aged 18-24 and more than four years old: it signals a direction, not the current behaviour of the Spanish audience. Even so, it is reason enough for a content strategy not to ignore these platforms."
+              : "En juillet 2022, Prabhakar Raghavan, dirigeant de Google, a expliqué lors de la conférence Brainstorm Tech de Fortune que près de 40 % des jeunes, lorsqu'ils cherchent un endroit où déjeuner, ne passent pas par Google Maps ou la Recherche mais par TikTok ou Instagram. Il s'agit de données internes de Google, issues d'une enquête auprès d'utilisateurs américains de 18 à 24 ans, vieilles de plus de quatre ans : elles indiquent une direction, pas le comportement actuel du public espagnol. C'est néanmoins une raison suffisante pour qu'une stratégie de contenu n'ignore pas ces plateformes."}
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
