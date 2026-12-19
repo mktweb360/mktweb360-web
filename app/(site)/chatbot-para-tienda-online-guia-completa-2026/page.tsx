@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-07-07",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-18",
   image: "https://www.mktweb360.com/og-diseno-web-tienda-online.jpg",
   url: "https://www.mktweb360.com/chatbot-para-tienda-online-guia-completa-2026/",
   mainEntityOfPage: "https://www.mktweb360.com/chatbot-para-tienda-online-guia-completa-2026/",
@@ -45,7 +45,7 @@ const FAQS = [
   },
   {
     q: "¿Funciona en móvil?",
-    a: "Sí. Los chatbots modernos están diseñados para funcionar correctamente en dispositivos móviles, que representan más del 60% del tráfico de la mayoría de tiendas online en España.",
+    a: "Sí. Los chatbots modernos están diseñados para funcionar correctamente en dispositivos móviles, desde los que llega buena parte del tráfico de una tienda online. Puedes ver el porcentaje real de tu tienda en Google Analytics 4 (informe de tecnología, categoría de dispositivo).",
   },
   {
     q: "¿Puede el chatbot hablar en varios idiomas?",
@@ -97,14 +97,14 @@ export default function ChatbotTiendaOnlinePage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Qué puede hacer un chatbot en una tienda online</h2>
           <p>La lista es más larga de lo que parece. Un chatbot puede responder preguntas de producto (tallas, materiales, compatibilidad), informar del estado de un pedido consultando el sistema en tiempo real, ayudar a encontrar el artículo adecuado dentro del catálogo y recuperar carritos abandonados abriendo conversación en el momento justo.</p>
-          <p>También cubre la postventa: cambios, plazos de entrega, dudas de facturación. Con la implementación adecuada, hasta el 75% de las consultas se resuelven de forma automática, sin que nadie de tu equipo tenga que intervenir. Ese porcentaje es el que cambia la economía de la atención en una tienda con volumen.</p>
+          <p>También cubre la postventa: cambios, plazos de entrega, dudas de facturación. Con la implementación adecuada, las consultas repetitivas (estado del pedido, plazos, condiciones de cambio) pueden resolverse de forma automática, sin que nadie de tu equipo tenga que intervenir. El porcentaje depende de tu catálogo y de la calidad de la información cargada, así que conviene medirlo en tus propias conversaciones; cuanto más volumen tenga la tienda, más pesa ese ahorro.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué el chatbot genérico falla en ecommerce</h2>
           <p>Un chatbot que no conoce tu catálogo es un buscador con formato de chat, y encima peor. Cuando un cliente pregunta si un producto está disponible en otro color o cuándo le llegará el pedido, un asistente genérico no puede responder porque no está conectado a tus datos.</p>
           <p>En ecommerce, la utilidad del chatbot es directamente proporcional a su integración. Necesita leer stock, pedidos y catálogo para ser algo más que decorativo. Por eso, antes de contratar cualquier solución, conviene tener la tienda sobre una base sólida; si estás pensando en <Link href="/migrar-shopify-woocommerce/" className="text-accent-500 hover:underline">migrar de Shopify a WooCommerce</Link> o al revés, es el momento de plantear también la capa conversacional.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Integración con los principales CMS de ecommerce</h2>
-          <p>La buena noticia es que las plataformas más usadas están bien soportadas. WooCommerce, con un 48,6% de cuota del ecommerce, cuenta con conectores maduros que permiten al chatbot acceder a productos y pedidos sin desarrollos a medida excesivos. Shopify, PrestaShop y Shopware ofrecen vías equivalentes.</p>
+          <p>La buena noticia es que las plataformas más usadas están bien soportadas. WooCommerce, una de las plataformas más extendidas, cuenta con conectores maduros que permiten al chatbot acceder a productos y pedidos sin desarrollos a medida excesivos. Shopify, PrestaShop y Shopware ofrecen vías equivalentes.</p>
           <p>La integración es la que determina qué nivel de chatbot puedes tener. Una tienda con el catálogo bien estructurado y una buena arquitectura de datos permite llegar al nivel accionable con menos fricción. Aquí es donde el trabajo previo de <Link href="/seo-para-ecommerce-errores-que-frenan-ventas/" className="text-accent-500 hover:underline">SEO y estructura para ecommerce</Link> paga doble: ordena la tienda para Google y para el chatbot a la vez.</p>
 
           <BlogBanner variant="ecommerce" />

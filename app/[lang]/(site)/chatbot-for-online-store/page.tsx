@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         },
         {
           q: "Does it work on mobile?",
-          a: "Yes. Modern chatbots are designed to work correctly on mobile devices, which account for more than 60% of traffic in most online stores.",
+          a: "Yes. Modern chatbots are designed to work correctly on mobile devices, from which a large share of an online store's traffic arrives. You can see your own store's real share in Google Analytics 4 (tech report, device category).",
         },
         {
           q: "Can the chatbot speak multiple languages?",
@@ -61,7 +61,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         },
         {
           q: "Fonctionne-t-il sur mobile ?",
-          a: "Oui. Les chatbots modernes sont conçus pour fonctionner correctement sur les appareils mobiles, qui représentent plus de 60 % du trafic dans la plupart des boutiques en ligne.",
+          a: "Oui. Les chatbots modernes sont conçus pour fonctionner correctement sur les appareils mobiles, d'où provient une grande partie du trafic d'une boutique en ligne. Vous pouvez voir la part réelle de votre boutique dans Google Analytics 4 (rapport technologie, catégorie d'appareil).",
         },
         {
           q: "Le chatbot peut-il parler plusieurs langues ?",
@@ -121,8 +121,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "It also covers after-sales: changes, delivery times, billing questions. With the right implementation, up to 75% of enquiries are resolved automatically, without any intervention from your team. That percentage is what changes the economics of customer service in a high-volume store."
-              : "Il couvre également l'après-vente : échanges, délais de livraison, questions de facturation. Avec la bonne implémentation, jusqu'à 75 % des demandes sont résolues automatiquement, sans intervention de votre équipe. Ce pourcentage est ce qui change l'économie du service client dans une boutique à fort volume."}
+              ? "It also covers after-sales: changes, delivery times, billing questions. With the right implementation, repetitive enquiries (order status, delivery times, exchange conditions) can be resolved automatically, without any intervention from your team. The share depends on your catalogue and the quality of the information loaded, so measure it in your own conversations; the higher the store's volume, the more that saving weighs."
+              : "Il couvre également l'après-vente : échanges, délais de livraison, questions de facturation. Avec la bonne implémentation, les demandes répétitives (statut de commande, délais, conditions d'échange) peuvent être résolues automatiquement, sans intervention de votre équipe. La part dépend de votre catalogue et de la qualité des informations chargées : mesurez-la dans vos propres conversations. Ce gain est ce qui change l'économie du service client dans une boutique à fort volume."}
           </p>
         </section>
 
@@ -152,8 +152,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "The good news is that the most widely used platforms are well supported. WooCommerce, with a 48.6% share of e-commerce, has mature connectors that allow the chatbot to access products and orders without excessive custom development. Shopify, PrestaShop and Shopware offer equivalent pathways."
-              : "La bonne nouvelle est que les plateformes les plus utilisées sont bien supportées. WooCommerce, avec 48,6 % de part du marché e-commerce, dispose de connecteurs matures qui permettent au chatbot d'accéder aux produits et commandes sans développements sur mesure excessifs. Shopify, PrestaShop et Shopware offrent des voies équivalentes."}
+              ? "The good news is that the most widely used platforms are well supported. WooCommerce, one of the most widespread platforms, has mature connectors that allow the chatbot to access products and orders without excessive custom development. Shopify, PrestaShop and Shopware offer equivalent pathways."
+              : "La bonne nouvelle est que les plateformes les plus utilisées sont bien supportées. WooCommerce, l'une des plateformes les plus répandues, dispose de connecteurs matures qui permettent au chatbot d'accéder aux produits et commandes sans développements sur mesure excessifs. Shopify, PrestaShop et Shopware offrent des voies équivalentes."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
