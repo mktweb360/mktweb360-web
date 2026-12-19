@@ -11,8 +11,10 @@ import { autorSchema } from "@/lib/autor";
 
 // 31/10/2026 — reescritura (tema 6 de la propuesta de blog del 27/10, aprobada por José). Misma URL.
 // Texto y fuentes: OneDrive › mktweb360.com › 02-Contenidos › «2026-10-28 ARTÍCULO — Verifactu 2027 y factura electrónica».
-// Fechas comprobadas el 28/10/2026 en el BOE y la sede de la AEAT. Verifactu: Hacienda anunció el 05/10/2026
-// que quiere aplazarlo a octubre de 2028; si se publica en el BOE, actualizar aquí, en EN/FR y en la imagen.
+// Fechas de la factura electrónica comprobadas el 28/10/2026 en el BOE y la sede de la AEAT.
+// 18/12/2026: Verifactu aplazado al 06/10/2028 por el RDL 43/2026 (BOE 25/11/2026), según Cuatrecasas y Fieldfisher;
+// el texto del BOE no se pudo abrir desde el entorno de trabajo: pendiente de comprobación directa por José.
+// La imagen OG (v2) sigue mostrando las fechas de 2027 y el título lleva «2027»: pendiente de decisión de José.
 
 const SLUG = "factura-electronica-obligatoria-autonomos-pymes";
 const URL = `https://www.mktweb360.com/${SLUG}/`;
@@ -22,7 +24,7 @@ const DESCRIPTION =
   "Verifactu y la factura electrónica obligatoria no son lo mismo: fechas oficiales 2027-2029, a quién afectan y qué revisar en tu tienda, TPV y facturación.";
 const H1 = "Verifactu y factura electrónica obligatoria: fechas 2027-2028 y qué cambia en tu web o tienda online";
 const DATE_PUBLISHED = "2026-06-12";
-const DATE_MODIFIED = "2026-10-31";
+const DATE_MODIFIED = "2026-12-18";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -58,7 +60,7 @@ const FAQS = [
   },
   {
     q: "¿Verifactu se ha aplazado a 2028?",
-    a: "Hacienda anunció el 5 de octubre de 2026 que prevé aplazarlo a octubre de 2028. A 28 de octubre de 2026 esa modificación no está publicada en el BOE, así que las fechas vigentes siguen siendo el 1 de enero de 2027 para las sociedades y el 1 de julio de 2027 para el resto. Confírmalo con tu gestoría antes de decidir.",
+    a: "Sí. El Real Decreto-ley 43/2026, publicado en el BOE el 25 de noviembre de 2026, retrasa las obligaciones de Verifactu al 6 de octubre de 2028, tanto para las sociedades (antes 1 de enero de 2027) como para el resto, autónomos incluidos (antes 1 de julio de 2027), según los análisis de despachos como Cuatrecasas y Fieldfisher. Esa fecha queda vinculada al plazo de la factura electrónica para el resto de empresas. Confírmalo en el BOE o con tu gestoría antes de decidir, porque a la fecha de revisión no hemos podido confirmar la convalidación del decreto-ley en el Congreso.",
   },
   {
     q: "¿Me afecta Verifactu si mi tienda online vende solo a particulares?",
@@ -86,8 +88,8 @@ const faqSchema = {
 
 const resumen: ReactNode[] = [
   <><strong>Son dos obligaciones distintas.</strong> Verifactu afecta al programa con el que facturas; la factura electrónica, a las facturas entre empresas y profesionales.</>,
-  <>Verifactu: <strong>1 de enero de 2027</strong> para quienes pagan el Impuesto sobre Sociedades y <strong>1 de julio de 2027</strong> para el resto, autónomos incluidos.</>,
-  <>Hacienda anunció el 5 de octubre de 2026 que quiere aplazar Verifactu a octubre de 2028. A 28 de octubre no está en el BOE: hasta que se publique, valen las fechas de 2027.</>,
+  <>Verifactu: el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026) lo aplaza al <strong>6 de octubre de 2028</strong> para todos los obligados, sociedades y autónomos. Antes eran el 1 de enero y el 1 de julio de 2027.</>,
+  <>Ese real decreto-ley no figuraba convalidado cuando lo revisamos: confirma el estado en el BOE o con tu gestoría.</>,
   <>Factura electrónica entre empresas: <strong>6 de octubre de 2027</strong> si facturas más de 8 millones de euros y <strong>6 de octubre de 2028</strong> para el resto.</>,
   <>Tu tienda online y tu TPV cuentan como sistema de facturación si emiten facturas o tickets. Una web sin ventas no tiene que cambiar nada por Verifactu.</>,
 ];
@@ -97,15 +99,14 @@ const diferencias = [
   ["Norma", "Real Decreto 1007/2023 (Reglamento de sistemas informáticos de facturación)", "Ley 18/2022 (Crea y Crece), Real Decreto 238/2026 y Orden HAC/1028/2026"],
   ["Qué facturas", "Todas las que expidas con un programa, también los tickets y las ventas a particulares", "Las facturas entre empresarios y profesionales"],
   ["Qué se nota en la factura", "Un código QR con el que el cliente puede enviar datos de la factura a la Agencia Tributaria", "Es un fichero estructurado que se envía por una plataforma de intercambio o por la solución pública de la Agencia Tributaria, no un PDF por correo"],
-  ["Desde cuándo", "1/1/2027 (sociedades) y 1/7/2027 (resto). Aplazamiento a octubre de 2028 anunciado, sin publicar", "6/10/2027 (más de 8 millones de euros) y 6/10/2028 (resto)"],
+  ["Desde cuándo", "6/10/2028 para todos los obligados (antes 1/1/2027 las sociedades y 1/7/2027 el resto), según el RDL 43/2026", "6/10/2027 (más de 8 millones de euros) y 6/10/2028 (resto)"],
 ];
 
 const calendario = [
   ["6/10/2026", "Entra en vigor la Orden HAC/1028/2026 y empiezan a contar los plazos de la factura electrónica", "—", "BOE del 05/10/2026 y AEAT"],
-  ["1/1/2027", "Verifactu: programa de facturación adaptado", "Contribuyentes del Impuesto sobre Sociedades", "RD 1007/2023, disposición final cuarta, en la redacción del RDL 15/2025 (BOE)"],
-  ["1/7/2027", "Verifactu: programa de facturación adaptado", "Resto de obligados, autónomos incluidos", "RD 1007/2023 (BOE) y AEAT"],
+  ["25/11/2026", "Se publica el Real Decreto-ley 43/2026, que aplaza Verifactu y lo vincula al plazo de la factura electrónica", "Todos los obligados por Verifactu", "BOE; análisis de Cuatrecasas y Fieldfisher"],
   ["6/10/2027", "Factura electrónica: emitir y recibir, y comunicar el estado de facturas y pagos. Durante 12 meses, con un PDF legible para el resto de empresas", "Más de 8 millones de euros de volumen de operaciones en el año anterior", "AEAT, calendario de implantación"],
-  ["Octubre de 2028 (anunciado)", "Verifactu: aplazamiento previsto de las obligaciones pendientes", "Todos los que aún no estén obligados", "Nota de Hacienda del 05/10/2026. Pendiente de publicarse en el BOE"],
+  ["6/10/2028", "Verifactu: programa de facturación adaptado (fecha del RDL 43/2026)", "Todos los obligados: sociedades, autónomos y resto", "RDL 43/2026 (BOE del 25/11/2026)"],
   ["6/10/2028", "Factura electrónica: emitir y recibir. Comunicar el estado de pago si eres sociedad o entidad", "Resto de empresas y profesionales", "AEAT, calendario de implantación"],
   ["6/10/2029", "Factura electrónica: comunicar el estado de facturas y pagos", "Autónomos (personas físicas) y entidades en atribución de rentas", "AEAT, calendario de implantación"],
 ];
@@ -113,7 +114,7 @@ const calendario = [
 const arbol: ReactNode[] = [
   <><strong>¿Tu domicilio fiscal está en el País Vasco o en Navarra?</strong> Verifactu no se aplica: tienes tu propio sistema (TicketBAI en el País Vasco). Para la factura electrónica, pregunta a tu gestoría.</>,
   <><strong>¿Estás en el SII (Suministro Inmediato de Información)?</strong> Verifactu tampoco se aplica: la Agencia Tributaria lo considera un régimen excluyente.</>,
-  <><strong>¿Expides facturas o tickets con algún programa</strong> (de facturación, el de tu tienda online, un TPV o una caja registradora)? Entonces te afecta Verifactu: el 1 de enero de 2027 si eres sociedad y el 1 de julio de 2027 si eres autónomo. Si facturas todo a mano, sin ningún programa, no.</>,
+  <><strong>¿Expides facturas o tickets con algún programa</strong> (de facturación, el de tu tienda online, un TPV o una caja registradora)? Entonces te afecta Verifactu: desde el 6 de octubre de 2028, según el aplazamiento del RDL 43/2026, sea cual sea tu forma jurídica. Si facturas todo a mano, sin ningún programa, no.</>,
   <><strong>¿Tienes clientes que son empresas o profesionales?</strong> Tendrás que enviarles factura electrónica: desde el 6 de octubre de 2027 si superas los 8 millones de euros y desde el 6 de octubre de 2028 si no.</>,
   <><strong>¿Compras a proveedores que son empresas?</strong> Casi todos: también tendrás que recibir sus facturas en formato electrónico en esas mismas fechas, aunque tu tienda venda solo a particulares.</>,
   <><strong>¿Eres autónomo (persona física)?</strong> La comunicación del estado de pago de tus facturas llega más tarde: el 6 de octubre de 2029.</>,
@@ -137,7 +138,7 @@ const pasos: ReactNode[] = [
 
 const bulos: ReactNode[] = [
   <><strong>«Verifactu obliga a emitir factura electrónica».</strong> No. Verifactu regula el programa con el que facturas y los registros que genera. La factura electrónica entre empresas es otra obligación, con otra norma y otras fechas.</>,
-  <><strong>«Verifactu ya está aplazado a 2028».</strong> Por ahora es un anuncio de Hacienda del 5 de octubre de 2026. Hasta que se publique en el BOE, las fechas legales son las de 2027.</>,
+  <><strong>«Verifactu ya no hace falta».</strong> Falso: solo se ha aplazado al 6 de octubre de 2028. Conviene seguir preparando el programa de facturación, y el plazo puede cambiar de nuevo porque queda ligado al calendario de la factura electrónica.</>,
   <><strong>«Vendo solo a particulares, así que no me afecta nada».</strong> Verifactu incluye los tickets y las ventas online, y tendrás que recibir en formato electrónico las facturas de tus proveedores.</>,
   <><strong>«Con Verifactu Hacienda recibe todas mis facturas».</strong> Solo en la modalidad VERI*FACTU, en la que el programa envía cada registro. En la otra modalidad los registros se guardan en tu sistema.</>,
   <><strong>«Un PDF por correo ya es una factura electrónica».</strong> La factura electrónica obligatoria es un fichero estructurado que se envía por una plataforma o por la solución pública. Las grandes empresas tendrán que añadir un PDF legible solo durante los primeros 12 meses.</>,
@@ -153,7 +154,9 @@ const fuentes = [
   { texto: "Agencia Tributaria: nota informativa sobre la ampliación del plazo de adaptación de los sistemas de facturación.", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html" },
   { texto: "Agencia Tributaria: preguntas frecuentes de VERI*FACTU, ámbitos de aplicación (actualizadas el 21/10/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html" },
   { texto: "Agencia Tributaria: VERI*FACTU en el manual de actividades económicas.", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/5-impuesto-sobre-valor-anadido/5_12-veri-factu.html" },
-  { texto: "Ministerio de Hacienda: nota informativa del 05/10/2026 sobre la previsión de modificación de los plazos de VERI*FACTU.", url: "https://www.hacienda.gob.es/sgt/gabsehacienda/nota-informativa-verifactu.pdf" },
+  { texto: "Ministerio de Hacienda: nota informativa del 05/10/2026 sobre la previsión de modificación de los plazos de VERI*FACTU (anuncio previo al RDL 43/2026).", url: "https://www.hacienda.gob.es/sgt/gabsehacienda/nota-informativa-verifactu.pdf" },
+  { texto: "Cuatrecasas: RDL 43/2026, ampliado el plazo del Veri*factu (25/11/2026). Análisis de un despacho; el texto oficial es el del BOE.", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu" },
+  { texto: "Fieldfisher: VERI*FACTU, aplazamiento a octubre de 2028.", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/verifactu-aplazamiento-octubre-2028" },
 ];
 
 function Tabla({ cabecera, filas }: { cabecera: string[]; filas: string[][] }) {
@@ -207,7 +210,7 @@ export default function FacturaElectronicaPage() {
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">Autónomos</span>
             <span className="text-sm text-gray-400">
-              Actualizado el <time dateTime={DATE_MODIFIED}>31 de octubre de 2026</time> · publicado el <time dateTime={DATE_PUBLISHED}>12 de junio de 2026</time>
+              Actualizado el <time dateTime={DATE_MODIFIED}>18 de diciembre de 2026</time> · publicado el <time dateTime={DATE_PUBLISHED}>12 de junio de 2026</time>
             </span>
             <AuthorByline />
           </div>
@@ -215,12 +218,12 @@ export default function FacturaElectronicaPage() {
           <p className="text-xl text-gray-600 leading-relaxed">
             Muchos autónomos creen que Verifactu y la factura electrónica son lo mismo. No lo son: tienen normas, fechas y efectos distintos en tu tienda online, tu TPV y tu programa de facturación. Aquí tienes el calendario oficial y qué revisar.
           </p>
-          <Image src={OG} alt="Línea temporal 2027-2029 con dos carriles: Verifactu (1 de enero y 1 de julio de 2027, aplazamiento a octubre de 2028 anunciado) y factura electrónica entre empresas (6 de octubre de 2027, 2028 y 2029)" width={1200} height={630} className="w-full rounded-2xl mt-6" priority />
+          <Image src={OG} alt="Línea temporal 2027-2029 de Verifactu y de la factura electrónica entre empresas (6 de octubre de 2027, 2028 y 2029). Imagen del 31 de octubre de 2026: las fechas de Verifactu que muestra se han aplazado después" width={1200} height={630} className="w-full rounded-2xl mt-6" priority />
         </header>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Verifactu y la factura electrónica son dos obligaciones distintas. <strong>Verifactu</strong> afecta al programa con el que facturas, también al de tu tienda online y tu TPV: desde el 1 de enero de 2027 para las sociedades y desde el 1 de julio de 2027 para los autónomos. La <strong>factura electrónica entre empresas</strong> llega el 6 de octubre de 2027 si facturas más de 8 millones de euros, y el 6 de octubre de 2028 para el resto.
+            Verifactu y la factura electrónica son dos obligaciones distintas. <strong>Verifactu</strong> afecta al programa con el que facturas, también al de tu tienda online y tu TPV: desde el 6 de octubre de 2028 para todos los obligados, tras el aplazamiento del Real Decreto-ley 43/2026 (antes, el 1 de enero y el 1 de julio de 2027). La <strong>factura electrónica entre empresas</strong> llega el 6 de octubre de 2027 si facturas más de 8 millones de euros, y el 6 de octubre de 2028 para el resto.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 text-sm text-gray-700">
@@ -240,10 +243,10 @@ export default function FacturaElectronicaPage() {
           <Tabla cabecera={["", "Verifactu", "Factura electrónica entre empresas"]} filas={diferencias} />
 
           <h2 className="text-2xl font-bold text-primary-600">¿Cuál es el calendario oficial de 2027 a 2029?</h2>
-          <p>Estas son las fechas comprobadas el 28 de octubre de 2026 en el BOE y en la sede de la Agencia Tributaria:</p>
+          <p>Las fechas de la factura electrónica se comprobaron el 28 de octubre de 2026 en el BOE y en la sede de la Agencia Tributaria; la de Verifactu se actualizó el 18 de diciembre de 2026 según el Real Decreto-ley 43/2026:</p>
           <Tabla cabecera={["Fecha", "Qué empieza", "A quién", "Fuente"]} filas={calendario} />
           <p>
-            Sobre el aplazamiento de Verifactu: el 5 de octubre de 2026 el Ministerio de Hacienda publicó una nota en la que prevé retrasar sus obligaciones pendientes hasta octubre de 2028, para hacerlas coincidir con la factura electrónica de las empresas que no superan los 8 millones de euros. A 28 de octubre de 2026, el texto consolidado del Real Decreto 1007/2023 en el BOE mantiene el 1 de enero y el 1 de julio de 2027. Prepárate con esas fechas y revisa este artículo: lo actualizaremos cuando se publique la norma.
+            Sobre el aplazamiento de Verifactu: tras la nota del Ministerio de Hacienda del 5 de octubre de 2026, el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026) retrasa las obligaciones de Verifactu al 6 de octubre de 2028 para todos los obligados y las vincula al plazo de la factura electrónica de las empresas que no superan los 8 millones de euros, de modo que si ese calendario cambia, el de Verifactu también. Es un real decreto-ley: a la fecha de revisión no hemos podido confirmar su convalidación en el Congreso, así que conviene comprobarlo en el BOE o con tu gestoría. El aplazamiento no elimina la obligación; solo da más tiempo para adaptar el programa.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">¿Me afecta? Seis preguntas para saberlo</h2>

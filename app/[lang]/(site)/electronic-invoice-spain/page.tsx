@@ -9,13 +9,13 @@ import { AuthorByline } from "@/components/AuthorByline";
 import { autorSchema } from "@/lib/autor";
 
 // 31/10/2026 — reescritura EN/FR del artículo ES /factura-electronica-obligatoria-autonomos-pymes/ (tema 6, aprobado por José).
-// Mismas fechas y fuentes que la versión ES (comprobadas el 28/10/2026). Si cambia el calendario de Verifactu, cambiar los tres idiomas.
+// Mismas fechas y fuentes que la versión ES. 18/12/2026: Verifactu aplazado al 06/10/2028 por el RDL 43/2026 (BOE 25/11/2026) según Cuatrecasas y Fieldfisher; texto del BOE pendiente de comprobación por José. Título, H1 y OG siguen con «2027»: pendiente de decisión. Si cambia el calendario, cambiar los tres idiomas.
 
 const SLUG = "electronic-invoice-spain";
 // Imagen traducida por idioma (anexo del 28/10/2026): misma línea temporal que la ES, con textos en EN/FR.
 const ogFor = (lang: string) => `/og-${SLUG}-${lang === "fr" ? "fr" : "en"}.jpg`;
 const DATE_PUBLISHED = "2026-06-12";
-const DATE_MODIFIED = "2026-10-31";
+const DATE_MODIFIED = "2026-12-18";
 
 type Faq = { q: string; a: string };
 type Content = {
@@ -82,13 +82,13 @@ const EN: Content = {
     "Verifactu and Spain's mandatory B2B e-invoice are two separate obligations: official 2027-2029 dates, who they apply to and what your store and POS need.",
   h1: "Verifactu and mandatory e-invoicing in Spain: 2027-2028 dates and what your website or online store must do",
   crumb: "Verifactu and e-invoicing in Spain",
-  updated: <>Updated <time dateTime={DATE_MODIFIED}>31 October 2026</time> · first published <time dateTime={DATE_PUBLISHED}>12 June 2026</time></>,
+  updated: <>Updated <time dateTime={DATE_MODIFIED}>18 December 2026</time> · first published <time dateTime={DATE_PUBLISHED}>12 June 2026</time></>,
   intro:
     "If you run a business in Spain, you will hear about Verifactu and about mandatory e-invoicing, often as if they were the same thing. They are not: each has its own rules, dates and impact on your online store, your POS and your invoicing software.",
-  alt: "2027-2029 timeline with two lanes: Verifactu (1 January and 1 July 2027, announced postponement to October 2028) and B2B e-invoicing (6 October 2027, 2028 and 2029)",
+  alt: "2027-2029 timeline with Verifactu and B2B e-invoicing (6 October 2027, 2028 and 2029). Image of 31 October 2026: the Verifactu dates it shows were later postponed",
   answer: (
     <>
-      Verifactu and e-invoicing are two separate obligations in Spain. <strong>Verifactu</strong> covers the software you invoice with, including your online store and POS: from 1 January 2027 for companies paying corporate tax and from 1 July 2027 for everyone else, including the self-employed. <strong>B2B e-invoicing</strong> starts on 6 October 2027 for businesses above €8 million and on 6 October 2028 for the rest.
+      Verifactu and e-invoicing are two separate obligations in Spain. <strong>Verifactu</strong> covers the software you invoice with, including your online store and POS: from 6 October 2028 for everyone required to use it, after the postponement in Royal Decree-law 43/2026 (previously 1 January and 1 July 2027). <strong>B2B e-invoicing</strong> starts on 6 October 2027 for businesses above €8 million and on 6 October 2028 for the rest.
     </>
   ),
   disclaimerTitle: "This is not tax advice",
@@ -97,8 +97,8 @@ const EN: Content = {
   summaryH: "Quick summary",
   summary: [
     <><strong>Two different obligations.</strong> Verifactu is about the software that issues your invoices; e-invoicing is about invoices between businesses.</>,
-    <>Verifactu: <strong>1 January 2027</strong> for corporate taxpayers and <strong>1 July 2027</strong> for everyone else, including autónomos (self-employed).</>,
-    <>On 5 October 2026 the Ministry of Finance announced it plans to postpone Verifactu to October 2028. As of 28 October 2026 this is not in the BOE, so the 2027 dates still apply.</>,
+    <>Verifactu: Royal Decree-law 43/2026 (BOE of 25 November 2026) postpones it to <strong>6 October 2028</strong> for everyone required to use it, companies and the self-employed. It used to be 1 January and 1 July 2027.</>,
+    <>That decree-law was not confirmed as validated by Congress when we reviewed it: check its status in the BOE or with your adviser.</>,
     <>B2B e-invoicing: <strong>6 October 2027</strong> above €8 million in turnover and <strong>6 October 2028</strong> for everyone else.</>,
     <>Your online store and POS count as invoicing systems if they issue invoices or receipts. A website that sells nothing does not need to change for Verifactu.</>,
   ],
@@ -111,27 +111,26 @@ const EN: Content = {
     ["Legal basis", "Royal Decree 1007/2023 (invoicing software regulation)", "Law 18/2022 (Crea y Crece), Royal Decree 238/2026 and Order HAC/1028/2026"],
     ["Which invoices", "Every invoice issued with software, including receipts and sales to consumers", "Invoices between businesses and professionals"],
     ["What you see on the invoice", "A QR code the customer can use to send invoice data to the Tax Agency", "A structured file sent through an exchange platform or the Tax Agency's public solution, not a PDF by email"],
-    ["From when", "1/1/2027 (corporate taxpayers) and 1/7/2027 (others). Postponement to October 2028 announced, not yet published", "6/10/2027 (above €8 million) and 6/10/2028 (others)"],
+    ["From when", "6/10/2028 for everyone required (previously 1/1/2027 for companies and 1/7/2027 for the rest), per RDL 43/2026", "6/10/2027 (above €8 million) and 6/10/2028 (others)"],
   ],
   calH: "What is the official 2027-2029 calendar?",
-  calP: "These dates were checked on 28 October 2026 in the BOE and on the Tax Agency's website (dates in day/month/year):",
+  calP: "E-invoicing dates were checked on 28 October 2026 in the BOE and on the Tax Agency's website; the Verifactu date was updated on 18 December 2026 per Royal Decree-law 43/2026 (dates in day/month/year):",
   calHead: ["Date", "What starts", "Who", "Source"],
   cal: [
     ["6/10/2026", "Order HAC/1028/2026 enters into force and the e-invoicing deadlines start counting", "—", "BOE of 05/10/2026 and AEAT"],
-    ["1/1/2027", "Verifactu: compliant invoicing software", "Corporate income taxpayers", "RD 1007/2023, as amended by RDL 15/2025 (BOE)"],
-    ["1/7/2027", "Verifactu: compliant invoicing software", "Everyone else, including the self-employed", "RD 1007/2023 (BOE) and AEAT"],
+    ["25/11/2026", "Royal Decree-law 43/2026 is published: it postpones Verifactu and links it to the e-invoicing deadline", "Everyone required to use Verifactu", "BOE; analysis by Cuatrecasas and Fieldfisher"],
     ["6/10/2027", "E-invoicing: issue and receive, and report invoice and payment status. For 12 months, with a readable PDF for other businesses", "Turnover above €8 million in the previous year", "AEAT implementation calendar"],
-    ["October 2028 (announced)", "Verifactu: planned postponement of pending obligations", "Everyone not yet obliged", "Ministry of Finance note of 05/10/2026. Not yet in the BOE"],
+    ["6/10/2028", "Verifactu: compliant invoicing software (date set by RDL 43/2026)", "Everyone required: companies, self-employed and others", "RDL 43/2026 (BOE of 25/11/2026)"],
     ["6/10/2028", "E-invoicing: issue and receive. Report payment status if you are a company or entity", "All other businesses and professionals", "AEAT implementation calendar"],
     ["6/10/2029", "E-invoicing: report invoice and payment status", "Self-employed individuals and entities under the attribution-of-income regime", "AEAT implementation calendar"],
   ],
   calNote:
-    "About the Verifactu postponement: on 5 October 2026 the Ministry of Finance published a note saying it plans to delay the pending obligations until October 2028, to align them with e-invoicing for businesses below €8 million. As of 28 October 2026, the consolidated text of Royal Decree 1007/2023 in the BOE still shows 1 January and 1 July 2027. Plan with those dates; we will update this article when the change is published.",
+    "About the Verifactu postponement: after the Ministry of Finance note of 5 October 2026, Royal Decree-law 43/2026 (BOE of 25 November 2026) postpones Verifactu to 6 October 2028 for everyone required to use it, and links it to the e-invoicing deadline for businesses below €8 million, so if that calendar changes, Verifactu's may too. It is a decree-law: at the review date we could not confirm its validation by Congress, so check the BOE or ask your adviser. The postponement does not remove the obligation; it only gives more time to adapt your software.",
   treeH: "Does it apply to me? Six questions",
   tree: [
     <><strong>Is your tax address in the Basque Country or Navarre?</strong> Verifactu does not apply: those regions have their own systems (TicketBAI in the Basque Country). Ask your adviser about e-invoicing.</>,
     <><strong>Are you in SII (Immediate Supply of Information)?</strong> Verifactu does not apply either: the Tax Agency treats SII as an exclusive regime.</>,
-    <><strong>Do you issue invoices or receipts with any software</strong> (invoicing software, your online store, a POS or a cash register)? Then Verifactu applies: 1 January 2027 for companies and 1 July 2027 for the self-employed. If you invoice entirely by hand, with no software, it does not.</>,
+    <><strong>Do you issue invoices or receipts with any software</strong> (invoicing software, your online store, a POS or a cash register)? Then Verifactu applies: from 6 October 2028 under the postponement in RDL 43/2026, whatever your legal form. If you invoice entirely by hand, with no software, it does not.</>,
     <><strong>Do you have business customers?</strong> You will have to send them e-invoices: from 6 October 2027 above €8 million, from 6 October 2028 otherwise.</>,
     <><strong>Do you buy from businesses?</strong> Almost everyone does: you will also have to receive their invoices electronically on the same dates, even if your store only sells to consumers.</>,
     <><strong>Are you self-employed (an individual)?</strong> Reporting the payment status of your invoices comes later: 6 October 2029.</>,
@@ -168,7 +167,7 @@ const EN: Content = {
   mythsH: "Which mistakes and myths about Verifactu keep coming up?",
   myths: [
     <><strong>“Verifactu forces me to issue e-invoices.”</strong> No. Verifactu regulates your invoicing software and its records. B2B e-invoicing is a separate obligation with its own rules and dates.</>,
-    <><strong>“Verifactu has already been postponed to 2028.”</strong> So far it is an announcement from 5 October 2026. Until it is published in the BOE, the legal dates are those of 2027.</>,
+    <><strong>“Verifactu is no longer needed.”</strong> False: it has only been postponed to 6 October 2028. Keep preparing your invoicing software; the deadline is tied to the e-invoicing calendar and may change again.</>,
     <><strong>“I only sell to consumers, so none of this affects me.”</strong> Verifactu covers receipts and online sales, and you will have to receive your suppliers’ invoices electronically.</>,
     <><strong>“With Verifactu the Tax Agency receives all my invoices.”</strong> Only in VERI*FACTU mode, where the software sends each record. In the other mode the records stay in your system.</>,
     <><strong>“A PDF sent by email is already an e-invoice.”</strong> The mandatory e-invoice is a structured file sent through a platform or the public solution. Large businesses will add a readable PDF only during the first 12 months.</>,
@@ -180,7 +179,7 @@ const EN: Content = {
   faqH: "Frequently asked questions",
   faqs: [
     { q: "Is Verifactu the same as e-invoicing?", a: "No. Verifactu sets the requirements for the software you invoice with, including receipts, and also applies to sales to consumers. Mandatory e-invoicing covers invoices between businesses and professionals, which must be issued and received electronically. They have different rules and dates." },
-    { q: "Has Verifactu been postponed to 2028?", a: "The Spanish Ministry of Finance announced on 5 October 2026 that it plans to postpone it to October 2028. As of 28 October 2026 the change has not been published in the BOE, so the current dates remain 1 January 2027 for corporate taxpayers and 1 July 2027 for everyone else. Check with your adviser before making decisions." },
+    { q: "Has Verifactu been postponed to 2028?", a: "Yes. Royal Decree-law 43/2026, published in the BOE on 25 November 2026, postpones Verifactu to 6 October 2028 both for companies (previously 1 January 2027) and for everyone else, self-employed included (previously 1 July 2027), according to law-firm analyses such as Cuatrecasas and Fieldfisher. That date is tied to the e-invoicing deadline for other businesses. Check the BOE or ask your adviser before deciding, because at the review date we could not confirm the decree-law's validation by Congress." },
     { q: "Does Verifactu apply if my online store only sells to consumers?", a: "Yes, if you use software to issue invoices or receipts. The Tax Agency states that it makes no difference whether the sale is in person or online, and that simplified invoices are included." },
     { q: "Can I keep invoicing with Excel or Word?", a: "According to the Tax Agency, Excel or Word are not an invoicing system if you only use them to write, print or store invoices. They are if, for example through macros, they automatically generate registers or other outputs." },
     { q: "Does the Tax Agency offer a free tool?", a: "Yes. The Tax Agency will offer a free basic invoicing application for Verifactu and is developing a free application or form to issue e-invoices through its public solution." },
@@ -195,6 +194,8 @@ const EN: Content = {
     { texto: "AEAT: VERI*FACTU FAQ, scope (updated 21/10/2026).", url: SOURCE_URLS.faqVerifactu },
     { texto: "AEAT: VERI*FACTU in the business activities manual.", url: SOURCE_URLS.manualVerifactu },
     { texto: "Spanish Ministry of Finance: information note of 05/10/2026 on the planned change to VERI*FACTU deadlines.", url: SOURCE_URLS.haciendaNote },
+    { texto: "Cuatrecasas: RDL 43/2026, extended Veri*factu deadline (25/11/2026). Law-firm analysis; the official text is the BOE.", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu" },
+    { texto: "Fieldfisher: VERI*FACTU, postponement to October 2028.", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/verifactu-aplazamiento-octubre-2028" },
   ],
   related: (
     <>
@@ -210,13 +211,13 @@ const FR: Content = {
     "Verifactu et la facture électronique B2B en Espagne sont deux obligations : dates officielles 2027-2029, qui est concerné et quoi revoir sur site et TPV.",
   h1: "Verifactu et facture électronique obligatoire en Espagne : dates 2027-2028 et ce que doit faire votre site ou votre boutique en ligne",
   crumb: "Verifactu et facture électronique en Espagne",
-  updated: <>Mis à jour le <time dateTime={DATE_MODIFIED}>31 octobre 2026</time> · publié le <time dateTime={DATE_PUBLISHED}>12 juin 2026</time></>,
+  updated: <>Mis à jour le <time dateTime={DATE_MODIFIED}>18 décembre 2026</time> · publié le <time dateTime={DATE_PUBLISHED}>12 juin 2026</time></>,
   intro:
     "Si vous avez une entreprise en Espagne, vous entendrez parler de Verifactu et de la facture électronique obligatoire, souvent comme s’il s’agissait de la même chose. Ce n’est pas le cas : chacune a ses règles, ses dates et ses effets sur votre boutique en ligne, votre TPV et votre logiciel de facturation.",
-  alt: "Frise chronologique 2027-2029 à deux voies : Verifactu (1er janvier et 1er juillet 2027, report annoncé à octobre 2028) et facture électronique entre entreprises (6 octobre 2027, 2028 et 2029)",
+  alt: "Frise chronologique 2027-2029 de Verifactu et de la facture électronique entre entreprises (6 octobre 2027, 2028 et 2029). Image du 31 octobre 2026 : les dates de Verifactu qu’elle montre ont été reportées depuis",
   answer: (
     <>
-      Verifactu et la facture électronique sont deux obligations distinctes en Espagne. <strong>Verifactu</strong> concerne le logiciel avec lequel vous facturez, y compris votre boutique en ligne et votre TPV : à partir du 1er janvier 2027 pour les sociétés soumises à l’impôt sur les sociétés et du 1er juillet 2027 pour les autres, indépendants compris. La <strong>facture électronique B2B</strong> arrive le 6 octobre 2027 au-delà de 8 millions d’euros et le 6 octobre 2028 pour les autres.
+      Verifactu et la facture électronique sont deux obligations distinctes en Espagne. <strong>Verifactu</strong> concerne le logiciel avec lequel vous facturez, y compris votre boutique en ligne et votre TPV : à partir du 6 octobre 2028 pour tous les assujettis, après le report du décret-loi royal 43/2026 (auparavant, 1er janvier et 1er juillet 2027). La <strong>facture électronique B2B</strong> arrive le 6 octobre 2027 au-delà de 8 millions d’euros et le 6 octobre 2028 pour les autres.
     </>
   ),
   disclaimerTitle: "Ceci n’est pas un conseil fiscal",
@@ -225,8 +226,8 @@ const FR: Content = {
   summaryH: "En bref",
   summary: [
     <><strong>Deux obligations différentes.</strong> Verifactu porte sur le logiciel qui émet vos factures ; la facture électronique, sur les factures entre entreprises.</>,
-    <>Verifactu : <strong>1er janvier 2027</strong> pour les sociétés et <strong>1er juillet 2027</strong> pour les autres, autónomos (indépendants) compris.</>,
-    <>Le 5 octobre 2026, le ministère des Finances a annoncé vouloir reporter Verifactu à octobre 2028. Au 28 octobre 2026, ce n’est pas publié au BOE : les dates de 2027 s’appliquent toujours.</>,
+    <>Verifactu : le décret-loi royal 43/2026 (BOE du 25 novembre 2026) le reporte au <strong>6 octobre 2028</strong> pour tous les assujettis, sociétés et indépendants. C’était le 1er janvier et le 1er juillet 2027.</>,
+    <>Ce décret-loi royal n’était pas confirmé comme validé par le Congrès lors de notre relecture : vérifiez son état au BOE ou auprès de votre conseiller.</>,
     <>Facture électronique B2B : <strong>6 octobre 2027</strong> au-delà de 8 millions d’euros de chiffre d’affaires et <strong>6 octobre 2028</strong> pour les autres.</>,
     <>Votre boutique en ligne et votre TPV sont des systèmes de facturation s’ils émettent des factures ou des tickets. Un site sans ventes n’a rien à changer pour Verifactu.</>,
   ],
@@ -239,27 +240,26 @@ const FR: Content = {
     ["Base légale", "Décret royal 1007/2023 (règlement des logiciels de facturation)", "Loi 18/2022 (Crea y Crece), décret royal 238/2026 et arrêté HAC/1028/2026"],
     ["Quelles factures", "Toutes celles émises avec un logiciel, y compris les tickets et les ventes aux particuliers", "Les factures entre entreprises et professionnels"],
     ["Ce qui se voit sur la facture", "Un code QR qui permet au client d’envoyer des données de la facture à l’administration fiscale", "Un fichier structuré envoyé via une plateforme d’échange ou la solution publique de l’AEAT, pas un PDF par e-mail"],
-    ["À partir de quand", "1/1/2027 (sociétés) et 1/7/2027 (autres). Report à octobre 2028 annoncé, non publié", "6/10/2027 (plus de 8 millions d’euros) et 6/10/2028 (autres)"],
+    ["À partir de quand", "6/10/2028 pour tous les assujettis (auparavant 1/1/2027 pour les sociétés et 1/7/2027 pour les autres), selon le RDL 43/2026", "6/10/2027 (plus de 8 millions d’euros) et 6/10/2028 (autres)"],
   ],
   calH: "Quel est le calendrier officiel 2027-2029 ?",
-  calP: "Dates vérifiées le 28 octobre 2026 au BOE et sur le site de l’administration fiscale espagnole (format jour/mois/année) :",
+  calP: "Les dates de la facture électronique ont été vérifiées le 28 octobre 2026 au BOE et sur le site de l’administration fiscale ; celle de Verifactu a été mise à jour le 18 décembre 2026 selon le décret-loi royal 43/2026 (format jour/mois/année) :",
   calHead: ["Date", "Ce qui commence", "Qui", "Source"],
   cal: [
     ["6/10/2026", "Entrée en vigueur de l’arrêté HAC/1028/2026 : les délais de la facture électronique commencent à courir", "—", "BOE du 05/10/2026 et AEAT"],
-    ["1/1/2027", "Verifactu : logiciel de facturation conforme", "Sociétés soumises à l’impôt sur les sociétés", "Décret royal 1007/2023, modifié par le décret-loi royal 15/2025 (BOE)"],
-    ["1/7/2027", "Verifactu : logiciel de facturation conforme", "Tous les autres, indépendants compris", "Décret royal 1007/2023 (BOE) et AEAT"],
+    ["25/11/2026", "Publication du décret-loi royal 43/2026 : il reporte Verifactu et le lie au délai de la facture électronique", "Tous les assujettis à Verifactu", "BOE ; analyses de Cuatrecasas et Fieldfisher"],
     ["6/10/2027", "Facture électronique : émettre et recevoir, et communiquer le statut des factures et des paiements. Pendant 12 mois, avec un PDF lisible pour les autres entreprises", "Plus de 8 millions d’euros de chiffre d’affaires l’année précédente", "Calendrier de mise en œuvre de l’AEAT"],
-    ["Octobre 2028 (annoncé)", "Verifactu : report prévu des obligations en attente", "Tous ceux qui ne sont pas encore obligés", "Note du ministère des Finances du 05/10/2026. Pas encore publiée au BOE"],
+    ["6/10/2028", "Verifactu : logiciel de facturation conforme (date fixée par le RDL 43/2026)", "Tous les assujettis : sociétés, indépendants et autres", "RDL 43/2026 (BOE du 25/11/2026)"],
     ["6/10/2028", "Facture électronique : émettre et recevoir. Statut de paiement pour les sociétés et entités", "Toutes les autres entreprises et professionnels", "Calendrier de mise en œuvre de l’AEAT"],
     ["6/10/2029", "Facture électronique : communiquer le statut des factures et des paiements", "Indépendants (personnes physiques) et entités en régime d’attribution de revenus", "Calendrier de mise en œuvre de l’AEAT"],
   ],
   calNote:
-    "À propos du report de Verifactu : le 5 octobre 2026, le ministère des Finances a publié une note annonçant son intention de reporter les obligations en attente à octobre 2028, pour les aligner sur la facture électronique des entreprises de moins de 8 millions d’euros. Au 28 octobre 2026, le texte consolidé du décret royal 1007/2023 au BOE indique toujours le 1er janvier et le 1er juillet 2027. Préparez-vous avec ces dates ; nous mettrons cet article à jour dès la publication.",
+    "À propos du report de Verifactu : après la note du ministère des Finances du 5 octobre 2026, le décret-loi royal 43/2026 (BOE du 25 novembre 2026) reporte Verifactu au 6 octobre 2028 pour tous les assujettis et le lie au délai de la facture électronique des entreprises de moins de 8 millions d’euros ; si ce calendrier change, celui de Verifactu peut changer aussi. C’est un décret-loi : à la date de relecture, nous n’avons pas pu confirmer sa validation par le Congrès, vérifiez donc le BOE ou demandez à votre conseiller. Le report ne supprime pas l’obligation ; il laisse seulement plus de temps pour adapter votre logiciel.",
   treeH: "Suis-je concerné ? Six questions",
   tree: [
     <><strong>Votre domicile fiscal est-il au Pays basque ou en Navarre ?</strong> Verifactu ne s’applique pas : ces régions ont leurs propres systèmes (TicketBAI au Pays basque). Pour la facture électronique, demandez à votre conseiller.</>,
     <><strong>Êtes-vous au SII (Suministro Inmediato de Información) ?</strong> Verifactu ne s’applique pas non plus : l’AEAT considère le SII comme un régime exclusif.</>,
-    <><strong>Émettez-vous des factures ou des tickets avec un logiciel</strong> (de facturation, votre boutique en ligne, un TPV ou une caisse enregistreuse) ? Alors Verifactu vous concerne : 1er janvier 2027 pour les sociétés, 1er juillet 2027 pour les indépendants. Si vous facturez entièrement à la main, sans logiciel, non.</>,
+    <><strong>Émettez-vous des factures ou des tickets avec un logiciel</strong> (de facturation, votre boutique en ligne, un TPV ou une caisse enregistreuse) ? Alors Verifactu vous concerne : à partir du 6 octobre 2028 selon le report du RDL 43/2026, quelle que soit votre forme juridique. Si vous facturez entièrement à la main, sans logiciel, non.</>,
     <><strong>Avez-vous des clients professionnels ?</strong> Vous devrez leur envoyer des factures électroniques : à partir du 6 octobre 2027 au-delà de 8 millions d’euros, du 6 octobre 2028 sinon.</>,
     <><strong>Achetez-vous à des entreprises ?</strong> Presque tout le monde : vous devrez aussi recevoir leurs factures au format électronique aux mêmes dates, même si votre boutique ne vend qu’à des particuliers.</>,
     <><strong>Êtes-vous indépendant (personne physique) ?</strong> La communication du statut de paiement de vos factures arrive plus tard : le 6 octobre 2029.</>,
@@ -296,7 +296,7 @@ const FR: Content = {
   mythsH: "Quelles erreurs et idées reçues circulent sur Verifactu ?",
   myths: [
     <><strong>« Verifactu oblige à émettre des factures électroniques. »</strong> Non. Verifactu encadre votre logiciel de facturation et ses enregistrements. La facture électronique B2B est une autre obligation, avec ses propres règles et dates.</>,
-    <><strong>« Verifactu est déjà reporté à 2028. »</strong> Pour l’instant, c’est une annonce du 5 octobre 2026. Tant qu’elle n’est pas publiée au BOE, les dates légales sont celles de 2027.</>,
+    <><strong>« Verifactu n’est plus nécessaire. »</strong> Faux : il est seulement reporté au 6 octobre 2028. Continuez à préparer votre logiciel de facturation ; le délai est lié au calendrier de la facture électronique et peut encore changer.</>,
     <><strong>« Je ne vends qu’à des particuliers, donc rien ne me concerne. »</strong> Verifactu couvre les tickets et les ventes en ligne, et vous devrez recevoir les factures de vos fournisseurs au format électronique.</>,
     <><strong>« Avec Verifactu, l’administration reçoit toutes mes factures. »</strong> Seulement en mode VERI*FACTU, où le logiciel envoie chaque enregistrement. Dans l’autre mode, les enregistrements restent dans votre système.</>,
     <><strong>« Un PDF envoyé par e-mail est déjà une facture électronique. »</strong> La facture électronique obligatoire est un fichier structuré envoyé via une plateforme ou la solution publique. Les grandes entreprises ajouteront un PDF lisible seulement pendant les 12 premiers mois.</>,
@@ -308,7 +308,7 @@ const FR: Content = {
   faqH: "Questions fréquentes",
   faqs: [
     { q: "Verifactu, est-ce la même chose que la facture électronique ?", a: "Non. Verifactu fixe les exigences du logiciel avec lequel vous facturez, tickets compris, et s’applique aussi aux ventes aux particuliers. La facture électronique obligatoire concerne les factures entre entreprises et professionnels, qui devront être émises et reçues au format électronique. Les règles et les dates sont différentes." },
-    { q: "Verifactu a-t-il été reporté à 2028 ?", a: "Le ministère espagnol des Finances a annoncé le 5 octobre 2026 qu’il prévoit de le reporter à octobre 2028. Au 28 octobre 2026, cette modification n’est pas publiée au BOE : les dates en vigueur restent le 1er janvier 2027 pour les sociétés et le 1er juillet 2027 pour les autres. Vérifiez auprès de votre conseiller avant de décider." },
+    { q: "Verifactu a-t-il été reporté à 2028 ?", a: "Oui. Le décret-loi royal 43/2026, publié au BOE le 25 novembre 2026, reporte Verifactu au 6 octobre 2028 aussi bien pour les sociétés (auparavant 1er janvier 2027) que pour tous les autres, indépendants compris (auparavant 1er juillet 2027), selon des analyses de cabinets comme Cuatrecasas et Fieldfisher. Cette date est liée au délai de la facture électronique des autres entreprises. Vérifiez au BOE ou auprès de votre conseiller avant de décider, car à la date de relecture nous n’avons pas pu confirmer la validation du décret-loi par le Congrès." },
     { q: "Verifactu me concerne-t-il si ma boutique en ligne ne vend qu’à des particuliers ?", a: "Oui, si vous utilisez un logiciel pour émettre les factures ou les tickets. L’administration fiscale indique que la vente en magasin ou en ligne ne change rien et que les factures simplifiées sont incluses." },
     { q: "Puis-je continuer à facturer avec Excel ou Word ?", a: "Selon l’administration fiscale espagnole, Excel ou Word ne sont pas un système de facturation si vous les utilisez seulement pour rédiger, imprimer ou conserver les factures. Ils le sont si, par exemple avec des macros, ils génèrent automatiquement des registres ou d’autres résultats." },
     { q: "L’administration fiscale propose-t-elle un outil gratuit ?", a: "Oui. L’AEAT proposera une application de facturation de base gratuite pour Verifactu et développe une application ou un formulaire gratuit pour émettre des factures électroniques via sa solution publique." },
@@ -323,6 +323,8 @@ const FR: Content = {
     { texto: "AEAT : questions fréquentes VERI*FACTU, champ d’application (mises à jour le 21/10/2026).", url: SOURCE_URLS.faqVerifactu },
     { texto: "AEAT : VERI*FACTU dans le manuel des activités économiques.", url: SOURCE_URLS.manualVerifactu },
     { texto: "Ministère espagnol des Finances : note d’information du 05/10/2026 sur la modification prévue des délais de VERI*FACTU.", url: SOURCE_URLS.haciendaNote },
+    { texto: "Cuatrecasas : RDL 43/2026, prolongation du délai Veri*factu (25/11/2026). Analyse d’un cabinet ; le texte officiel est celui du BOE.", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu" },
+    { texto: "Fieldfisher : VERI*FACTU, report à octobre 2028.", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/verifactu-aplazamiento-octubre-2028" },
   ],
   related: (
     <>
