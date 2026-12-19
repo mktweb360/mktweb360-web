@@ -116,13 +116,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Up to 70% of shopping carts are abandoned, and a significant proportion occurs because the customer has a question that nobody resolves in the moment. When the answer comes too late, the interest has already cooled and the sale is lost."
-              : "Jusqu'à 70 % des paniers d'achat sont abandonnés, et une proportion importante survient parce que le client a une question que personne ne résout sur le moment. Quand la réponse arrive trop tard, l'intérêt s'est déjà refroidi et la vente est perdue."}
+              ? "According to the Baymard Institute's compilation of studies (baymard.com/lists/cart-abandonment-rate), the average documented online cart abandonment rate is around 70%. The reasons vary (unexpected costs, forced account creation, slow delivery…) and we cannot attribute a specific share to unanswered questions, but a question nobody answers in time is one avoidable cause. When the answer comes too late, interest cools and the sale can be lost."
+              : "Selon la compilation d'études du Baymard Institute (baymard.com/lists/cart-abandonment-rate), le taux moyen documenté d'abandon de panier en ligne avoisine 70 %. Les raisons sont multiples (frais imprévus, création de compte obligatoire, livraison lente…) et nous ne pouvons pas attribuer une part précise aux questions sans réponse, mais une question que personne ne traite à temps est une cause évitable. Quand la réponse arrive trop tard, l'intérêt retombe et la vente peut être perdue."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "Response speed is decisive: responding within the first 5 minutes can multiply conversion by 9 compared to responding hours later. Outside business hours, without an automated system, that window simply does not exist and every late-night enquiry is an opportunity that evaporates."
-              : "La vitesse de réponse est déterminante : répondre dans les 5 premières minutes peut multiplier la conversion par 9 par rapport à répondre des heures plus tard. En dehors des heures ouvrables, sans système automatisé, cette fenêtre n'existe tout simplement pas et chaque demande nocturne est une opportunité qui s'évapore."}
+              ? "Response speed matters: the sooner you answer an interested person, the more likely they are to stay with you. We do not quote a specific figure because the studies in circulation vary widely by sector and by how they measure. Outside business hours, without an automated system, that window does not exist and every late-night enquiry waits."
+              : "La rapidité de réponse compte : plus vite vous répondez à une personne intéressée, plus elle a de chances de rester. Nous ne citons pas de chiffre précis car les études en circulation varient beaucoup selon le secteur et la méthode de mesure. En dehors des heures ouvrables, sans système automatisé, cette fenêtre n'existe pas et chaque demande nocturne attend."}
           </p>
         </section>
 
@@ -152,13 +152,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "A well-configured chatbot resolves between 65% and 70% of enquiries on its own: opening hours, prices, availability, order status, FAQs, service conditions or steps to complete a purchase. These are repetitive questions that consume a lot of the team's time and that the bot handles in seconds."
-              : "Un chatbot bien configuré résout de manière autonome entre 65 % et 70 % des demandes : horaires, prix, disponibilité, statut de commande, questions fréquentes, conditions de service ou étapes pour finaliser un achat. Ce sont des questions répétitives qui consomment beaucoup de temps à l'équipe et que le bot traite en quelques secondes."}
+              ? "A well-configured chatbot can resolve repetitive enquiries on its own: opening hours, availability, order status, FAQs, service conditions or steps to complete a purchase. The exact share depends on your business and how well the information is loaded, so measure it in your own conversations over the first weeks rather than trusting a generic figure."
+              : "Un chatbot bien configuré peut traiter seul les demandes répétitives : horaires, disponibilité, statut de commande, questions fréquentes, conditions de service ou étapes pour finaliser un achat. La part exacte dépend de votre activité et de la qualité des informations chargées : mesurez-la dans vos propres conversations pendant les premières semaines plutôt que de vous fier à un chiffre générique. Ce sont des questions répétitives qui consomment beaucoup de temps à l'équipe et que le bot traite en quelques secondes."}
           </p>
           <p className="text-gray-600 mb-4 leading-relaxed">
             {isEn
-              ? "That percentage frees the human team for what genuinely adds value: complex conversations, negotiations and delicate cases. In addition, many of those resolved enquiries turn into commercial opportunities."
-              : "Ce pourcentage libère l'équipe humaine pour ce qui apporte vraiment de la valeur : les conversations complexes, les négociations et les cas délicats. De plus, beaucoup de ces demandes résolues se transforment en opportunités commerciales."}
+              ? "Handling those enquiries frees the human team for what genuinely adds value: complex conversations, negotiations and delicate cases. In addition, many of those resolved enquiries turn into commercial opportunities."
+              : "Traiter ces demandes libère l'équipe humaine pour ce qui apporte vraiment de la valeur : les conversations complexes, les négociations et les cas délicats. De plus, beaucoup de ces demandes résolues se transforment en opportunités commerciales."}
           </p>
         </section>
 
