@@ -43,7 +43,7 @@ const FAQS_EN = [
   },
   {
     q: "Does Shopify charge a commission per sale?",
-    a: "On its basic plan, yes: around 2% per sale if you do not use their own payment gateway. On annual revenue of £80,000, that is around £1,600 per year in commissions alone, versus £0 on WooCommerce.",
+    a: "On its basic plan, yes: around 2% per sale if you do not use their own payment gateway. On annual revenue of €80,000, that is around €1,600 per year in commissions alone, versus €0 on WooCommerce.",
   },
   {
     q: "Who owns the store in each case?",
@@ -132,7 +132,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-700 leading-relaxed mb-6">
           {isEn
-            ? "This is where the decision becomes concrete. Take a store generating £80,000 per year. On Shopify, its basic plan applies around a 2% commission per sale if you do not use its own payment gateway: that is about £1,600 per year in commissions alone, plus the platform's monthly fee. Over three years, those commissions add up to around £4,800 that simply do not exist on WooCommerce. WooCommerce has hosting, domain and development costs, but charges no platform fee or percentage per sale. The higher your revenue, the wider the gap in WooCommerce's favour."
+            ? "This is where the decision becomes concrete. Take a store generating €80,000 per year. On Shopify, its basic plan applies around a 2% commission per sale if you do not use its own payment gateway: that is about €1,600 per year in commissions alone, plus the platform's monthly fee. Over three years, those commissions add up to around €4,800 that simply do not exist on WooCommerce. WooCommerce has hosting, domain and development costs, but charges no platform fee or percentage per sale. The higher your revenue, the wider the gap in WooCommerce's favour."
             : "C'est là que la décision devient concrète. Prenons une boutique qui réalise 80 000 € de chiffre d'affaires annuel. Sur Shopify, son plan de base applique environ 2 % de commission par vente si vous n'utilisez pas sa propre passerelle de paiement : ce sont environ 1 600 € par an rien qu'en commissions, plus l'abonnement mensuel de la plateforme. Sur trois ans, ces commissions totalisent environ 4 800 € qui n'existent tout simplement pas sur WooCommerce. WooCommerce a des coûts d'hébergement, de domaine et de développement, mais ne facture pas d'abonnement de plateforme ni de pourcentage par vente. Plus votre chiffre d'affaires est élevé, plus l'écart est en faveur de WooCommerce."}
         </p>
 
@@ -141,8 +141,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-700 leading-relaxed mb-6">
           {isEn
-            ? "WooCommerce is today the most widely used ecommerce platform in the world, with a 33.4% market share according to DataFirefly (2026). Its strength lies in freedom: you can customise any aspect, you own your data and you do not depend on a third party's decisions. Shopify, for its part, grows at 30% annually thanks to its ease of use, but at the cost of operating within a closed system with less room for deep customisation."
-            : "WooCommerce est aujourd'hui la plateforme e-commerce la plus utilisée au monde, avec une part de marché de 33,4 % selon DataFirefly (2026). Sa force réside dans la liberté : vous personnalisez n'importe quel aspect, vous êtes propriétaire de vos données et ne dépendez pas des décisions d'un tiers. Shopify, de son côté, croît à un rythme de 30 % annuel grâce à sa facilité d'utilisation, mais au prix d'opérer dans un système fermé avec moins de marge de personnalisation profonde."}
+            ? "WooCommerce is one of the most widely used ecommerce platforms. Its strength lies in freedom: you can customise any aspect, you own your data and you do not depend on a third party's decisions. Shopify, for its part, stands out for its ease of use, but at the cost of operating within a closed system with less room for deep customisation."
+            : "WooCommerce est l'une des plateformes e-commerce les plus répandues. Sa force réside dans la liberté : vous personnalisez n'importe quel aspect, vous êtes propriétaire de vos données et ne dépendez pas des décisions d'un tiers. Shopify, de son côté, se distingue par sa facilité d'utilisation, mais au prix d'opérer dans un système fermé avec moins de marge de personnalisation profonde."}
         </p>
 
         <div className="bg-primary-50 rounded-xl p-6 border border-primary-100 my-6">
