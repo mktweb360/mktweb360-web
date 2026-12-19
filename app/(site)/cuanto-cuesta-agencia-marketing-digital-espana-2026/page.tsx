@@ -56,7 +56,7 @@ const FAQS = [
   },
   {
     q: "¿Cómo sé si estoy pagando de más?",
-    a: "Revisa si puedes medir el retorno. Según Esconzeta (2026), el 68% de las pymes con agencia no son capaces de calcular el ROI de su inversión. Si no sabes qué te genera lo que pagas, el problema no es el precio: es la falta de medición y transparencia.",
+    a: "Revisa si puedes medir el retorno. Pide desde el principio qué se va a medir (llamadas, formularios, ventas) y con qué herramienta. Si no sabes qué te genera lo que pagas, el problema no es el precio: es la falta de medición y transparencia.",
   },
 ];
 
@@ -103,14 +103,14 @@ export default function CuantoCuestaAgenciaPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Pedir presupuesto a tres agencias y recibir cifras que van de 300 € a 3.000 € al mes por lo que parece "lo mismo" desconcierta a cualquiera. La realidad es que rara vez es lo mismo: detrás de cada precio hay un alcance, un nivel de equipo y un modelo de trabajo distintos. Entender qué pagas en cada rango es la única forma de elegir bien.
+            Pedir presupuesto a tres agencias y recibir cifras que van de 300 € a 3.000 € al mes por lo que parece «lo mismo» desconcierta a cualquiera. La realidad es que rara vez es lo mismo: detrás de cada precio hay un alcance, un nivel de equipo y un modelo de trabajo distintos. Entender qué pagas en cada rango es la única forma de elegir bien.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Por qué hay tanta diferencia de precio entre agencias</h2>
           <p>La horquilla de precios no responde al capricho, sino a tres variables: quién hace el trabajo, cuánto trabajo hay detrás y cómo gana dinero la agencia. Un servicio con perfiles senior, estrategia personalizada y reporting real cuesta más que uno que aplica plantillas y automatiza sin criterio. El precio bajo casi nunca es una ganga: suele significar menos horas, menos seniority o menos responsabilidad sobre los resultados.</p>
 
           <h2 className="text-2xl font-bold text-primary-600">Precios reales por servicio en España en 2026</h2>
-          <p>Estos son los rangos habituales para una pyme, por servicio y al mes. Sirven como referencia para situar cualquier presupuesto que te llegue:</p>
+          <p>Estos son los rangos habituales para una pyme, por servicio y al mes. Son una referencia orientativa de mercado, sin fuente oficial y no una tarifa de Mkt Web 360; sirven para situar cualquier presupuesto que te llegue:</p>
           <ul className="space-y-2">
             {["SEO local: entre 300 € y 600 € al mes", "SEO de crecimiento (nacional o competido): entre 600 € y 1.500 € al mes", "Gestión de Google Ads: entre 300 € y 1.000 € al mes (sin contar la inversión publicitaria)", "Gestión de redes sociales: desde 300 € a 800 € al mes en planes básicos", "Diseño web profesional: proyecto puntual, no cuota mensual, según alcance"].map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-gray-700 py-1">
@@ -138,7 +138,7 @@ export default function CuantoCuestaAgenciaPage() {
           <BlogBanner variant="seogeogbp" />
 
           <h2 className="text-2xl font-bold text-primary-600">Señales de alarma en un presupuesto</h2>
-          <p>Hay banderas rojas que conviene reconocer antes de firmar. Promesas de "primera posición garantizada en Google" (nadie puede garantizarlas). Precios sospechosamente bajos que esconden trabajo automatizado. Ausencia de informes o métricas claras. Y la más importante: que no puedas calcular el retorno. El dato es revelador —según Esconzeta (2026), el 68% de las pymes con agencia no son capaces de medir el ROI de su inversión—. Si no sabes qué te genera lo que pagas, ese es el verdadero problema, no la cifra del presupuesto.</p>
+          <p>Hay banderas rojas que conviene reconocer antes de firmar. Promesas de «primera posición garantizada en Google» (nadie puede garantizarlas). Precios sospechosamente bajos que esconden trabajo automatizado. Ausencia de informes o métricas claras. Y la más importante: que no puedas calcular el retorno. Pide desde el principio qué se va a medir (llamadas, formularios, ventas) y con qué herramienta. Si no sabes qué te genera lo que pagas, ese es el verdadero problema, no la cifra del presupuesto.</p>
 
           <p className="text-sm text-gray-500">
             Ver también: <Link href="/cuando-elegir-seo-vs-google-ads/" className="text-accent-500 hover:underline">SEO o Google Ads: cuándo elegir cada uno</Link> · <Link href="/auditoria-seo-basica/" className="text-accent-500 hover:underline">Cómo hacer una auditoría SEO básica</Link>
