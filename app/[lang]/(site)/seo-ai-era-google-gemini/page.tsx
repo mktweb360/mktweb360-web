@@ -113,8 +113,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         </h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           {isEn
-            ? "With Gemini integrated, Google has gone from showing ten blue links to building synthesised responses from multiple sources. AI Overviews now appear in more than 58% of searches and occupy the most visible space on the page, pushing organic results down."
-            : "Avec Gemini intégré, Google est passé de l'affichage de dix liens bleus à la construction de réponses synthétisées à partir de plusieurs sources. Les AI Overviews apparaissent maintenant dans plus de 58 % des recherches et occupent l'espace le plus visible de la page, poussant les résultats organiques vers le bas."}
+            ? "With Gemini integrated, Google has gone from showing ten blue links to building synthesised responses from multiple sources. According to Similarweb (reported by TechCrunch on 27/07/2026), AI Overviews appeared in around 43% of searches, although the figure varies by study and query type. When they appear, they occupy the most visible space on the page, pushing organic results down."
+            : "Avec Gemini intégré, Google est passé de l'affichage de dix liens bleus à la construction de réponses synthétisées à partir de plusieurs sources. Selon Similarweb (rapporté par TechCrunch le 27/07/2026), les AI Overviews apparaissaient dans environ 43 % des recherches, même si le chiffre varie selon l'étude et le type de requête. Lorsqu'ils apparaissent, ils occupent l'espace le plus visible de la page, poussant les résultats organiques vers le bas."}
         </p>
         <p className="text-gray-700 leading-relaxed mb-6">
           {isEn
