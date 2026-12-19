@@ -30,11 +30,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Atribución de marketing: cómo medir el impacto real en un mundo multi-canal",
-  description: "Guía práctica de modelos de atribución para PYMEs en un mundo multi-canal post-cookies.",
+  description: "Guía práctica de modelos de atribución para PYMEs en un mundo multi-canal con menos cookies.",
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-08-04",
-  dateModified: "2026-08-04",
+  dateModified: "2026-12-18",
   url: URL_CANONICAL,
   mainEntityOfPage: URL_CANONICAL,
   inLanguage: "es-ES",
@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     q: "¿Cómo afecta el fin de las cookies de terceros a la atribución?",
-    a: "Lo complica. La atribución entre sesiones, entre dispositivos y entre canales se vuelve más opaca sin cookies de terceros. Las soluciones incluyen: modelado de conversiones (Google lo hace automáticamente en GA4 y Google Ads cuando hay gaps de datos), Enhanced Conversions de Google, y Conversions API de Meta. Para PYMEs, la recomendación es asegurarse de tener bien configurado el tracking de primera parte y confiar en tendencias, no en atribuciones exactas.",
+    a: "Lo complica allí donde las cookies de terceros se bloquean o no hay consentimiento (Safari, Firefox, usuarios que las rechazan); Chrome, por ahora, no las ha eliminado. La atribución entre sesiones, entre dispositivos y entre canales se vuelve más opaca sin cookies de terceros. Las soluciones incluyen: modelado de conversiones (Google lo hace automáticamente en GA4 y Google Ads cuando hay gaps de datos), Enhanced Conversions de Google, y Conversions API de Meta. Para PYMEs, la recomendación es asegurarse de tener bien configurado el tracking de primera parte y confiar en tendencias, no en atribuciones exactas.",
   },
   {
     q: "¿Qué diferencia hay entre GA4 y Google Ads en la atribución?",
@@ -99,7 +99,7 @@ export default function AtribucionPage() {
             Atribución de marketing: cómo medir el impacto real en un mundo multi-canal
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            El modelo de "último clic" asigna toda la venta al último anuncio que vio el cliente. Pero el cliente llevaba semanas viendo tus contenidos, leyendo tus artículos y siguiendo tus redes. Si mides solo el último clic, estás tomando decisiones de presupuesto sobre información incompleta.
+            El modelo de «último clic» asigna toda la venta al último anuncio que vio el cliente. Pero el cliente llevaba semanas viendo tus contenidos, leyendo tus artículos y siguiendo tus redes. Si mides solo el último clic, estás tomando decisiones de presupuesto sobre información incompleta.
           </p>
           <Image
             src={`/og-${SLUG}.jpg`}
@@ -145,9 +145,9 @@ export default function AtribucionPage() {
             El modelo <strong>basado en posición</strong> (40-20-40) da más peso al primer y último touchpoint — bueno para valorar tanto el descubrimiento como el cierre. Y el modelo <strong>basado en datos</strong> de GA4 y Google Ads usa machine learning para distribuir el crédito según el impacto estadístico real de cada touchpoint — el más preciso, pero requiere suficiente volumen de conversiones para ser fiable.
           </p>
 
-          <h2 className="text-2xl font-bold text-primary-600">El mundo cookieless y su impacto en la atribución</h2>
+          <h2 className="text-2xl font-bold text-primary-600">Un entorno con menos cookies y su impacto en la atribución</h2>
           <p>
-            iOS14+ de Apple, la eliminación progresiva de cookies de terceros en Chrome y las restricciones de privacidad en Europa han reducido significativamente la visibilidad cross-channel. Google Ads ya no puede rastrear el 20-30% de las conversiones que antes rastreaba con cookies. Meta tiene un problema similar.
+            Las restricciones de privacidad de Apple desde iOS 14, el bloqueo de cookies de terceros en Safari y Firefox, el consentimiento de cookies exigido en Europa y las herramientas de bloqueo han reducido la visibilidad entre canales. Conviene no dar por hecho que Chrome haya eliminado las cookies de terceros: <a href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Google</a> confirmó en octubre de 2025 que mantiene su enfoque actual, que deja la elección al usuario. Por eso la parte de tus conversiones que no se puede medir de forma directa depende de tu sector, de tu banner de cookies y de tu configuración, y no hay una cifra general fiable: revísala en tus propios informes. Google Ads y Meta lo compensan en parte con modelado estadístico.
           </p>
           <p>
             La respuesta técnica son las Conversions API (CAPI) de Meta y Enhanced Conversions de Google, que envían datos de conversión desde el servidor — sin depender de cookies del navegador. Para una PYME, implementar estas API correctamente es una de las mejoras de atribución con mayor impacto a corto plazo.
@@ -157,10 +157,10 @@ export default function AtribucionPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Cómo aproximar la atribución sin herramientas enterprise</h2>
           <p>
-            Las herramientas enterprise de atribución multi-touch (Northbeam, Triple Whale, Rockerbox) cuestan miles de euros al mes y están diseñadas para ecommerce con altos volúmenes. Para una PYME, el enfoque pragmático combina: GA4 con modelo de atribución basado en datos, Google Ads con Enhanced Conversions, la pregunta "¿cómo nos conociste?" en el formulario de contacto, y análisis periódico de qué canales generan tráfico de marca.
+            Las herramientas enterprise de atribución multi-touch (Northbeam, Triple Whale, Rockerbox) cuestan miles de euros al mes y están diseñadas para ecommerce con altos volúmenes. Para una PYME, el enfoque pragmático combina: GA4 con modelo de atribución basado en datos, Google Ads con Enhanced Conversions, la pregunta «¿cómo nos conociste?» en el formulario de contacto, y análisis periódico de qué canales generan tráfico de marca.
           </p>
           <p>
-            Este stack cubre el 80% de las necesidades de atribución de la mayoría de PYMEs y tiene un coste de implementación asumible. La clave es configurarlo bien desde el principio — los datos mal recogidos no se pueden recuperar retroactivamente.
+            Este stack cubre las necesidades básicas de atribución de muchas pymes y tiene un coste de implementación asumible. La clave es configurarlo bien desde el principio — los datos mal recogidos no se pueden recuperar retroactivamente.
           </p>
 
           <div className="mw-skin-cta text-white rounded-3xl p-8 my-2 text-center">
