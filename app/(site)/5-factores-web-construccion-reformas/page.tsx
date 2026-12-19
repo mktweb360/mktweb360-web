@@ -34,7 +34,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-09-06",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-18",
   url: "https://www.mktweb360.com/5-factores-web-construccion-reformas/",
   mainEntityOfPage: "https://www.mktweb360.com/5-factores-web-construccion-reformas/",
   inLanguage: "es-ES",
@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     q: "¿Cuándo se aplica el IVA del 10% en una reforma?",
-    a: "Cuando el destinatario es una persona física que usa la vivienda para uso particular, la construcción original tiene más de dos años, y los materiales aportados no superan el 40% del coste total de la obra.",
+    a: "Según la Agencia Tributaria, cuando el destinatario es una persona física que usa la vivienda para uso particular (o una comunidad de propietarios), la construcción o rehabilitación terminó al menos dos años antes de empezar las obras, y el contratista no aporta materiales o su coste no supera el 40% de la base imponible. Confirma tu caso con tu asesor fiscal.",
   },
   {
     q: "¿Qué obras entran dentro de la LOE?",
@@ -120,7 +120,7 @@ export default function FactoresWebConstruccionPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">1. Presupuesto por escrito, desglosado — no es solo buena práctica</h2>
           <p>
-            Un presupuesto verbal o genérico es la principal fuente de conflicto del sector. Además de ser lo que espera cualquier cliente informado, un presupuesto desglosado por conceptos (materiales, mano de obra) es lo que exige la normativa fiscal para poder aplicar el IVA reducido del 10% en reformas de vivienda particular (art. 91.Uno.2 de la Ley 37/1992 del IVA), cuando la vivienda tiene más de dos años y los materiales no superan el 40% del coste total. La web debería facilitar precisamente ese primer paso: un formulario que pida los datos necesarios para generar un presupuesto real, no una estimación al aire.
+            Un presupuesto verbal o genérico es la principal fuente de conflicto del sector. Además de ser lo que espera cualquier cliente informado, un presupuesto desglosado por conceptos (materiales, mano de obra) ayuda a acreditar los requisitos del IVA reducido del 10% en reformas de vivienda particular (art. 91 de la Ley 37/1992 del IVA): vivienda terminada al menos dos años antes y, si el contratista aporta materiales, que su coste no supere el 40% de la base imponible. La web debería facilitar precisamente ese primer paso: un formulario que pida los datos necesarios para generar un presupuesto real, no una estimación al aire.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">2. LOE: identificar quién hace qué y con qué garantías</h2>
@@ -146,7 +146,7 @@ export default function FactoresWebConstruccionPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">4. SEO local y zona de servicio real</h2>
           <p>
-            La reforma es un servicio de proximidad — nadie contrata una empresa de reformas a 200 km. La web necesita páginas o secciones claras por zona de servicio y una ficha de Google Business Profile con el área de cobertura bien configurada, para aparecer cuando alguien busca "reformas de cocina" en su ciudad, no solo en el nombre genérico de la empresa.
+            La reforma es un servicio de proximidad — nadie contrata una empresa de reformas a 200 km. La web necesita páginas o secciones claras por zona de servicio y una ficha de Google Business Profile con el área de cobertura bien configurada, para aparecer cuando alguien busca «reformas de cocina» en su ciudad, no solo en el nombre genérico de la empresa.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">5. Formulario de presupuesto que cualifica, no solo capta</h2>
@@ -158,7 +158,7 @@ export default function FactoresWebConstruccionPage() {
             <div className="md:col-span-2">
               <h2 className="text-2xl font-bold text-primary-600 mb-3">Tu web trabaja aunque estés en obra</h2>
               <p className="text-gray-700 leading-relaxed">
-                Mientras estás en obra o cerrando un presupuesto en persona, tu web sigue abierta. Alguien que busca "empresa de reformas" un domingo por la noche encuentra tu portfolio de antes/después, ve tus garantías y rellena el formulario — sin que tengas que estar disponible para atenderlo en ese momento.
+                Mientras estás en obra o cerrando un presupuesto en persona, tu web sigue abierta. Alguien que busca «empresa de reformas» un domingo por la noche encuentra tu portfolio de antes/después, ve tus garantías y rellena el formulario — sin que tengas que estar disponible para atenderlo en ese momento.
               </p>
             </div>
             <div className="md:col-span-1">
