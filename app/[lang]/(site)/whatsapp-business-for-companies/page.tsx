@@ -56,8 +56,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <AuthorByline lang={lang} block />
         <p className="text-xl text-gray-500 mb-8 leading-relaxed">
           {isEn
-            ? "WhatsApp Business is the communication channel with the highest open rate — 98%. This guide explains how to configure it correctly, which features to leverage and how to use it to attract and retain clients."
-            : "WhatsApp Business est le canal de communication avec le taux d'ouverture le plus élevé — 98 %. Ce guide explique comment le configurer correctement, quelles fonctionnalités exploiter et comment l'utiliser pour attirer et fidéliser des clients."}
+            ? "WhatsApp Business is a direct messaging channel that customers already use every day. This guide explains how to configure it correctly, which features to leverage and how to use it to attract and retain clients."
+            : "WhatsApp Business est un canal de messagerie direct que vos clients utilisent déjà au quotidien. Ce guide explique comment le configurer correctement, quelles fonctionnalités exploiter et comment l'utiliser pour attirer et fidéliser des clients."}
         </p>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">

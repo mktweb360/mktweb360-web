@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: alternatesFor("/whatsapp-marketing/") ?? { canonical: "https://www.mktweb360.com/whatsapp-marketing/" },
   openGraph: {
     title: "WhatsApp Marketing para Empresas | Mkt Web 360",
-    description: "Capta y fideliza clientes por WhatsApp. Tasas de apertura del 98%. Automatizaciones y campañas personalizadas.",
+    description: "Capta y fideliza clientes por WhatsApp con la API oficial: automatizaciones, campañas con consentimiento y seguimiento de cada contacto.",
     url: "https://www.mktweb360.com/whatsapp-marketing/",
     images: [{ url: "/imagen-whatsapp-marketing.jpg", width: 1200, height: 900, alt: "WhatsApp marketing Mkt Web 360" }],
   },
@@ -64,7 +64,7 @@ export default function WhatsAppMarketingPage() {
               <span className="text-accent-400">el canal que tus clientes ya usan</span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              El email tiene un 20% de apertura. WhatsApp tiene un 98%. Si no estás usando WhatsApp para comunicarte con tus clientes, estás dejando conversaciones y ventas sobre la mesa.
+              Tus clientes ya usan WhatsApp a diario y esperan respuestas rápidas. Si no lo usas con método (con su consentimiento y mensajes útiles), estás dejando conversaciones y ventas sobre la mesa.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#contacto" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">
@@ -81,8 +81,8 @@ export default function WhatsAppMarketingPage() {
       <section className="mw-skin-band py-6 px-4">
         <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-white">
           {[
-            { value: "98%", label: "tasa de apertura" },
-            { value: "3x", label: "más conversiones que email" },
+            { value: "Directo", label: "canal de conversación" },
+            { value: "Con permiso", label: "solo contactos que aceptan" },
             { value: "Inmediato", label: "respuesta en minutos" },
             { value: "API", label: "WhatsApp Business oficial" },
           ].map((m) => (
@@ -203,6 +203,13 @@ export default function WhatsAppMarketingPage() {
         </section>
 
         {/* Contacto */}
+        <section className="mb-16">
+          <h2 className="text-2xl font-bold text-primary-700 mb-3">Consentimiento: la condición para escribir por WhatsApp</h2>
+          <p className="text-gray-700 leading-relaxed">
+            Según la documentación oficial de Meta, una empresa solo puede escribir a una persona en WhatsApp Business Platform si tiene su número y esa persona ha confirmado que quiere recibir mensajes de esa empresa concreta. El método para recogerlo lo elige cada negocio (web, SMS, formulario firmado…), siempre que cumpla esos requisitos y la ley aplicable. Por eso nuestras campañas se plantean solo con contactos que han dado su consentimiento. Fuente: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in" className="text-accent-600 underline" rel="noopener noreferrer" target="_blank">Meta for Developers, «Get opt-in for WhatsApp»</a>.
+          </p>
+        </section>
+
         <section id="contacto" className="mw-skin-cta text-white rounded-3xl p-8">
           <h2 className="text-2xl font-bold mb-4">Tu próximo cliente está en WhatsApp</h2>
           <p className="text-primary-200 mb-6">Cuéntanos tu negocio y diseñamos una estrategia de WhatsApp Marketing adaptada a tus objetivos.</p>

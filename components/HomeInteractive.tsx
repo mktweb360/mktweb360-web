@@ -49,7 +49,7 @@ const SERVICE_TABS: ServiceTab[] = [
       { title: "Google Ads", desc: "Genera clientes potenciales desde el primer día. Campañas optimizadas para tu sector y objetivo.", href: "/sem-publicidad-ppc/", icon: "🎯" },
       { title: "SEO Local", desc: "Capta clientes de tu zona: Google Maps, reseñas y páginas locales, tengas o no local físico.", href: "/seo-local/", icon: "📌" },
       { title: "Email Marketing", desc: "El canal con mayor ROI del marketing digital. Secuencias automatizadas que convierten.", href: "/email-marketing/", icon: "✉️" },
-      { title: "WhatsApp Marketing", desc: "98% de tasa de apertura. Comunica con tus clientes donde ya están.", href: "/whatsapp-marketing/", icon: "💬" },
+      { title: "WhatsApp Marketing", desc: "Campañas y automatización con la API oficial. Comunica con tus clientes donde ya están.", href: "/whatsapp-marketing/", icon: "💬" },
       { title: "Tienda Online desde 490 €", desc: "Tu tienda profesional sin comisiones por venta ni licencias mensuales, con SEO técnico desde el primer día.", href: "/tienda-online/", icon: "🛍️" },
       { title: "Marketing para Shopware", desc: "SEO, Google Ads, GEO y optimización de la conversión para tiendas Shopware que necesitan vender más.", href: "/marketing-shopware/", icon: "🏬" },
     ],
