@@ -3004,7 +3004,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Puedo prometer resultados o curaciones en la web de mi clínica?",
-   "respuesta": "No. El artículo 4 del Real Decreto 1907/1996 prohíbe expresamente sugerir efectos preventivos o terapéuticos no demostrados, o aportar seguridades de alivio o curación cierta. Aplica a toda tu web, no solo a los anuncios pagados. Usa un lenguaje descriptivo de los tratamientos, nunca promesas de resultado.",
+   "respuesta": "No es aconsejable. El artículo 4 del Real Decreto 1907/1996 prohíbe, entre otros supuestos, la publicidad que prometa seguridad de curación o que use como respaldo autorizaciones sanitarias o testimonios de profesionales, famosos o pacientes. Cómo se aplica a cada clínica autorizada tiene matices, así que lo prudente es un lenguaje descriptivo de los tratamientos y nunca promesas de resultado.",
    "aviso_revision": [
     "\\bnunca\\b"
    ],
@@ -3015,8 +3015,8 @@
   },
   {
    "idioma": "es",
-   "pregunta": "¿Es obligatorio mostrar el nombre del profesional responsable en la web?",
-   "respuesta": "Sí. La normativa de publicidad sanitaria exige identificar de forma clara y visible al profesional responsable de cada servicio anunciado, y en varias comunidades autónomas la publicidad de centros sanitarios requiere autorización o comunicación previa a la autoridad sanitaria.",
+   "pregunta": "¿Necesito autorización para anunciar mi centro en la web?",
+   "respuesta": "El artículo 6 del Real Decreto 1907/1996 dice que la publicidad de los centros sanitarios debe ajustarse a su autorización sanitaria y que cualquier otra publicidad requiere autorización previa y expresa de la autoridad sanitaria. Las comunidades autónomas, que son las que autorizan los centros, pueden tener exigencias propias: confirma con la consejería de sanidad de tu comunidad qué debes comunicar o autorizar antes de publicar.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3026,7 +3026,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Un formulario de contacto normal es suficiente para pedir cita?",
-   "respuesta": "Legalmente no basta con un formulario genérico si en él se recogen datos relacionados con la salud del paciente (motivo de consulta, síntomas, historial). Al tratarse de una categoría especial de datos según el artículo 9 del RGPD, el formulario necesita consentimiento explícito, cifrado y una política de privacidad específica para datos de salud.",
+   "respuesta": "Si el formulario recoge datos de salud (motivo de consulta, síntomas, historial), trata una categoría especial de datos del artículo 9 del RGPD. En un formulario público lo defendible es pedir consentimiento explícito de forma separada, enviar los datos por conexión cifrada, incluir en la política de privacidad la información específica sobre datos de salud y pedir los mínimos datos clínicos posibles.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3036,7 +3036,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Merece la pena invertir en la ficha de Google Business Profile si ya tengo web?",
-   "respuesta": "Sí, y para una clínica suele ser más rentable que la propia web en fase de captación local: la mayoría de los pacientes elige entre las fichas del Local Pack antes de llegar a los resultados orgánicos. Web y ficha de Google deben trabajar juntas, no una en lugar de la otra.",
+   "respuesta": "Para búsquedas locales, sí: Google suele mostrar sobre los resultados orgánicos un bloque con mapa y fichas de negocio, así que ficha y web deben trabajar juntas, con los mismos datos de nombre, dirección y horario. No hay una cifra general de cuánto pesa cada una: depende de la especialidad y de la competencia en tu zona.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3046,7 +3046,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Cuánto tarda en notarse el trabajo hecho en la web de una clínica?",
-   "respuesta": "La parte local (Google Business Profile bien optimizado) suele dar resultados visibles en 1-2 meses. El posicionamiento orgánico de la web para búsquedas competitivas es más lento: los primeros resultados llegan entre 3 y 6 meses, pero más estable en el tiempo.",
+   "respuesta": "Como orientación, sin garantía: la parte local (ficha de Google bien optimizada) puede mostrar cambios en 1-2 meses, y el posicionamiento orgánico de la web suele dar primeros resultados entre 3 y 6 meses, con consolidación entre 6 y 12. Depende de la competencia y del punto de partida.",
    "aviso_revision": [
     "\\b\\d+\\s*(días|semanas|meses|horas)\\b"
    ],
