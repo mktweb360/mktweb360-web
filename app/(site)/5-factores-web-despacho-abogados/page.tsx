@@ -33,7 +33,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-09-04",
-  dateModified: "2026-09-04",
+  dateModified: "2026-12-20",
   url: "https://www.mktweb360.com/5-factores-web-despacho-abogados/",
   mainEntityOfPage: "https://www.mktweb360.com/5-factores-web-despacho-abogados/",
   inLanguage: "es-ES",
@@ -43,23 +43,23 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Es obligatorio mostrar el número de colegiado en la web del despacho?",
-    a: "Sí. El Código Deontológico de la Abogacía Española exige que el abogado se identifique con su número de colegiado, Colegio de adscripción y despacho en las comunicaciones que realice a través de su página web, además del aviso legal completo que exige la LSSI para cualquier prestador de servicios online (NIF, domicilio, datos registrales).",
+    a: "Sí, por la LSSI: el artículo 10 obliga a quien ejerce una profesión regulada a mostrar en su web los datos del Colegio profesional y su número de colegiado, además del título y las normas profesionales aplicables. El Código Deontológico de la Abogacía (art. 6.3) añade que la publicidad debe indicar el Colegio al que se pertenece.",
   },
   {
     q: "¿Puedo publicar testimonios o casos de éxito de clientes?",
-    a: "Con matices. El Código Deontológico permite publicidad digna, leal y veraz, pero prohíbe expresamente cualquier publicidad que implique situaciones protegidas por el secreto profesional o que se dirija a personas en momentos de vulnerabilidad (por ejemplo, víctimas de accidentes). Los casos de éxito deben anonimizarse y nunca detallar información que permita identificar al cliente sin su consentimiento expreso.",
+    a: "Con cautela. El Estatuto General de la Abogacía (art. 20.2) prohíbe revelar hechos amparados por el secreto profesional, referirse a clientes sin su autorización y prometer resultados que no dependan exclusivamente del abogado. Lo prudente es publicar un caso o un cliente solo con su autorización expresa y por escrito, y consultar con tu Colegio ante cualquier duda.",
   },
   {
     q: "¿Debo pedir detalles del caso en el formulario de contacto de la web?",
-    a: "No es recomendable. Un formulario público no es un canal confidencial garantizado. Lo habitual es pedir solo los datos de contacto y una descripción muy general del motivo de consulta, y reservar el detalle del caso para la primera llamada o reunión, donde sí aplica el secreto profesional con todas las garantías.",
+    a: "No es recomendable. Un formulario público no es un canal con garantías equivalentes a una consulta. Lo prudente es pedir solo datos de contacto y una descripción muy general del motivo de consulta, y reservar el detalle del caso para la primera llamada o reunión, donde aplica el secreto profesional.",
   },
   {
     q: "¿Por qué necesito una página distinta por cada área de práctica?",
-    a: "Porque quien busca un abogado no busca de forma genérica: busca 'abogado despido improcedente' o 'abogado herencias sin testamento', no 'servicios legales'. Cada área de práctica compite por búsquedas distintas, con intención distinta, y necesita su propia página para posicionar y para convertir. Una sola página de 'áreas de práctica' resumida pierde la mayoría de esas búsquedas.",
+    a: "Porque quien busca abogado suele buscar por el problema concreto («abogado despido improcedente», «abogado herencias sin testamento») y no por «servicios legales». Cada área de práctica responde a búsquedas con intención distinta y se posiciona mejor con su propia página, su propio contenido y un formulario adaptado.",
   },
   {
     q: "¿Cuánto tarda un despacho en empezar a recibir consultas desde la web?",
-    a: "Las primeras consultas suelen llegar en las primeras semanas si el despacho ya tenía cierta reputación local, pero el flujo estable de captación orgánica por área de práctica tarda entre 3 y 6 meses en consolidarse, dependiendo de la competencia de cada especialidad y zona.",
+    a: "Como orientación, sin garantía: la parte local (ficha de Google bien optimizada) puede mostrar cambios en 1-2 meses, y el posicionamiento orgánico por área de práctica suele dar primeros resultados entre 3 y 6 meses, con consolidación entre 6 y 12, según la competencia de cada especialidad y zona.",
   },
 ];
 
@@ -92,7 +92,7 @@ export default function FactoresWebAbogadosPage() {
             5 factores clave a tener en cuenta en la web de un despacho de abogados
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            La web de un despacho compite con dos exigencias a la vez: el Código Deontológico de la Abogacía, que limita qué y cómo se puede comunicar, y un cliente que busca de forma muy específica y necesita confiar antes de llamar. Estos son los cinco factores que resuelven ambas cosas.
+            La web de un despacho compite con dos exigencias a la vez: las normas profesionales de la Abogacía (el Estatuto General y el Código Deontológico), que limitan qué y cómo se puede comunicar, y un cliente que busca de forma muy específica y necesita confiar antes de llamar. Estos son los cinco factores que resuelven ambas cosas.
           </p>
           <div className="mt-6 bg-gray-50 border-l-4 border-accent-500 rounded-r-xl p-5">
             <p className="font-semibold text-primary-700 mb-2">En resumen: los 5 factores clave</p>
@@ -116,7 +116,7 @@ export default function FactoresWebAbogadosPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Un despacho de abogados no vende un producto: vende confianza en un momento en el que el cliente casi siempre está preocupado — un despido, una herencia, un desahucio, una demanda. La web tiene que transmitir esa confianza dentro de un marco muy concreto: el que marca el Código Deontológico de la Abogacía Española, que regula qué publicidad es digna, leal y veraz, y qué cruza la línea.
+            Un despacho de abogados no vende un producto: vende confianza en un momento en el que el cliente casi siempre está preocupado — un despido, una herencia, un desahucio, una demanda. La web tiene que transmitir esa confianza dentro de un marco concreto: la publicidad de la abogacía es libre, pero con los límites del Estatuto General de la Abogacía Española (Real Decreto 135/2021, arts. 19 y 20) y del Código Deontológico.
           </p>
           <p>
             A partir de ahí, hay factores de arquitectura y de captación que determinan si esa confianza se traduce en una llamada o en una pestaña cerrada. Estos son los cinco que más pesan.
@@ -126,12 +126,12 @@ export default function FactoresWebAbogadosPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">1. Identificación colegial obligatoria</h2>
           <p>
-            El Código Deontológico de la Abogacía Española exige que el abogado se identifique con su número de colegiado, el Colegio al que pertenece y el despacho en las comunicaciones que haga a través de su página web. A esto se suma el aviso legal que exige la Ley de Servicios de la Sociedad de la Información (LSSI) para cualquier prestador de servicios online: NIF, domicilio social y datos registrales. No es un trámite menor de pie de página — para un cliente que está comparando despachos, ver esta información visible y completa es una de las primeras señales de que está ante un profesional serio y no ante una web genérica montada sin criterio.
+            Aquí conviene separar dos obligaciones. La primera es legal: el artículo 10 de la LSSI obliga a quien ejerce una profesión regulada a mostrar en su web, de forma permanente, fácil, directa y gratuita, su nombre o denominación, domicilio, correo electrónico y NIF, los datos del Colegio profesional y el número de colegiado, el título académico y las normas profesionales aplicables. La segunda es deontológica: según el Código Deontológico de la Abogacía (2019, art. 6.3), la publicidad debe indicar el Colegio al que se pertenece. No es un trámite menor de pie de página: para un cliente que está comparando despachos, ver esta información visible y completa es una de las primeras señales de que está ante un profesional serio. Si el despacho menciona especialidades, estas deben basarse en títulos, cursos de especialización homologados o práctica profesional que las avale (Estatuto, art. 20.3).
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">2. Confidencialidad desde el primer formulario</h2>
           <p>
-            Un formulario de contacto público no es un canal con garantías de confidencialidad equivalentes a una consulta. Pedir en él detalles concretos del caso —nombres de la otra parte, cifras, documentación— expone información sensible sin necesidad. El diseño correcto limita el formulario a datos de contacto y un motivo de consulta muy general ("derecho laboral", "herencias"), y traslada el detalle real del caso a la llamada o la reunión, donde sí aplica el secreto profesional con todas las garantías. Esto además reduce la fricción del formulario, que es más corto y más rápido de rellenar.
+            Un formulario de contacto público no es un canal con garantías equivalentes a una consulta, y pedir en él detalles concretos del caso —nombres de la otra parte, cifras, documentación— expone información sensible sin necesidad. Además, tanto el Estatuto (art. 20.2.a) como el Código prohíben que la publicidad revele, directa o indirectamente, hechos amparados por el secreto profesional. El diseño prudente limita el formulario a datos de contacto y un motivo de consulta muy general («derecho laboral», «herencias») y traslada el detalle real del caso a la llamada o la reunión. Esto además reduce la fricción del formulario, que es más corto y rápido de rellenar. Como todo formulario, necesita su primera capa informativa de protección de datos (RGPD) y, si se quieren enviar comunicaciones comerciales, una casilla separada.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
@@ -144,19 +144,19 @@ export default function FactoresWebAbogadosPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">3. Arquitectura por área de práctica, no un listado genérico</h2>
           <p>
-            Nadie busca en Google "servicios legales". Busca "abogado despido improcedente Toledo" o "abogado herencias sin testamento". Cada área de práctica —laboral, herencias, penal, mercantil, familia— compite por búsquedas distintas, con intención distinta y con un cliente en un momento vital distinto. Una sola página que resume "áreas de práctica" en tres párrafos pierde la inmensa mayoría de esas búsquedas frente a un despacho que tiene una página propia y bien desarrollada por cada especialidad, con su propia URL, su propio contenido y su propio formulario de contacto adaptado a esa situación concreta.
+            Quien busca un abogado suele hacerlo por el problema concreto, no por «servicios legales»: «abogado despido improcedente» o «abogado herencias sin testamento» son ejemplos de búsquedas con intención distinta. Cada área de práctica —laboral, herencias, penal, mercantil, familia— responde a búsquedas distintas y a un cliente en un momento vital distinto. Una sola página que resume las «áreas de práctica» en tres párrafos tiene difícil responder a todas esas intenciones; una página propia y bien desarrollada por cada especialidad, con su propia URL, su propio contenido y un formulario adaptado a esa situación, tiene más opciones de posicionar y de convertir. No damos cifras de pérdida de búsquedas porque no tenemos un dato propio: se comprueba en Search Console.
           </p>
 
           <OfferBannerWebSeo />
 
           <h2 className="text-2xl font-bold text-primary-600">4. Prueba social dentro de los límites deontológicos</h2>
           <p>
-            El Código Deontológico permite publicidad digna, leal y veraz, pero prohíbe expresamente la que implica situaciones protegidas por el secreto profesional, y es especialmente estricto con la que se dirige a personas en momentos de vulnerabilidad, como víctimas de accidentes. Esto no significa renunciar a la prueba social: significa construirla bien. Casos de éxito anonimizados sin datos identificativos, reseñas reales del despacho gestionadas de forma activa, y biografías del equipo con su formación, especialización y años de colegiación son formas de generar confianza sin cruzar ninguna línea deontológica.
+            La publicidad de la abogacía es libre, con límites. El Estatuto General (art. 20.2) prohíbe, entre otras cosas, revelar hechos amparados por el secreto profesional, incitar al pleito o conflicto, ofrecer servicios a víctimas de accidentes o catástrofes durante los 45 días siguientes al hecho salvo que la víctima lo pida expresamente, prometer resultados que no dependan exclusivamente del abogado y referirse a clientes sin su autorización. Esto no significa renunciar a la prueba social, sino construirla bien: solo hablar de un cliente o de un caso con su autorización (el Código la exige por escrito), reseñas reales del despacho gestionadas de forma activa y biografías del equipo con su formación y especialización. Los plazos y matices los fija cada Colegio, así que ante la duda se consulta con el Colegio de adscripción.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">5. Captación con intención inmediata</h2>
           <p>
-            Quien llega a la web de un despacho suele estar en una situación que necesita resolver pronto, no dentro de un mes. El diseño debe reflejar esa urgencia percibida: teléfono visible en todo momento (no solo en la página de contacto), un formulario corto de "primera consulta" claro y sin fricción, y un mensaje directo sobre qué esperar del primer contacto —si es gratuito, cuánto tarda la respuesta, qué información traer—. Cuanta más incertidumbre elimine la web sobre ese primer paso, más consultas se convierten en llamadas reales.
+            Quien llega a la web de un despacho suele estar en una situación que quiere resolver pronto. El diseño puede reflejarlo: teléfono visible en todo momento (no solo en la página de contacto), un formulario corto de «primera consulta» y un mensaje claro sobre qué esperar del primer contacto —si es gratuito, cuánto tarda la respuesta, qué información traer—. Cuanta más incertidumbre elimine la web sobre ese primer paso, más probable es que la consulta se convierta en una llamada; conviene medirlo (llamadas y formularios) en lugar de darlo por hecho. Ojo con ofrecer «primera consulta gratuita» si no lo es del todo: el Código prohíbe presentar como gratuitos servicios que no lo son.
           </p>
 
           <section className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center py-2">
@@ -208,6 +208,18 @@ export default function FactoresWebAbogadosPage() {
               </details>
             ))}
           </div>
+
+
+          <section aria-labelledby="fuentes-abogados" className="pt-2">
+            <h2 id="fuentes-abogados" className="text-xl font-bold text-primary-600 mb-2">Fuentes consultadas</h2>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600">
+              <li><a href="https://www.boe.es/eli/es/rd/2021/03/02/135" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">BOE — Real Decreto 135/2021, por el que se aprueba el Estatuto General de la Abogacía Española</a> (arts. 19 y 20, publicidad).</li>
+              <li><a href="https://www.abogacia.es/publicaciones/estatuto-general-de-la-abogacia/novedades-en-la-regulacion-de-la-actividad-publicitaria-de-la-abogacia-introducidas-por-el-nuevo-estatuto-general-de-la-abogacia/" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Consejo General de la Abogacía — Novedades en la regulación de la actividad publicitaria introducidas por el nuevo Estatuto</a>.</li>
+              <li><a href="https://www.abogacia.es/publicaciones/blogs/blog-comunicacion-y-marketing-juridicos/las-buenas-practicas-en-el-marketing-legal-xvii-las-nuevas-obligaciones-deontologicas/" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Consejo General de la Abogacía — Las nuevas obligaciones deontológicas (Código Deontológico 2019, art. 6 y 7)</a>.</li>
+              <li><a href="https://www.boe.es/eli/es/l/2002/07/11/34/con" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">BOE — Ley 34/2002 (LSSI), artículo 10: información general</a>.</li>
+            </ul>
+            <p className="text-xs text-gray-500 mt-2">Contenido informativo, no asesoramiento jurídico; las normas de publicidad las interpreta y aplica cada Colegio de Abogados. Última revisión de fuentes: 20 de diciembre de 2026.</p>
+          </section>
 
           <p className="text-sm text-gray-500 pt-4">
             Servicios relacionados: <Link href="/diseno-de-paginas-web/paginas-corporativas/" className="text-accent-500 hover:underline">Páginas Web Corporativas</Link> · <Link href="/seo-local/" className="text-accent-500 hover:underline">SEO Local</Link>
