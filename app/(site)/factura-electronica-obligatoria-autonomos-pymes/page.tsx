@@ -12,17 +12,20 @@ import { autorSchema } from "@/lib/autor";
 // 31/10/2026 — reescritura (tema 6 de la propuesta de blog del 27/10, aprobada por José). Misma URL.
 // Texto y fuentes: OneDrive › mktweb360.com › 02-Contenidos › «2026-10-28 ARTÍCULO — Verifactu 2027 y factura electrónica».
 // Fechas de la factura electrónica comprobadas el 28/10/2026 en el BOE y la sede de la AEAT.
-// 18/12/2026: Verifactu aplazado al 06/10/2028 por el RDL 43/2026 (BOE 25/11/2026), según Cuatrecasas y Fieldfisher;
-// el texto del BOE no se pudo abrir desde el entorno de trabajo: pendiente de comprobación directa por José.
-// La imagen OG (v2) sigue mostrando las fechas de 2027 y el título lleva «2027»: pendiente de decisión de José.
+// 18/12/2026: Verifactu aplazado al 06/10/2028 por el RDL 43/2026 (BOE 25/11/2026).
+// 20/12/2026: comprobado en el BOE (BOE-A-2026-24701, núm. 293, RDL de 24/11/2026; en vigor el día siguiente a su publicación) y en la nota
+// de la AEAT del 25/11/2026 («antes del 6 de octubre de 2028»). La disposición final primera reescribe la disposición final cuarta del
+// RD 1007/2023 y remite al plazo de la letra b) del apartado 1 de la disposición final cuarta del RD 238/2026 (el último de la factura
+// electrónica); la fecha concreta la da la AEAT. Convalidación en el Congreso pendiente a esta fecha (la prensa cita el 22/12/2026, sin fuente oficial).
+// Título, H1, descripción y OG (v3) actualizados.
 
 const SLUG = "factura-electronica-obligatoria-autonomos-pymes";
 const URL = `https://www.mktweb360.com/${SLUG}/`;
-const OG = "/og-factura-electronica-obligatoria-autonomos-pymes-v2.jpg";
-const TITLE = "Verifactu 2027 y factura electrónica: fechas para pymes";
+const OG = "/og-factura-electronica-obligatoria-autonomos-pymes-v3.jpg";
+const TITLE = "Verifactu aplazado a 2028 y factura electrónica: fechas";
 const DESCRIPTION =
-  "Verifactu y la factura electrónica obligatoria no son lo mismo: fechas oficiales 2027-2029, a quién afectan y qué revisar en tu tienda, TPV y facturación.";
-const H1 = "Verifactu y factura electrónica obligatoria: fechas 2027-2028 y qué cambia en tu web o tienda online";
+  "Verifactu se aplaza al 6 de octubre de 2028 y la factura electrónica entre empresas llega en 2027-2029. A quién afecta cada una y qué revisar en tu tienda y TPV.";
+const H1 = "Verifactu aplazado a 2028 y factura electrónica obligatoria: fechas y qué cambia en tu web o tienda online";
 const DATE_PUBLISHED = "2026-06-12";
 const DATE_MODIFIED = "2026-12-18";
 
@@ -155,6 +158,8 @@ const fuentes = [
   { texto: "Agencia Tributaria: preguntas frecuentes de VERI*FACTU, ámbitos de aplicación (actualizadas el 21/10/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html" },
   { texto: "Agencia Tributaria: VERI*FACTU en el manual de actividades económicas.", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/5-impuesto-sobre-valor-anadido/5_12-veri-factu.html" },
   { texto: "Ministerio de Hacienda: nota informativa del 05/10/2026 sobre la previsión de modificación de los plazos de VERI*FACTU (anuncio previo al RDL 43/2026).", url: "https://www.hacienda.gob.es/sgt/gabsehacienda/nota-informativa-verifactu.pdf" },
+  { texto: "BOE: Real Decreto-ley 43/2026, de 24 de noviembre (BOE núm. 293, del 25/11/2026; disposición final primera, que modifica la disposición final cuarta del Real Decreto 1007/2023; consultado el 20/12/2026).", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701" },
+  { texto: "Agencia Tributaria: medidas tributarias introducidas por el Real Decreto-ley 43/2026 (25/11/2026; consultado el 20/12/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html" },
   { texto: "Cuatrecasas: RDL 43/2026, ampliado el plazo del Veri*factu (25/11/2026). Análisis de un despacho; el texto oficial es el del BOE.", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu" },
   { texto: "Fieldfisher: VERI*FACTU, aplazamiento a octubre de 2028.", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/verifactu-aplazamiento-octubre-2028" },
 ];
@@ -218,7 +223,7 @@ export default function FacturaElectronicaPage() {
           <p className="text-xl text-gray-600 leading-relaxed">
             Muchos autónomos creen que Verifactu y la factura electrónica son lo mismo. No lo son: tienen normas, fechas y efectos distintos en tu tienda online, tu TPV y tu programa de facturación. Aquí tienes el calendario oficial y qué revisar.
           </p>
-          <Image src={OG} alt="Línea temporal 2027-2029 de Verifactu y de la factura electrónica entre empresas (6 de octubre de 2027, 2028 y 2029). Imagen del 31 de octubre de 2026: las fechas de Verifactu que muestra se han aplazado después" width={1200} height={630} className="w-full rounded-2xl mt-6" priority />
+          <Image src={OG} alt="Línea temporal de Verifactu (6 de octubre de 2028, aplazado por el RDL 43/2026) y de la factura electrónica entre empresas (6 de octubre de 2027, 2028 y 2029)" width={1200} height={630} className="w-full rounded-2xl mt-6" priority />
         </header>
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
@@ -243,10 +248,10 @@ export default function FacturaElectronicaPage() {
           <Tabla cabecera={["", "Verifactu", "Factura electrónica entre empresas"]} filas={diferencias} />
 
           <h2 className="text-2xl font-bold text-primary-600">¿Cuál es el calendario oficial de 2027 a 2029?</h2>
-          <p>Las fechas de la factura electrónica se comprobaron el 28 de octubre de 2026 en el BOE y en la sede de la Agencia Tributaria; la de Verifactu se actualizó el 18 de diciembre de 2026 según el Real Decreto-ley 43/2026:</p>
+          <p>Las fechas de la factura electrónica se comprobaron el 28 de octubre de 2026 en el BOE y en la sede de la Agencia Tributaria; la de Verifactu se comprobó el 20 de diciembre de 2026 en el BOE y en la nota de la Agencia Tributaria sobre el Real Decreto-ley 43/2026:</p>
           <Tabla cabecera={["Fecha", "Qué empieza", "A quién", "Fuente"]} filas={calendario} />
           <p>
-            Sobre el aplazamiento de Verifactu: tras la nota del Ministerio de Hacienda del 5 de octubre de 2026, el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026) retrasa las obligaciones de Verifactu al 6 de octubre de 2028 para todos los obligados y las vincula al plazo de la factura electrónica de las empresas que no superan los 8 millones de euros, de modo que si ese calendario cambia, el de Verifactu también. Es un real decreto-ley: a la fecha de revisión no hemos podido confirmar su convalidación en el Congreso, así que conviene comprobarlo en el BOE o con tu gestoría. El aplazamiento no elimina la obligación; solo da más tiempo para adaptar el programa.
+            Sobre el aplazamiento de Verifactu: tras la nota del Ministerio de Hacienda del 5 de octubre de 2026, el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026) retrasa las obligaciones de Verifactu al 6 de octubre de 2028 para todos los obligados y las vincula al plazo de la factura electrónica de las empresas que no superan los 8 millones de euros, de modo que si ese calendario cambia, el de Verifactu también. Es un real decreto-ley: a 20 de diciembre de 2026 no consta su convalidación en el Congreso (la prensa apunta a la Diputación Permanente a finales de diciembre, sin confirmación oficial), así que conviene comprobarlo en el BOE o con tu gestoría. El aplazamiento no elimina la obligación; solo da más tiempo para adaptar el programa.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">¿Me afecta? Seis preguntas para saberlo</h2>
