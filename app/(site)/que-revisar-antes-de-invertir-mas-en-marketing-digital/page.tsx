@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Antes de invertir más en marketing digital, revisa estas áreas clave para no amplificar errores y tomar mejores decisiones.",
   alternates: alternatesFor("/que-revisar-antes-de-invertir-mas-en-marketing-digital/") ?? { canonical: "https://www.mktweb360.com/que-revisar-antes-de-invertir-mas-en-marketing-digital/" },
   openGraph: {
-    title: "Qué revisar antes de invertir más en marketing digital en 2025 | Mkt Web 360",
+    title: "Qué revisar antes de invertir más en marketing digital | Mkt Web 360",
     description: "Antes de invertir más en marketing digital, revisa estas áreas clave para no amplificar errores y tomar mejores decisiones.",
     url: "https://www.mktweb360.com/que-revisar-antes-de-invertir-mas-en-marketing-digital/",
     type: "article",
@@ -104,7 +104,7 @@ export default function QueRevisarPage() {
           </p>
           <Image
             src="/og-que-revisar-antes-de-invertir-en-marketing.jpg"
-            alt="Qué revisar antes de invertir más en marketing digital en 2025"
+            alt="Qué revisar antes de invertir más en marketing digital"
             width={1200}
             height={630}
             className="w-full rounded-2xl mt-6"

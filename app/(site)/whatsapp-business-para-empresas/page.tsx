@@ -10,11 +10,11 @@ import { autorSchema } from "@/lib/autor";
 
 export const metadata: Metadata = {
   title: "WhatsApp Business para empresas: guía 2026",
-  description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas. Guía actualizada 2025.",
+  description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas..",
   alternates: alternatesFor("/whatsapp-business-para-empresas/") ?? { canonical: "https://www.mktweb360.com/whatsapp-business-para-empresas/" },
   openGraph: {
-    title: "WhatsApp Business para Empresas — Guía Completa 2025 | Mkt Web 360",
-    description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas. Guía actualizada 2025.",
+    title: "WhatsApp Business para Empresas — Guía completa | Mkt Web 360",
+    description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas..",
     url: "https://www.mktweb360.com/whatsapp-business-para-empresas/",
     images: [{ url: "https://www.mktweb360.com/og-whatsapp-business-para-empresas.jpg", width: 1200, height: 630 }],
   },
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "WhatsApp Business para Empresas — Guía Completa 2025 | Mkt Web 360",
-  description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas. Guía actualizada 2025.",
+  headline: "WhatsApp Business para Empresas — Guía completa | Mkt Web 360",
+  description: "Cómo usar WhatsApp Business para captar y fidelizar clientes. Configuración, automatizaciones, catálogo y estrategia para empresas..",
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-06-13",
