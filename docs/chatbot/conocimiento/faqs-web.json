@@ -3146,7 +3146,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Es obligatorio mostrar el número de colegiado en la web del despacho?",
-   "respuesta": "Sí. El Código Deontológico de la Abogacía Española exige que el abogado se identifique con su número de colegiado, Colegio de adscripción y despacho en las comunicaciones que realice a través de su página web, además del aviso legal completo que exige la LSSI para cualquier prestador de servicios online (NIF, domicilio, datos registrales).",
+   "respuesta": "Sí, por la LSSI: el artículo 10 obliga a quien ejerce una profesión regulada a mostrar en su web los datos del Colegio profesional y su número de colegiado, además del título y las normas profesionales aplicables. El Código Deontológico de la Abogacía (art. 6.3) añade que la publicidad debe indicar el Colegio al que se pertenece.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3156,10 +3156,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Puedo publicar testimonios o casos de éxito de clientes?",
-   "respuesta": "Con matices. El Código Deontológico permite publicidad digna, leal y veraz, pero prohíbe expresamente cualquier publicidad que implique situaciones protegidas por el secreto profesional o que se dirija a personas en momentos de vulnerabilidad (por ejemplo, víctimas de accidentes). Los casos de éxito deben anonimizarse y nunca detallar información que permita identificar al cliente sin su consentimiento expreso.",
-   "aviso_revision": [
-    "\\bnunca\\b"
-   ],
+   "respuesta": "Con cautela. El Estatuto General de la Abogacía (art. 20.2) prohíbe revelar hechos amparados por el secreto profesional, referirse a clientes sin su autorización y prometer resultados que no dependan exclusivamente del abogado. Lo prudente es publicar un caso o un cliente solo con su autorización expresa y por escrito, y consultar con tu Colegio ante cualquier duda.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-despacho-abogados/"
@@ -3168,10 +3166,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Debo pedir detalles del caso en el formulario de contacto de la web?",
-   "respuesta": "No es recomendable. Un formulario público no es un canal confidencial garantizado. Lo habitual es pedir solo los datos de contacto y una descripción muy general del motivo de consulta, y reservar el detalle del caso para la primera llamada o reunión, donde sí aplica el secreto profesional con todas las garantías.",
-   "aviso_revision": [
-    "\\bgarantiz"
-   ],
+   "respuesta": "No es recomendable. Un formulario público no es un canal con garantías equivalentes a una consulta. Lo prudente es pedir solo datos de contacto y una descripción muy general del motivo de consulta, y reservar el detalle del caso para la primera llamada o reunión, donde aplica el secreto profesional.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-despacho-abogados/"
@@ -3180,7 +3176,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Por qué necesito una página distinta por cada área de práctica?",
-   "respuesta": "Porque quien busca un abogado no busca de forma genérica: busca 'abogado despido improcedente' o 'abogado herencias sin testamento', no 'servicios legales'. Cada área de práctica compite por búsquedas distintas, con intención distinta, y necesita su propia página para posicionar y para convertir. Una sola página de 'áreas de práctica' resumida pierde la mayoría de esas búsquedas.",
+   "respuesta": "Porque quien busca abogado suele buscar por el problema concreto («abogado despido improcedente», «abogado herencias sin testamento») y no por «servicios legales». Cada área de práctica responde a búsquedas con intención distinta y se posiciona mejor con su propia página, su propio contenido y un formulario adaptado.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3190,10 +3186,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Cuánto tarda un despacho en empezar a recibir consultas desde la web?",
-   "respuesta": "Las primeras consultas suelen llegar en las primeras semanas si el despacho ya tenía cierta reputación local, pero el flujo estable de captación orgánica por área de práctica tarda entre 3 y 6 meses en consolidarse, dependiendo de la competencia de cada especialidad y zona.",
-   "aviso_revision": [
-    "\\b\\d+\\s*(días|semanas|meses|horas)\\b"
-   ],
+   "respuesta": "Como orientación, sin garantía: la parte local (ficha de Google bien optimizada) puede mostrar cambios en 1-2 meses, y el posicionamiento orgánico por área de práctica suele dar primeros resultados entre 3 y 6 meses, con consolidación entre 6 y 12, según la competencia de cada especialidad y zona.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-despacho-abogados/"
