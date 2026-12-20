@@ -1,20 +1,19 @@
 import Image from "next/image";
 import { ContactForm } from "@/components/ContactForm";
 import { TrackedLink } from "@/components/TrackedLink";
-import { CondicionesBlackFriday } from "@/components/CondicionesBlackFriday";
 import { MovilIaDemo } from "@/components/landing/MovilIaDemo";
 import { LlamamosCampo } from "@/components/landing/LlamamosCampo";
 import { CuerpoGeo } from "@/components/landing/CuerpoGeo";
-import { PRECIO_GEO_SOLO, BF_FIN_TEXTO, etiquetaBf } from "@/lib/black-friday";
+import { PRECIO_GEO_SOLO } from "@/lib/precio-geo-solo";
 import { planPorId } from "@/lib/planes-seo";
 import { preciosOfertaSeo } from "@/lib/precios-planes";
 
 // Landing de campaña (Google Ads) con el gancho «visibilidad en IA». Dos variantes, cada una con su formType y su ctaId
 // para medir por separado (GTM/Google Ads):
-//  - "geo":  GEO solo, 99 €/mes + IVA, precio PERMANENTE. Sin etiqueta Black Friday, sin fecha de fin ni urgencia (no es temporal).
-//  - "pack": SEO + GEO + Google Maps, oferta Black Friday (precio de preciosOfertaSeo(), sin permanencia, hasta BF_FIN_ISO).
+//  - "geo":  GEO solo, 99 €/mes + IVA, precio PERMANENTE. Sin etiqueta de campaña, sin fecha de fin ni urgencia (no es temporal).
+//  - "pack": SEO + GEO + Google Maps, oferta vigente (precio de preciosOfertaSeo(): 149 €/mes con 6 meses de permanencia o 349 €/mes sin permanencia).
 // Las inclusiones salen de lib/planes-seo.ts (plan «pyme») y de la página de GEO. No se prometen menciones ni resultados:
-// el plazo de 2-4 meses es el que ya publica /geo-posicionamiento-ia/. Landing noindex. Se retira con el resto de piezas Black Friday.
+// el plazo de 2-4 meses es el que ya publica /geo-posicionamiento-ia/. Landing noindex (landing de Ads: las URL se mantienen).
 
 type Variante = "geo" | "pack";
 
@@ -45,13 +44,12 @@ export async function LandingIaBf({ variante, formType, titular, entradilla, wha
   const precioInterior = esPack && po ? (
     <>
       <div className="text-3xl font-black text-accent-400">
-        {po.permanencia6m} €/mes <span className="text-base font-semibold text-primary-200">+ IVA</span>
+        Desde {po.permanencia6m} €/mes <span className="text-base font-semibold text-primary-200">+ IVA</span>
       </div>
       <p className="text-sm text-primary-200 mt-1">
-        Black Friday: {po.permanencia6m} €/mes + IVA durante 6 meses · Tarifa general: {po.sinPermanencia} €/mes + IVA · sin permanencia · contratando hasta el{" "}
-        {BF_FIN_TEXTO.es}
+        Con 6 meses de permanencia · o {po.sinPermanencia} €/mes + IVA sin permanencia
       </p>
-      <p className="text-xs text-primary-300 mt-2">Pasados los 6 meses hablamos contigo para acordar cómo seguir.</p>
+      <p className="text-xs text-primary-300 mt-2">Las condiciones de cada modalidad, más abajo.</p>
     </>
   ) : (
     <>
@@ -88,11 +86,6 @@ export async function LandingIaBf({ variante, formType, titular, entradilla, wha
       <section className="mw-skin-hero text-white py-12 md:py-14 px-4 overflow-x-clip">
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-6 items-start">
           <div className="md:col-start-1 md:row-start-1">
-            {esPack && (
-              <span className="inline-block bg-accent-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-5">
-                {etiquetaBf("es")}
-              </span>
-            )}
             {eyebrow && (
               <p className="mb-3 inline-block rounded-full bg-white/10 px-4 py-1.5 text-sm font-bold uppercase text-white" style={{ letterSpacing: "2px" }}>
                 {eyebrow}
@@ -193,17 +186,22 @@ export async function LandingIaBf({ variante, formType, titular, entradilla, wha
       )}
 
       <section className="pb-14 px-4">
-        {esPack ? (
-          <CondicionesBlackFriday lang="es" />
-        ) : (
-          <div className="max-w-3xl mx-auto rounded-2xl border border-gray-200 bg-gray-50 p-6">
-            <h2 className="font-bold text-primary-700 text-lg mb-3">Condiciones</h2>
+        <div className="max-w-3xl mx-auto rounded-2xl border border-gray-200 bg-gray-50 p-6">
+          <h2 className="font-bold text-primary-700 text-lg mb-3">Condiciones</h2>
+          {esPack && po ? (
+            <ul className="space-y-2 text-sm text-gray-700 leading-relaxed list-disc pl-5">
+              <li>Sin permanencia: {po.sinPermanencia} €/mes + IVA. Puedes darte de baja avisando con 30 días de antelación.</li>
+              <li>Con permanencia de 6 meses: {po.permanencia6m} €/mes + IVA durante esos 6 meses. A partir del séptimo mes se aplica la tarifa vigente sin permanencia (hoy, {po.sinPermanencia} €/mes + IVA); si cambia, te avisamos antes.</li>
+              <li>Si te das de baja antes de cumplir los 6 meses de permanencia, abonas el 50 % de las mensualidades que queden.</li>
+              <li>Servicio para empresas y profesionales. Las condiciones exactas se recogen por escrito en el presupuesto que aceptes.</li>
+            </ul>
+          ) : (
             <ul className="space-y-2 text-sm text-gray-700 leading-relaxed list-disc pl-5">
               <li>Servicio de GEO solo a {PRECIO_GEO_SOLO} € al mes + IVA: es un precio permanente, no una oferta temporal.</li>
               <li>Sin permanencia: puedes darte de baja avisando con 30 días de antelación. Servicio para empresas y profesionales.</li>
             </ul>
-          </div>
-        )}
+          )}
+        </div>
       </section>
 
       <footer className="border-t border-gray-100 py-6 px-4 text-center text-xs text-gray-500">
