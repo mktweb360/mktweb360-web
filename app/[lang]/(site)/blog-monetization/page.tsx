@@ -67,7 +67,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     ? [
         {
           q: "How long does it take for a blog to generate income?",
-          a: "The first earnings with AdSense usually appear between 4 and 8 months, when the blog starts accumulating organic traffic. To generate consistent and significant income, the typical horizon is 12 to 18 months. Well-focused niche blogs with affiliate marketing can shorten this timeframe if the niche has high purchase intent.",
+          a: "There is no fixed timeline and we do not guarantee income or deadlines. Earnings only start once the blog accumulates organic traffic, which usually takes several months, and building consistent income usually takes longer than a year. It depends on the niche, the competition and how regularly you publish. Niches with high purchase intent can monetise earlier through affiliate links, but that is not a promise either.",
         },
         {
           q: "What is included in the setup?",
@@ -85,7 +85,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     : [
         {
           q: "Combien de temps faut-il à un blog pour générer des revenus ?",
-          a: "Les premiers revenus avec AdSense apparaissent généralement entre 4 et 8 mois, quand le blog commence à accumuler du trafic organique. Pour générer des revenus constants et significatifs, l'horizon habituel est de 12 à 18 mois. Les blogs de niche bien ciblés avec le marketing d'affiliation peuvent raccourcir ce délai si le créneau a une forte intention d'achat.",
+          a: "Il n'existe pas de délai fixe et nous ne garantissons ni revenus ni échéances. Les revenus ne commencent que lorsque le blog accumule du trafic organique, ce qui prend généralement plusieurs mois ; des revenus réguliers demandent souvent plus d'un an. Cela dépend du créneau, de la concurrence et de la régularité des publications. Les créneaux à forte intention d'achat peuvent être monétisés plus tôt via l'affiliation, sans que ce soit une promesse.",
         },
         {
           q: "Qu'est-ce qui est inclus dans le setup ?",
@@ -186,13 +186,13 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
             {isEn
-              ? "There are two main income sources. Google AdSense displays ads on your blog and pays you per thousand impressions (CPM). The niches with the highest RPM in Spain are finance, technology, health and home. What AdSense earns depends on traffic volume, the niche, where visitors are located and how the ads are placed, so we do not quote a generic figure: we estimate the potential of your niche in the free diagnosis."
-              : "Il y a deux sources de revenus principales. Google AdSense affiche des publicités sur votre blog et vous paie pour chaque millier d'impressions (CPM). Les niches avec le RPM le plus élevé en Espagne sont la finance, la technologie, la santé et la maison. Ce que rapporte AdSense dépend du volume de trafic, de la niche, du pays des visiteurs et de l'emplacement des annonces : nous ne donnons donc pas de chiffre générique et estimons le potentiel de votre niche lors du diagnostic gratuit."}
+              ? "There are two main income sources. Google AdSense displays ads on your blog and pays you per thousand impressions (CPM). What AdSense earns depends on traffic volume, the niche, where visitors are located and how the ads are placed, so we do not quote a generic figure: we estimate the potential of your niche in the free diagnosis."
+              : "Il y a deux sources de revenus principales. Google AdSense affiche des publicités sur votre blog et vous paie pour chaque millier d'impressions (CPM). Ce que rapporte AdSense dépend du volume de trafic, de la niche, du pays des visiteurs et de l'emplacement des annonces : nous ne donnons donc pas de chiffre générique et estimons le potentiel de votre niche lors du diagnostic gratuit."}
           </p>
           <p className="text-gray-700 leading-relaxed">
             {isEn
-              ? "Affiliate marketing is more profitable at lower volume: when a reader clicks on an affiliate link and buys the recommended product, you earn a commission. Amazon Associates pays between 1% and 10% depending on the category. A fitness blog with 5,000 monthly visits recommending equipment can generate more with affiliation than with AdSense. The combination of both sources — AdSense for general traffic volume and affiliates for the highest purchase-intent articles — is the strategy that maximises income."
-              : "Le marketing d'affiliation est plus rentable à moindre volume : quand un lecteur clique sur un lien d'affiliation et achète le produit recommandé, vous touchez une commission. Amazon Associates paie entre 1% et 10% selon la catégorie. Un blog de fitness avec 5 000 visites mensuelles recommandant de l'équipement peut générer plus avec l'affiliation qu'avec AdSense. La combinaison des deux sources — AdSense pour le volume de trafic général et les affiliés pour les articles à plus haute intention d'achat — est la stratégie qui maximise les revenus."}
+              ? "Affiliate marketing can work with less traffic: when a reader clicks an affiliate link and buys the recommended product, you earn a commission. The commission is a percentage that varies by product category and is set by each programme (for Amazon Associates, check the current table in your Associates account). Combining both sources — AdSense for general traffic and affiliate links in the articles with the highest purchase intent — is the usual approach; how much each contributes depends on your niche and audience."
+              : "Le marketing d'affiliation peut fonctionner avec moins de trafic : quand un lecteur clique sur un lien d'affiliation et achète le produit recommandé, vous touchez une commission. Son taux varie selon la catégorie de produits et est fixé par chaque programme (pour Amazon Associates, consultez le barème en vigueur dans votre compte Associates). Combiner les deux sources — AdSense pour le trafic général et l'affiliation dans les articles à plus forte intention d'achat — est l'approche habituelle ; la part de chacune dépend de votre créneau et de votre audience."}
           </p>
         </section>
 

@@ -149,8 +149,8 @@ export default async function GoogleAdsSpainPage({
           </h2>
           <p className="text-gray-600 mb-8">
             {isEn
-              ? "Fixed management fee. No commission on spend. English-speaking team. Free account audit."
-              : "Honoraires de gestion fixes. Sans commission sur les dépenses. Équipe francophone. Audit de compte gratuit."}
+              ? "Custom management fee after a free diagnosis. Free account audit."
+              : "Honoraires de gestion sur mesure après un diagnostic gratuit. Audit de compte gratuit."}
           </p>
           <ContactForm formType={`${lang}-google-ads-spain`} />
         </div>
