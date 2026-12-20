@@ -84,7 +84,7 @@ export default function EcommerceParticipacionPage() {
               <ul className="space-y-3 text-sm text-gray-600">
                 {[
                   "Atribución imposible — ¿quién generó la venta?",
-                  "Márgenes de dropshipping bajos (10-30%) — la comisión no cubre costes",
+                  "Márgenes ajustados en muchos modelos de dropshipping — una comisión pura puede no cubrir costes",
                   "Dependemos de la calidad del producto del cliente",
                   "Conflicto de intereses en cada factura",
                   "Sin garantía de cobro — riesgo financiero total",
