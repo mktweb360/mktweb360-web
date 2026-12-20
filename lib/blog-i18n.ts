@@ -840,12 +840,12 @@ export const BLOG_I18N: Record<string, PostI18n> = {
   },
   "factura-electronica-obligatoria-autonomos-pymes": {
     en: {
-      title: "Verifactu 2027 and E-invoicing in Spain: Key Dates",
-      excerpt: "Verifactu and Spain's mandatory B2B e-invoice are two separate obligations: official 2027-2029 dates, who they apply to and what your store and POS need.",
+      title: "Verifactu Postponed to 2028 and E-invoicing in Spain: Dates",
+      excerpt: "Verifactu is postponed to 6 October 2028 and B2B e-invoicing arrives in 2027-2029. Who each applies to and what your store and POS need.",
     },
     fr: {
-      title: "Verifactu 2027 et facture électronique en Espagne : les dates",
-      excerpt: "Verifactu et la facture électronique B2B en Espagne sont deux obligations : dates officielles 2027-2029, qui est concerné et quoi revoir sur site et TPV.",
+      title: "Verifactu reporté à 2028 et facture électronique en Espagne",
+      excerpt: "Verifactu est reporté au 6 octobre 2028 et la facture électronique B2B arrive en 2027-2029. Qui est concerné et quoi revoir sur site et TPV.",
     },
   },
   "como-puede-un-autonomo-conseguir-clientes-por-internet": {
