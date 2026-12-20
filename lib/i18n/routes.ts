@@ -184,6 +184,8 @@ export const ROUTES: Route[] = [
   { es: "/medir-trafico-ia-google-analytics-search-console/", en: "measure-ai-traffic-google-analytics-search-console", fr: "mesurer-trafic-ia-google-analytics-search-console" },
   { es: "/seo-local-conversacional-ficha-google/", en: "conversational-local-seo-google-business-profile", fr: "seo-local-conversationnel-fiche-google" },
   { es: "/email-marketing-legal-espana-lssi/", en: "legal-email-marketing-spain-lssi", fr: "email-marketing-legal-espagne-lssi" },
+  { es: "/ayudas-digitalizar-pyme-2026-tras-kit-digital/", en: "grants-digitalise-sme-spain-2026-after-kit-digital", fr: "aides-numerisation-pme-espagne-2026-apres-kit-digital" },
+  { es: "/accesibilidad-web-obligatoria-tiendas-online-espana/", en: "web-accessibility-spain-online-shops-law-11-2023", fr: "accessibilite-web-boutiques-en-ligne-espagne" },
 ];
 
 // ---------- helpers derivados ----------

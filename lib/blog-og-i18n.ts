@@ -19,6 +19,8 @@ export const OG_I18N: Record<string, { en: string; fr: string }> = {
   "medir-trafico-ia-google-analytics-search-console": { en: "/og-measure-ai-traffic-google-analytics-search-console.jpg", fr: "/og-mesurer-trafic-ia-google-analytics-search-console.jpg" },
   "seo-local-conversacional-ficha-google": { en: "/og-conversational-local-seo-google-business-profile.jpg", fr: "/og-seo-local-conversationnel-fiche-google.jpg" },
   "email-marketing-legal-espana-lssi": { en: "/og-legal-email-marketing-spain-lssi.jpg", fr: "/og-email-marketing-legal-espagne-lssi.jpg" },
+  "ayudas-digitalizar-pyme-2026-tras-kit-digital": { en: "/og-grants-digitalise-sme-spain-2026-after-kit-digital.jpg", fr: "/og-aides-numerisation-pme-espagne-2026-apres-kit-digital.jpg" },
+  "accesibilidad-web-obligatoria-tiendas-online-espana": { en: "/og-web-accessibility-spain-online-shops-law-11-2023.jpg", fr: "/og-accessibilite-web-boutiques-en-ligne-espagne.jpg" },
 };
 
 export function ogImageFor(esSlug: string, lang: string): string {
