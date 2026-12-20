@@ -17,6 +17,26 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "seo-local-conversacional-ficha-google": {
+    en: {
+      title: "Conversational local SEO: how to adapt your Google Business Profile",
+      excerpt: "How to adapt your Google Business Profile to natural-language searches and Ask Maps: complete data, services, reviews and a consistent website. No promises.",
+    },
+    fr: {
+      title: "SEO local conversationnel : comment adapter votre fiche Google",
+      excerpt: "Comment adapter votre fiche Google aux recherches en langage naturel et à Ask Maps : données complètes, services, avis et site cohérent. Sans promesses.",
+    },
+  },
+  "email-marketing-legal-espana-lssi": {
+    en: {
+      title: "Legal email marketing in Spain: LSSI, consent and unsubscribes",
+      excerpt: "What Spain’s LSSI requires of email marketing: prior consent, the customer exception, a free opt-out in every email, bought lists and what to record.",
+    },
+    fr: {
+      title: "Emailing légal en Espagne : LSSI, consentement et désabonnements",
+      excerpt: "Ce que la LSSI espagnole exige de l’emailing : consentement préalable, exception clients, désabonnement gratuit à chaque envoi, listes achetées et traçabilité.",
+    },
+  },
   "medir-trafico-ia-google-analytics-search-console": {
     en: {
       title: "How to measure the traffic you get from AI with Google Analytics 4 and Search Console",

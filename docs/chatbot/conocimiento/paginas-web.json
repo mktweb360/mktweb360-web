@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 168,
+ "total": 170,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -708,6 +708,14 @@
    "description": "Descubre las principales diferencias entre buscadores y navegadores con ejemplos reales. Guía clara para entender cómo funcionan Google, Chrome, Firefox y más."
   },
   {
+   "ruta": "/email-marketing-legal-espana-lssi/",
+   "url": "https://www.mktweb360.com/email-marketing-legal-espana-lssi/",
+   "tipo": "articulo",
+   "servicio": "email-marketing",
+   "title": "Email marketing legal en España: LSSI y consentimiento",
+   "description": "Qué exige la LSSI al email marketing: consentimiento previo, excepción para clientes, baja gratuita en cada envío, listas compradas y qué registrar."
+  },
+  {
    "ruta": "/email-marketing-pymes/",
    "url": "https://www.mktweb360.com/email-marketing-pymes/",
    "tipo": "servicio",
@@ -1186,6 +1194,14 @@
    "servicio": "seo",
    "title": null,
    "description": null
+  },
+  {
+   "ruta": "/seo-local-conversacional-ficha-google/",
+   "url": "https://www.mktweb360.com/seo-local-conversacional-ficha-google/",
+   "tipo": "articulo",
+   "servicio": "seo-local",
+   "title": "SEO local conversacional: adapta tu ficha de Google",
+   "description": "Cómo adaptar tu ficha de Google a las búsquedas en lenguaje natural y a Ask Maps: datos completos, servicios, reseñas y web coherente. Sin promesas."
   },
   {
    "ruta": "/seo-local-empresas-servicios/",

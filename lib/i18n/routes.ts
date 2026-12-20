@@ -182,6 +182,8 @@ export const ROUTES: Route[] = [
   { es: "/black-friday-tienda-online-que-preparar/", en: "black-friday-online-store-checklist", fr: "black-friday-boutique-en-ligne-preparer" },
   { es: "/modo-ia-google-que-es-como-aparecer/", en: "google-ai-mode-what-it-is-how-to-appear", fr: "mode-ia-google-comment-apparaitre" },
   { es: "/medir-trafico-ia-google-analytics-search-console/", en: "measure-ai-traffic-google-analytics-search-console", fr: "mesurer-trafic-ia-google-analytics-search-console" },
+  { es: "/seo-local-conversacional-ficha-google/", en: "conversational-local-seo-google-business-profile", fr: "seo-local-conversationnel-fiche-google" },
+  { es: "/email-marketing-legal-espana-lssi/", en: "legal-email-marketing-spain-lssi", fr: "email-marketing-legal-espagne-lssi" },
 ];
 
 // ---------- helpers derivados ----------

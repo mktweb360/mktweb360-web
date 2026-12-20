@@ -17,6 +17,8 @@ export const OG_I18N: Record<string, { en: string; fr: string }> = {
   "black-friday-tienda-online-que-preparar": { en: "/og-black-friday-online-store-checklist.jpg", fr: "/og-black-friday-boutique-en-ligne-preparer.jpg" },
   "modo-ia-google-que-es-como-aparecer": { en: "/og-google-ai-mode-what-it-is-how-to-appear.jpg", fr: "/og-mode-ia-google-comment-apparaitre.jpg" },
   "medir-trafico-ia-google-analytics-search-console": { en: "/og-measure-ai-traffic-google-analytics-search-console.jpg", fr: "/og-mesurer-trafic-ia-google-analytics-search-console.jpg" },
+  "seo-local-conversacional-ficha-google": { en: "/og-conversational-local-seo-google-business-profile.jpg", fr: "/og-seo-local-conversationnel-fiche-google.jpg" },
+  "email-marketing-legal-espana-lssi": { en: "/og-legal-email-marketing-spain-lssi.jpg", fr: "/og-email-marketing-legal-espagne-lssi.jpg" },
 };
 
 export function ogImageFor(esSlug: string, lang: string): string {

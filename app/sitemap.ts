@@ -175,6 +175,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/black-friday-tienda-online-que-preparar/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/modo-ia-google-que-es-como-aparecer/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/medir-trafico-ia-google-analytics-search-console/", priority: 0.7, changeFrequency: "monthly" as const },
+    { url: "/seo-local-conversacional-ficha-google/", priority: 0.7, changeFrequency: "monthly" as const },
+    { url: "/email-marketing-legal-espana-lssi/", priority: 0.7, changeFrequency: "monthly" as const },
   ];
 
   // Páginas legales con noindex: fuera del sitemap en los tres idiomas (28/10/2026).
