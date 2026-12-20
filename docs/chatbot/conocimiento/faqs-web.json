@@ -3196,7 +3196,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Es obligatorio mostrar el certificado energético en la ficha de cada inmueble?",
-   "respuesta": "Sí. El Real Decreto 390/2021 obliga a incluir la calificación de eficiencia energética en cualquier soporte publicitario de venta o alquiler, páginas web y portales inmobiliarios incluidos. El certificado debe obtenerse antes de anunciar el inmueble, y la etiqueta energética debe mostrarse de forma visible en el anuncio, no solo entregarse al firmar.",
+   "respuesta": "Según el Ministerio para la Transición Ecológica, para ofertar o publicitar un inmueble en venta o alquiler hace falta el certificado de eficiencia energética firmado por un técnico competente, y la publicidad —webs y portales incluidos— debe incluir la calificación energética (etiqueta de la A a la G). Conviene tener el certificado antes de anunciar el inmueble y mostrar la etiqueta de forma visible en el anuncio.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3206,7 +3206,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Necesito cargar mis inmuebles a mano en Idealista o Fotocasa además de en mi web?",
-   "respuesta": "No debería. Lo eficiente es que tu web genere un feed XML (formato Avancxml u otro estándar del sector) que se sincronice automáticamente con los portales, de forma que cada inmueble se dé de alta, se actualice o se retire una sola vez, en tu propia web, y se replique solo en el resto de canales.",
+   "respuesta": "No debería hacer falta. Lo eficiente es que tu web o tu software de gestión genere un feed de inmuebles que se sincronice con los portales, de forma que cada inmueble se dé de alta, se actualice o se retire una sola vez. Los formatos y condiciones los define cada portal, así que hay que confirmarlos con cada uno.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3216,10 +3216,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Por qué las webs de inmobiliarias suelen ir lentas?",
-   "respuesta": "Casi siempre por las fotografías: una ficha de inmueble puede tener 20-30 imágenes en alta resolución sin optimizar. Sin compresión, formatos modernos (WebP/AVIF) y carga diferida (lazy loading), el peso de esas imágenes es el principal responsable de tiempos de carga altos, que penalizan tanto la experiencia del usuario como el posicionamiento en Google.",
-   "aviso_revision": [
-    "\\bsiempre\\b"
-   ],
+   "respuesta": "Con frecuencia por las fotografías: una ficha puede llevar muchas imágenes en alta resolución sin optimizar. Con compresión, formatos modernos (WebP/AVIF) y carga diferida (lazy loading) se reduce ese peso. Google considera «bueno» un LCP de 2,5 segundos o menos en el percentil 75, y se puede medir en Search Console y PageSpeed Insights.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-inmobiliaria/"
@@ -3228,7 +3226,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Qué filtros no pueden faltar en el buscador de propiedades?",
-   "respuesta": "Como mínimo: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Son los criterios con los que la mayoría de usuarios empieza a filtrar, y si faltan, el usuario abandona la búsqueda antes de ver ningún resultado.",
+   "respuesta": "Como mínimo: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Son criterios habituales para empezar a filtrar; si faltan, es más fácil que el usuario abandone sin ver resultados. Puedes medirlo con analítica (uso de filtros y búsquedas sin resultados).",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3238,7 +3236,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Puedo usar en mi web fotos de un inmueble en las que aparecen personas u objetos personales del propietario?",
-   "respuesta": "Es recomendable evitarlo salvo autorización expresa del propietario o de las personas que aparecen. La imagen de terceros identificables está protegida y, además, las fotos con objetos personales reducen la capacidad del comprador de proyectarse en la vivienda. Lo habitual es virtual staging o fotografía sin presencia de personas.",
+   "respuesta": "Es recomendable evitarlo salvo autorización expresa de las personas que aparecen: la imagen de una persona identificable es un dato personal (RGPD) y está protegida por la Ley Orgánica 1/1982 sobre el derecho a la propia imagen. Lo habitual es fotografiar sin presencia de personas o recurrir a virtual staging, indicando en el anuncio que la imagen está retocada o amueblada digitalmente.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
