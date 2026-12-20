@@ -7,6 +7,8 @@ const F = {
   openai: "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
   aiFeatures: "https://developers.google.com/search/docs/appearance/ai-features",
   gscIA: "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+  bingFeb: "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+  bingJun: "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
   googleOct: "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
 };
 
@@ -15,6 +17,7 @@ const REGEX = "chatgpt|openai|perplexity|gemini\\.google|copilot|claude\\.ai|dee
 export const medirTraficoIa: Articulo = {
   esPath: "/medir-trafico-ia-google-analytics-search-console/",
   fecha: "2026-11-07",
+  modificado: "2026-12-20",
   contenido: {
     es: {
       title: "Medir el tráfico de la IA en Analytics y Search Console",
@@ -72,6 +75,9 @@ export const medirTraficoIa: Articulo = {
             "**Informe de IA generativa:** Google lo está probando con una parte de las webs. Según el anuncio, muestra impresiones por página, país, dispositivo y fecha en las funciones de IA. Si tu propiedad lo tiene, úsalo para ver qué páginas aparecen en el Modo IA y en las visiones generales.",
           ],
         },
+        { t: "h2", x: "Paso a paso en Bing Webmaster Tools (citas de Copilot)" },
+        { t: "p", x: "Bing ofrece un informe propio de visibilidad en IA. Según el [anuncio de Bing del 10 de febrero de 2026](" + F.bingFeb + "), AI Performance, en vista previa pública, muestra cuándo tu sitio aparece citado como fuente en Microsoft Copilot, los resúmenes de IA de Bing y algunas integraciones de socios. Incluye el total de citas, la media diaria de páginas citadas, las consultas de grounding (una muestra) y la actividad por URL." },
+        { t: "p", x: "El [16 de junio de 2026](" + F.bingJun + ") Bing añadió, también en vista previa y con despliegue gradual, intents, topics, citation share y comparación de periodos. Importante: Bing aclara que estas métricas no indican posición, autoridad ni importancia de la página en la respuesta, y citation share no es cuota de tráfico. Mide citas, no visitas: para las visitas, sigue usando GA4." },
         { t: "h2", x: "Cómo leer los datos sin engañarte" },
         {
           t: "ul",
@@ -95,6 +101,8 @@ export const medirTraficoIa: Articulo = {
         { q: "¿Necesito un grupo de canales personalizado?", a: "No es imprescindible, porque GA4 ya tiene un canal de asistentes de IA. Es útil si quieres incluir asistentes que no reconoce o separar cada herramienta en tus informes." },
       ],
       fuentes: [
+        { texto: "Bing Webmaster Blog: AI Performance en vista previa pública (10 de febrero de 2026).", url: F.bingFeb },
+        { texto: "Bing: nuevas métricas de visibilidad en IA (16 de junio de 2026).", url: F.bingJun },
         { texto: "Ayuda de Google Analytics: grupo de canales predeterminado.", url: F.ga4Canales },
         { texto: "Ayuda de Google Analytics: grupos de canales personalizados.", url: F.ga4Personalizados },
         { texto: "OpenAI: Publishers and developers FAQ.", url: F.openai },
@@ -165,6 +173,9 @@ export const medirTraficoIa: Articulo = {
             "**Generative AI report:** Google is testing it with a subset of websites. According to the announcement, it shows impressions by page, country, device and date in AI features. If your property has it, use it to see which pages appear in AI Mode and AI Overviews.",
           ],
         },
+        { t: "h2", x: "Step by step in Bing Webmaster Tools (Copilot citations)" },
+        { t: "p", x: "Bing offers its own AI visibility report. According to [Bing’s announcement of 10 February 2026](" + F.bingFeb + "), AI Performance, in public preview, shows when your site is cited as a source in Microsoft Copilot, Bing’s AI summaries and some partner integrations. It includes total citations, average daily cited pages, grounding queries (a sample) and per-URL activity." },
+        { t: "p", x: "On [16 June 2026](" + F.bingJun + ") Bing added, also in preview and rolling out gradually, intents, topics, citation share and period comparison. Important: Bing states that these metrics do not indicate position, authority or how important a page is within an answer, and citation share is not a traffic share. It measures citations, not visits: for visits, keep using GA4." },
         { t: "h2", x: "How to read the data without fooling yourself" },
         {
           t: "ul",
@@ -188,6 +199,8 @@ export const medirTraficoIa: Articulo = {
         { q: "Do I need a custom channel group?", a: "It is not essential, because GA4 already has an AI assistant channel. It is useful if you want to include assistants it does not recognise or separate each tool in your reports." },
       ],
       fuentes: [
+        { texto: "Bing Webmaster Blog: AI Performance in public preview (10 February 2026).", url: F.bingFeb },
+        { texto: "Bing: new AI visibility insights (16 June 2026).", url: F.bingJun },
         { texto: "Google Analytics Help: default channel group.", url: F.ga4Canales },
         { texto: "Google Analytics Help: custom channel groups.", url: F.ga4Personalizados },
         { texto: "OpenAI: Publishers and developers FAQ.", url: F.openai },
@@ -258,6 +271,9 @@ export const medirTraficoIa: Articulo = {
             "**Rapport IA générative :** Google le teste auprès d'une partie des sites. Selon l'annonce, il affiche les impressions par page, pays, appareil et date dans les fonctionnalités d'IA. Si votre propriété en dispose, utilisez-le pour voir quelles pages apparaissent dans le Mode IA et les aperçus IA.",
           ],
         },
+        { t: "h2", x: "Étape par étape dans Bing Webmaster Tools (citations de Copilot)" },
+        { t: "p", x: "Bing propose son propre rapport de visibilité dans l’IA. Selon l’[annonce de Bing du 10 février 2026](" + F.bingFeb + "), AI Performance, en préversion publique, indique quand votre site est cité comme source dans Microsoft Copilot, les résumés IA de Bing et certaines intégrations partenaires. Il comprend le total des citations, la moyenne quotidienne de pages citées, les requêtes de grounding (un échantillon) et l’activité par URL." },
+        { t: "p", x: "Le [16 juin 2026](" + F.bingJun + "), Bing a ajouté, aussi en préversion et avec un déploiement progressif, intents, topics, citation share et comparaison de périodes. Important : Bing précise que ces métriques n’indiquent ni position, ni autorité, ni importance de la page dans la réponse, et que citation share n’est pas une part de trafic. Il mesure des citations, pas des visites : pour les visites, continuez avec GA4." },
         { t: "h2", x: "Lire les données sans se tromper" },
         {
           t: "ul",
@@ -281,6 +297,8 @@ export const medirTraficoIa: Articulo = {
         { q: "Ai-je besoin d'un groupe de canaux personnalisé ?", a: "Ce n'est pas indispensable, car GA4 dispose déjà d'un canal des assistants IA. C'est utile pour inclure des assistants qu'il ne reconnaît pas ou pour isoler chaque outil dans vos rapports." },
       ],
       fuentes: [
+        { texto: "Blog Bing Webmaster : AI Performance en préversion publique (10 février 2026).", url: F.bingFeb },
+        { texto: "Bing : nouvelles données de visibilité dans l’IA (16 juin 2026).", url: F.bingJun },
         { texto: "Aide Google Analytics : groupe de canaux par défaut.", url: F.ga4Canales },
         { texto: "Aide Google Analytics : groupes de canaux personnalisés.", url: F.ga4Personalizados },
         { texto: "OpenAI : Publishers and developers FAQ (en anglais).", url: F.openai },

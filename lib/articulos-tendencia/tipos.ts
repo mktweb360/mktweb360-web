@@ -45,5 +45,7 @@ export type Articulo = {
   esPath: string;
   /** Fecha de publicación ISO (YYYY-MM-DD). */
   fecha: string;
+  /** Fecha de la última actualización sustancial (ISO). Si falta, se usa `fecha`. */
+  modificado?: string;
   contenido: Record<LangArticulo, ContenidoArticulo>;
 };
