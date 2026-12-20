@@ -71,7 +71,7 @@ export function HostingBanner() {
                   "Cuentas de correo con tu dominio (info@tuempresa.com)",
                   "Compatible con Gmail, Outlook y apps de móvil",
                   "Soporte incluido para la configuración inicial",
-                  "Sin límite de cuentas de correo",
+                  "Número de cuentas de correo según el plan contratado",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-xs text-primary-700">
                     <span className="text-accent-500 font-bold shrink-0 mt-0.5">✓</span>
