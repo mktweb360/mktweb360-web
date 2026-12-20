@@ -3058,7 +3058,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Es obligatorio incluir el número de colegiado en la web de la clínica?",
-   "respuesta": "Las autoridades sanitarias revisan que la publicidad de servicios odontológicos incorpore el número de registro o colegiado del profesional responsable — omitirlo es una de las incidencias más comunes en las inspecciones de publicidad sanitaria.",
+   "respuesta": "Sí, si el odontólogo presta servicios a través de la web. La Ley 34/2002 (LSSI), en su artículo 10.1.d, obliga a quien ejerce una profesión regulada a indicar en su sitio los datos del colegio profesional al que pertenece, su número de colegiado y su título académico oficial. Conviene mostrarlo en el aviso legal y en la página del equipo.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
@@ -3068,10 +3068,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Qué no puedo prometer en la publicidad de mi clínica dental?",
-   "respuesta": "El RD 1907/1996 prohíbe expresamente prometer resultados garantizados, usar testimonios de famosos o presentar como gratuitos actos clínicos que no lo son. La publicidad debe ser transparente, exacta y veraz.",
-   "aviso_revision": [
-    "\\bgarantiz"
-   ],
+   "respuesta": "El artículo 4 del Real Decreto 1907/1996 prohíbe, entre otros supuestos, la publicidad que prometa seguridad de curación o que use como respaldo el testimonio de profesionales sanitarios, personajes conocidos o pacientes. El artículo 6 añade que la publicidad de los centros sanitarios debe ajustarse a su autorización sanitaria y que cualquier otra requiere autorización previa. Como las comunidades autónomas autorizan los centros, confirma sus exigencias con tu consejería de sanidad.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-clinicas-dentales/"
@@ -3080,10 +3078,8 @@
   {
    "idioma": "es",
    "pregunta": "¿Qué sanción hay por tratar mal los datos de salud de los pacientes?",
-   "respuesta": "Los datos de salud son una categoría especial de datos según el artículo 9 del RGPD. Su tratamiento indebido puede acarrear sanciones de hasta 20 millones de euros o el 4% de la facturación anual global, lo que sea mayor.",
-   "aviso_revision": [
-    "\\b\\d+\\s*%"
-   ],
+   "respuesta": "Los datos de salud son una categoría especial según el artículo 9 del RGPD. El artículo 83.5 del RGPD prevé multas administrativas de hasta 20 millones de euros o el 4 % de la facturación anual global, la cantidad mayor, para las infracciones de los principios básicos del tratamiento, entre ellos las condiciones del artículo 9. La cuantía concreta depende de cada caso.",
+   "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
     "/5-factores-web-clinicas-dentales/"
@@ -3092,7 +3088,7 @@
   {
    "idioma": "es",
    "pregunta": "¿Merece la pena mostrar precios orientativos de los tratamientos en la web?",
-   "respuesta": "Sí — reduce las llamadas de pacientes que solo quieren comparar precio y filtra mejor las consultas que sí llegan, además de transmitir la transparencia que un paciente busca antes de decidirse por una clínica.",
+   "respuesta": "Es una decisión comercial, no una obligación que hayamos encontrado en el RD 1907/1996. Nuestra recomendación es mostrar rangos orientativos de los tratamientos más consultados, aclarando de qué depende el precio final, porque ayuda al paciente a decidir. Ten en cuenta que los precios y las ofertas son publicidad: se les aplican los mismos límites de la publicidad sanitaria.",
    "aviso_revision": [],
    "estado": "pendiente_revision",
    "rutas": [
