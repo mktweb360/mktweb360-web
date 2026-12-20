@@ -17,21 +17,21 @@ const AUTOR = AUTOR_NOMBRE;
 
 const UI: Record<LangArticulo, {
   inicio: string; blog: string; por: string; lectura: string; respuesta: string;
-  faq: string; fuentes: string; volver: string; locale: string; inLanguage: string; fecha: (iso: string) => string;
+  faq: string; actualizado: string; fuentes: string; volver: string; locale: string; inLanguage: string; fecha: (iso: string) => string;
 }> = {
   es: {
     inicio: "Inicio", blog: "Blog", por: "Por", lectura: "min de lectura", respuesta: "Respuesta rápida",
-    faq: "Preguntas frecuentes", fuentes: "Fuentes", volver: "← Volver al blog", locale: "es_ES", inLanguage: "es-ES",
+    faq: "Preguntas frecuentes", actualizado: "Actualizado el", fuentes: "Fuentes", volver: "← Volver al blog", locale: "es_ES", inLanguage: "es-ES",
     fecha: (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }),
   },
   en: {
     inicio: "Home", blog: "Blog", por: "By", lectura: "min read", respuesta: "Quick answer",
-    faq: "Frequently asked questions", fuentes: "Sources", volver: "← Back to the blog", locale: "en_GB", inLanguage: "en",
+    faq: "Frequently asked questions", actualizado: "Updated", fuentes: "Sources", volver: "← Back to the blog", locale: "en_GB", inLanguage: "en",
     fecha: (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }),
   },
   fr: {
     inicio: "Accueil", blog: "Blog", por: "Par", lectura: "min de lecture", respuesta: "Réponse rapide",
-    faq: "Questions fréquentes", fuentes: "Sources", volver: "← Retour au blog", locale: "fr_FR", inLanguage: "fr",
+    faq: "Questions fréquentes", actualizado: "Mis à jour le", fuentes: "Sources", volver: "← Retour au blog", locale: "fr_FR", inLanguage: "fr",
     fecha: (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }),
   },
 };
@@ -70,7 +70,7 @@ export function metadataArticulo(articulo: Articulo, lang: LangArticulo): Metada
       type: "article",
       locale: UI[lang].locale,
       publishedTime: `${articulo.fecha}T08:00:00+02:00`,
-      modifiedTime: `${articulo.fecha}T08:00:00+02:00`,
+      modifiedTime: `${articulo.modificado ?? articulo.fecha}T08:00:00+02:00`,
       authors: [AUTOR],
       images: [{ url: og, width: 1200, height: 630 }],
     },
@@ -197,7 +197,7 @@ export function ArticuloTendencia({ articulo, lang }: { articulo: Articulo; lang
     description: c.description,
     inLanguage: ui.inLanguage,
     datePublished: `${articulo.fecha}T08:00:00+02:00`,
-    dateModified: `${articulo.fecha}T08:00:00+02:00`,
+    dateModified: `${articulo.modificado ?? articulo.fecha}T08:00:00+02:00`,
     author: autorSchema(lang),
     publisher: {
       "@type": "Organization",
@@ -239,6 +239,12 @@ export function ArticuloTendencia({ articulo, lang }: { articulo: Articulo; lang
           <div className="flex flex-wrap items-center gap-3 mb-4 text-sm text-gray-500">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">{c.categoria}</span>
             <time dateTime={articulo.fecha}>{ui.fecha(articulo.fecha)}</time>
+            {articulo.modificado && articulo.modificado !== articulo.fecha && (
+              <>
+                <span>·</span>
+                <span>{ui.actualizado} <time dateTime={articulo.modificado}>{ui.fecha(articulo.modificado)}</time></span>
+              </>
+            )}
             <span>·</span>
             <AuthorByline lang={lang} />
             <span>·</span>
