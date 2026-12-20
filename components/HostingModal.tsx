@@ -45,12 +45,12 @@ export function HostingBanner() {
               <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-3">Recursos del servidor</p>
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  { icon: "💾", label: "Almacenamiento", value: "SSD de alta velocidad" },
+                  { icon: "💾", label: "Almacenamiento", value: "Almacenamiento premium del proveedor" },
                   { icon: "🔒", label: "SSL gratuito", value: "Certificado incluido" },
-                  { icon: "⚡", label: "Rendimiento", value: "Optimizado para WordPress" },
-                  { icon: "🔄", label: "Backups", value: "Diarios automáticos" },
+                  { icon: "⚡", label: "Rendimiento", value: "Funciones para WordPress (actualizaciones gestionadas, staging)" },
+                  { icon: "🔄", label: "Backups", value: "Copias diarias automáticas, según el proveedor" },
                   { icon: "📊", label: "Disponibilidad", value: "99,9 % mensual, según la garantía del proveedor" },
-                  { icon: "🛡️", label: "Seguridad", value: "Firewall y anti-malware" },
+                  { icon: "🛡️", label: "Seguridad", value: "Firewall, protección anti-bot y escaneo de malware, según el proveedor" },
                 ].map((spec) => (
                   <div key={spec.label} className="flex items-start gap-2">
                     <span className="text-base shrink-0">{spec.icon}</span>
