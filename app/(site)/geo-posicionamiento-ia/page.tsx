@@ -10,7 +10,7 @@ import { GeoHeroCorte } from "@/components/geo/GeoHeroCorte";
 
 import { BlogBanner } from "@/components/BlogBanner";
 import { GeoOfertas } from "@/components/geo/GeoOfertas";
-import { PRECIO_GEO_SOLO } from "@/lib/black-friday";
+import { PRECIO_GEO_SOLO } from "@/lib/precio-geo-solo";
 export const metadata: Metadata = {
   title: "Agencia GEO: Posicionamiento en IA y ChatGPT",
   description: "Agencia GEO: posicionamiento en IA para que ChatGPT, Gemini, Copilot y el modo IA de Google puedan citar tu empresa. Auditoría, contenido citable y schema.",

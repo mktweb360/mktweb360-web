@@ -8,7 +8,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { alternatesFor } from "@/lib/i18n/routes";
 import { GeoOfertas } from "@/components/geo/GeoOfertas";
-import { PRECIO_GEO_SOLO } from "@/lib/black-friday";
+import { PRECIO_GEO_SOLO } from "@/lib/precio-geo-solo";
 import { GeoHeroCorte } from "@/components/geo/GeoHeroCorte";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
@@ -528,7 +528,7 @@ export default async function GeoPage({ params }: { params: Promise<{ lang: stri
         </div>
       </section>
 
-      <GeoOfertas lang={isEn ? "en" : "fr"} verHref={isEn ? "/en/digital-audit/" : "/fr/audit-digital/"} condHref={isEn ? "/en/seo-pricing/#condiciones-black-friday" : "/fr/tarifs-seo/#condiciones-black-friday"} />
+      <GeoOfertas lang={isEn ? "en" : "fr"} verHref={isEn ? "/en/digital-audit/" : "/fr/audit-digital/"} />
 
       {/* FAQ */}
       <section className="py-16 px-4 bg-gray-50">
