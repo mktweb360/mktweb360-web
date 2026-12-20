@@ -215,14 +215,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                 {(isEn
                   ? [
                       "Impossible attribution — who generated the sale?",
-                      "Low dropshipping margins (10–30%) — commission doesn't cover costs",
+                      "Tight margins in many dropshipping models — a pure commission may not cover costs",
                       "We depend on the client's product quality",
                       "Conflict of interest in every invoice",
                       "No payment guarantee — total financial risk",
                     ]
                   : [
                       "Attribution impossible — qui a généré la vente ?",
-                      "Marges de dropshipping faibles (10-30 %) — la commission ne couvre pas les coûts",
+                      "Marges serrées dans de nombreux modèles de dropshipping — une commission pure peut ne pas couvrir les coûts",
                       "Nous dépendons de la qualité du produit du client",
                       "Conflit d'intérêts à chaque facture",
                       "Sans garantie de paiement — risque financier total",

@@ -49,7 +49,7 @@ export function HostingBanner() {
                   { icon: "🔒", label: "SSL gratuito", value: "Certificado incluido" },
                   { icon: "⚡", label: "Rendimiento", value: "Optimizado para WordPress" },
                   { icon: "🔄", label: "Backups", value: "Diarios automáticos" },
-                  { icon: "📊", label: "Uptime", value: "99,9% garantizado" },
+                  { icon: "📊", label: "Disponibilidad", value: "99,9 % mensual, según la garantía del proveedor" },
                   { icon: "🛡️", label: "Seguridad", value: "Firewall y anti-malware" },
                 ].map((spec) => (
                   <div key={spec.label} className="flex items-start gap-2">
