@@ -33,7 +33,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-09-04",
-  dateModified: "2026-09-04",
+  dateModified: "2026-12-20",
   url: "https://www.mktweb360.com/5-factores-web-inmobiliaria/",
   mainEntityOfPage: "https://www.mktweb360.com/5-factores-web-inmobiliaria/",
   inLanguage: "es-ES",
@@ -43,23 +43,23 @@ const articleSchema = {
 const FAQS = [
   {
     q: "¿Es obligatorio mostrar el certificado energético en la ficha de cada inmueble?",
-    a: "Sí. El Real Decreto 390/2021 obliga a incluir la calificación de eficiencia energética en cualquier soporte publicitario de venta o alquiler, páginas web y portales inmobiliarios incluidos. El certificado debe obtenerse antes de anunciar el inmueble, y la etiqueta energética debe mostrarse de forma visible en el anuncio, no solo entregarse al firmar.",
+    a: "Según el Ministerio para la Transición Ecológica, para ofertar o publicitar un inmueble en venta o alquiler hace falta el certificado de eficiencia energética firmado por un técnico competente, y la publicidad —webs y portales incluidos— debe incluir la calificación energética (etiqueta de la A a la G). Conviene tener el certificado antes de anunciar el inmueble y mostrar la etiqueta de forma visible en el anuncio.",
   },
   {
     q: "¿Necesito cargar mis inmuebles a mano en Idealista o Fotocasa además de en mi web?",
-    a: "No debería. Lo eficiente es que tu web genere un feed XML (formato Avancxml u otro estándar del sector) que se sincronice automáticamente con los portales, de forma que cada inmueble se dé de alta, se actualice o se retire una sola vez, en tu propia web, y se replique solo en el resto de canales.",
+    a: "No debería hacer falta. Lo eficiente es que tu web o tu software de gestión genere un feed de inmuebles que se sincronice con los portales, de forma que cada inmueble se dé de alta, se actualice o se retire una sola vez. Los formatos y condiciones los define cada portal, así que hay que confirmarlos con cada uno.",
   },
   {
     q: "¿Por qué las webs de inmobiliarias suelen ir lentas?",
-    a: "Casi siempre por las fotografías: una ficha de inmueble puede tener 20-30 imágenes en alta resolución sin optimizar. Sin compresión, formatos modernos (WebP/AVIF) y carga diferida (lazy loading), el peso de esas imágenes es el principal responsable de tiempos de carga altos, que penalizan tanto la experiencia del usuario como el posicionamiento en Google.",
+    a: "Con frecuencia por las fotografías: una ficha puede llevar muchas imágenes en alta resolución sin optimizar. Con compresión, formatos modernos (WebP/AVIF) y carga diferida (lazy loading) se reduce ese peso. Google considera «bueno» un LCP de 2,5 segundos o menos en el percentil 75, y se puede medir en Search Console y PageSpeed Insights.",
   },
   {
     q: "¿Qué filtros no pueden faltar en el buscador de propiedades?",
-    a: "Como mínimo: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Son los criterios con los que la mayoría de usuarios empieza a filtrar, y si faltan, el usuario abandona la búsqueda antes de ver ningún resultado.",
+    a: "Como mínimo: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Son criterios habituales para empezar a filtrar; si faltan, es más fácil que el usuario abandone sin ver resultados. Puedes medirlo con analítica (uso de filtros y búsquedas sin resultados).",
   },
   {
     q: "¿Puedo usar en mi web fotos de un inmueble en las que aparecen personas u objetos personales del propietario?",
-    a: "Es recomendable evitarlo salvo autorización expresa del propietario o de las personas que aparecen. La imagen de terceros identificables está protegida y, además, las fotos con objetos personales reducen la capacidad del comprador de proyectarse en la vivienda. Lo habitual es virtual staging o fotografía sin presencia de personas.",
+    a: "Es recomendable evitarlo salvo autorización expresa de las personas que aparecen: la imagen de una persona identificable es un dato personal (RGPD) y está protegida por la Ley Orgánica 1/1982 sobre el derecho a la propia imagen. Lo habitual es fotografiar sin presencia de personas o recurrir a virtual staging, indicando en el anuncio que la imagen está retocada o amueblada digitalmente.",
   },
 ];
 
@@ -92,7 +92,7 @@ export default function FactoresWebInmobiliariaPage() {
             5 factores clave a tener en cuenta en la web de una inmobiliaria
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed">
-            La web de una inmobiliaria vive de la fotografía y del volumen de inmuebles, y eso es exactamente lo que más suele fallar: peso de imagen sin optimizar, carga manual en cada portal y fichas sin la información obligatoria. Estos son los cinco factores que marcan la diferencia.
+            La web de una inmobiliaria vive de la fotografía y del volumen de inmuebles, y ahí suelen aparecer los fallos habituales: peso de imagen sin optimizar, carga manual en cada portal y fichas sin la información obligatoria. Estos son los cinco factores que conviene tener resueltos.
           </p>
           <div className="mt-6 bg-gray-50 border-l-4 border-accent-500 rounded-r-xl p-5">
             <p className="font-semibold text-primary-700 mb-2">En resumen: los 5 factores clave</p>
@@ -123,12 +123,12 @@ export default function FactoresWebInmobiliariaPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">1. Certificado de eficiencia energética en cada ficha</h2>
           <p>
-            El Real Decreto 390/2021 obliga a incluir la calificación de eficiencia energética en cualquier soporte publicitario de venta o alquiler de un inmueble —web y portales incluidos— y establece que el certificado debe obtenerse antes de anunciarlo, no después. En la práctica, esto significa que la ficha de cada inmueble en tu web necesita un campo obligatorio y visible para la etiqueta energética (de la A a la G), y que el proceso de alta de un inmueble debe bloquear la publicación si ese dato falta. No es un detalle estético: es un requisito legal que aplica tanto a particulares como a empresas inmobiliarias.
+            El Real Decreto 390/2021 regula la certificación de eficiencia energética de los edificios. Según el Ministerio para la Transición Ecológica, para ofertar o publicitar un inmueble en venta o alquiler hace falta el certificado firmado por un técnico competente, y la publicidad —agencias, webs, portales, catálogos o prensa— debe incluir la calificación energética. En la práctica, esto significa que la ficha de cada inmueble necesita un campo obligatorio y visible para la etiqueta (de la A a la G) y que el alta de un inmueble debería bloquear la publicación si ese dato falta. El Ministerio permite adaptar el tamaño de la etiqueta si se mantienen el formato, las proporciones y la legibilidad, y en portales basta con mostrar las escalas y los valores. No es un detalle estético: es un requisito legal que afecta tanto a particulares como a inmobiliarias. Las sanciones y los matices por comunidad autónoma no los hemos verificado aquí: consúltalos con tu comunidad.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">2. Sindicación automática con los portales</h2>
           <p>
-            Cargar cada inmueble a mano en la web, en Idealista, en Fotocasa y en Habitaclia multiplica el trabajo y multiplica el riesgo de que un inmueble aparezca desactualizado en algún canal —vendido en la web pero disponible todavía en un portal—. La solución técnica correcta es que la web genere un feed XML (formato Avancxml u otro estándar del sector) que se sincronice automáticamente con cada portal: un inmueble se da de alta, se actualiza de precio o se retira una sola vez, en la propia web, y el cambio se replica solo en el resto de canales.
+            Cargar cada inmueble a mano en la web y en cada portal (Idealista, Fotocasa, Habitaclia…) multiplica el trabajo y el riesgo de que un inmueble aparezca desactualizado en algún canal —vendido en la web pero disponible todavía en un portal—. La solución técnica habitual es que la web (o el software de gestión inmobiliaria) genere un feed de inmuebles que se sincronice con los portales: se da de alta, se actualiza de precio o se retira una sola vez y el cambio se replica en el resto. Los formatos y condiciones de integración los define cada portal y cambian con el tiempo, por lo que hay que confirmarlos con cada uno antes de diseñar la integración.
           </p>
 
           <div className="bg-primary-50 rounded-xl p-6 border border-primary-100">
@@ -141,19 +141,19 @@ export default function FactoresWebInmobiliariaPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">3. Velocidad de carga con fotografía pesada</h2>
           <p>
-            Una ficha de inmueble puede tener entre 20 y 30 fotografías en alta resolución, y ese volumen de imagen sin optimizar es, con diferencia, el principal responsable de que las webs inmobiliarias vayan lentas. La solución no es reducir la calidad de las fotos —son el elemento que más vende— sino optimizar el formato (WebP o AVIF en lugar de JPG sin comprimir), servir tamaños distintos según el dispositivo y cargar las imágenes de forma diferida (lazy loading) para que solo se descarguen las que el usuario realmente ve. Una ficha que tarda más de tres segundos en mostrar las fotos pierde usuarios antes de que lleguen a valorar el inmueble.
+            Una ficha de inmueble suele llevar muchas fotografías en alta resolución, y ese volumen de imagen sin optimizar es una causa muy frecuente de que las webs inmobiliarias vayan lentas. La solución no es reducir la calidad de las fotos —son el elemento que más vende— sino optimizar el formato (WebP o AVIF en lugar de JPG sin comprimir), servir tamaños distintos según el dispositivo y cargar de forma diferida (lazy loading) las que no se ven al entrar, cuidando que la primera imagen visible no se retrase. Como referencia objetiva, Google considera «bueno» un Largest Contentful Paint (LCP) de 2,5 segundos o menos, medido en el percentil 75 de las cargas; se puede comprobar en Search Console (Core Web Vitals) o con PageSpeed Insights.
           </p>
 
           <OfferBannerWebSeo />
 
           <h2 className="text-2xl font-bold text-primary-600">4. Buscador avanzado de propiedades</h2>
           <p>
-            El buscador es la puerta de entrada real al catálogo, y necesita como mínimo los filtros con los que empieza a decidir cualquier usuario: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Un buscador que obliga a abrir inmuebles uno por uno para descubrir el precio, o que no permite combinar zona y presupuesto, genera abandono inmediato. La experiencia de filtrado es, para una inmobiliaria, lo que el catálogo de producto es para una tienda online: el elemento de conversión más importante de toda la web.
+            El buscador es la puerta de entrada al catálogo y conviene que ofrezca como mínimo los filtros con los que se suele empezar a decidir: zona o localidad, tipo de operación (venta o alquiler), rango de precio, número de habitaciones y metros cuadrados. Un buscador que obliga a abrir los inmuebles uno por uno para descubrir el precio, o que no permite combinar zona y presupuesto, aumenta el abandono. No tenemos un dato propio de cuánto: se puede medir en analítica (uso de filtros, búsquedas sin resultados). La experiencia de filtrado cumple, para una inmobiliaria, un papel parecido al del catálogo de producto en una tienda online.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">5. Captación de leads cualificados por inmueble</h2>
           <p>
-            Un formulario genérico de "contacto" al final de la web capta muchos menos leads que un formulario específico en cada ficha de inmueble ("Solicitar visita a este piso", con el inmueble ya identificado). Ese contexto reduce la fricción, mejora la calidad del lead —el comercial sabe exactamente qué inmueble interesa antes de descolgar el teléfono— y permite medir qué inmuebles generan más interés real, información que también sirve para ajustar precio o estrategia de venta. La captación por inmueble, no genérica, es lo que convierte tráfico en visitas concertadas.
+            Un formulario de «contacto» genérico al final de la web suele captar menos que uno específico en cada ficha de inmueble («Solicitar visita a este piso», con el inmueble ya identificado). Ese contexto reduce la fricción, mejora la calidad del lead —el comercial sabe qué inmueble interesa antes de descolgar el teléfono— y permite medir qué inmuebles generan más interés, información útil para ajustar precio o estrategia de venta. Para saber cuánto mejora en tu caso, mide las solicitudes por ficha antes y después. Como todo formulario, lleva primera capa informativa de protección de datos (RGPD) y, para comunicaciones comerciales, una casilla separada.
           </p>
 
           <section className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center py-2">
@@ -205,6 +205,18 @@ export default function FactoresWebInmobiliariaPage() {
               </details>
             ))}
           </div>
+
+
+          <section aria-labelledby="fuentes-inmobiliaria" className="pt-2">
+            <h2 id="fuentes-inmobiliaria" className="text-xl font-bold text-primary-600 mb-2">Fuentes consultadas</h2>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600">
+              <li><a href="https://www.miteco.gob.es/es/energia/eficiencia/certificacion-energetica/real-decreto-390-2021.html" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">Ministerio para la Transición Ecológica — Real Decreto 390/2021, certificación energética de edificios</a> (certificado y etiqueta en la publicidad).</li>
+              <li><a href="https://boe.es/buscar/act.php?id=BOE-A-2021-9176" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">BOE — Real Decreto 390/2021, procedimiento básico para la certificación de la eficiencia energética de los edificios</a>.</li>
+              <li><a href="https://web.dev/articles/lcp" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">web.dev — Largest Contentful Paint (LCP): umbrales y qué mide</a>.</li>
+              <li><a href="https://www.boe.es/eli/es/lo/1982/05/05/1" className="text-accent-500 hover:underline" target="_blank" rel="noopener noreferrer">BOE — Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad y a la propia imagen</a>.</li>
+            </ul>
+            <p className="text-xs text-gray-500 mt-2">Contenido informativo, no asesoramiento jurídico. Última revisión de fuentes: 20 de diciembre de 2026.</p>
+          </section>
 
           <p className="text-sm text-gray-500 pt-4">
             Servicios relacionados: <Link href="/diseno-de-paginas-web/paginas-corporativas/" className="text-accent-500 hover:underline">Diseño Web Corporativo</Link> · <Link href="/seo-posicionamiento-web-organico/" className="text-accent-500 hover:underline">SEO Posicionamiento Web</Link>
