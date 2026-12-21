@@ -55,6 +55,49 @@ export function normalize(s: string): string {
     .trim();
 }
 
+// ── Web del visitante ───────────────────────────────────────────────────────
+
+export interface Website { host: string; url: string; plataforma: boolean }
+
+/** Redes y plataformas: su dominio a secas no es la web del negocio (sí lo es un subdominio, como negocio.wixsite.com). */
+const PLATAFORMAS = new Set(
+  ("wix.com wixsite.com wordpress.com wordpress.org shopify.com squarespace.com webnode.es webnode.com blogspot.com google.com google.es " +
+    "instagram.com facebook.com tiktok.com linkedin.com es.linkedin.com youtube.com x.com twitter.com pinterest.com pinterest.es " +
+    "wa.me whatsapp.com linktr.ee g.page maps.app.goo.gl chatgpt.com openai.com").split(" "),
+);
+const PROPIOS = /(^|\.)(mktweb360\.com|mktos360\.app)$/;
+const RX_EMAIL = /[^\s@]+@[^\s@]+\.[^\s@]{2,}/g;
+const RX_WEB = /(?:https?:\/\/)?((?:[\p{L}\p{N}](?:[\p{L}\p{N}-]*[\p{L}\p{N}])?\.)+(\p{L}{2,}))(?::\d+)?(\/[^\s,;)»"]*)?/giu;
+/** En texto libre solo valen terminaciones habituales: «presupuesto.gracias» no es una web. */
+const TLD = new Set("com es net org eu info biz cat gal eus fr uk it pt de ch be ad us mx ar co cl pe io ai app dev me tv online shop store site website tienda agency studio design pro club blog madrid barcelona".split(" "));
+
+function webs(text: string, soloHabituales: boolean): Website[] {
+  const out: Website[] = [];
+  for (const m of text.replace(RX_EMAIL, " ").matchAll(RX_WEB)) {
+    const tld = m[2];
+    // «Uso Wix.Es que…»: punto sin espacio y mayúscula de inicio de frase, no un dominio.
+    if (soloHabituales && (!TLD.has(tld.toLowerCase()) || /^\p{Lu}\p{Ll}/u.test(tld))) continue;
+    const host = m[1].toLowerCase().replace(/^www\./, "");
+    if (!host.includes(".") || PROPIOS.test(host)) continue;
+    out.push({ host, url: m[1].toLowerCase() + (m[3] ?? "").replace(/[/.!?]+$/, ""), plataforma: PLATAFORMAS.has(host) });
+  }
+  return out;
+}
+/** Web escrita en el campo del formulario (cualquier terminación). */
+export const parseWebsite = (field: string): Website | null => webs(field, false)[0] ?? null;
+/** Web del negocio mencionada en un mensaje del chat; sin contar redes ni plataformas. */
+export const findWebsite = (text: string): Website | null => webs(text, true).filter((w) => !w.plataforma).at(-1) ?? null;
+/** ¿Se puede enviar el formulario con este valor? Vacío o «no tengo» valen, salvo en la auditoría, que necesita una web. */
+export function websiteFieldOk(field: string, obligatoria: boolean): boolean {
+  const w = parseWebsite(field);
+  if (obligatoria) return !!w && !w.plataforma;
+  return !!w || !field.trim() || /^(no|non|not|none|ninguna|aucun|aun no|todavia|pas)\b/.test(normalize(field));
+}
+/** Respuesta breve a una pregunta del asistente («no tengo», «Málaga»): no es un mensaje fuera de ámbito. */
+export function respuestaBreve(text: string, anterior: string | undefined): boolean {
+  return !!anterior?.includes("?") && !/[?¿]/.test(text) && normalize(text).split(" ").length <= 6;
+}
+
 // ── Clasificación del mensaje (capa 2, sin IA) ─────────────────────────────
 
 const RX_INJECTION =
@@ -87,7 +130,8 @@ export function classify(text: string): { intent: Intent; business: boolean } {
   const raw = text.trim();
   if (raw.length > LIMITS.maxChars) return { intent: "too_long", business: false };
   const t = normalize(raw);
-  const business = RX_BUSINESS.test(t);
+  // Dar la dirección de su web es una señal de negocio, aunque el mensaje no diga nada más.
+  const business = RX_BUSINESS.test(t) || !!findWebsite(raw);
   if (RX_INJECTION.test(raw) || RX_INJECTION.test(t)) return { intent: "injection", business: false };
   const quoteWord = /\b(presupuesto|propuesta|devis|quote)\b/.test(t);
   if (RX_THIRD_PARTY.test(t) && !quoteWord) return { intent: "third_party", business };
