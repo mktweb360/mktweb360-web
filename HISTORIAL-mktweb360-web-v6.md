@@ -85,3 +85,5 @@ La PR #55 se quedó atrás respecto a main (Toledo consolidado, ciudades retirad
 - OK de José al dato (21/12/2026); los siguientes se añadirán según aparezcan casos.
 - Casilla opcional en el formulario del chat (ES/EN/FR), la IA la pregunta al cualificar, línea «Zona:» en el email y apartado 2.4 de la política de privacidad.
 - MktOS no guarda el texto del mensaje en la ficha (`buildNoteBody` de `web-lead.ts`): la zona, la necesidad y la conversación solo llegan por email, salvo en la auditoría gratuita, donde el mensaje queda en el expediente.
+- Wix: José confirma (21/12/2026) que se trabaja con cualquier plataforma, Wix incluida; los cambios se presupuestan según el tiempo que llevan. Añadido a las reglas de la IA.
+- Idioma: en la web publicada la IA contestó en español a un mensaje en francés; ahora recibe el idioma de la página. Falta verificarlo con la IA real tras publicar.
