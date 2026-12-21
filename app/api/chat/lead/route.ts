@@ -4,6 +4,7 @@
 import { after, NextRequest, NextResponse } from "next/server";
 import { randomUUID } from "crypto";
 
+import { findWebsite, parseWebsite } from "@/lib/chatbot/core";
 import { readState } from "@/lib/chatbot/engine";
 import { sendEvent, sidHash } from "@/lib/chatbot/telemetry";
 import { CONSENT_COMERCIAL, consentLang } from "@/lib/consent-texts";
@@ -42,6 +43,10 @@ export async function POST(req: NextRequest) {
   const email = str(b.email, 160);
   const telefono = str(b.phone, 40);
   const negocio = str(b.business, 200);
+  const webTexto = str(b.website, 200);
+  // Las pestañas abiertas antes de este cambio mandan la web dentro de «business».
+  const web = parseWebsite(webTexto) ?? findWebsite(negocio);
+  const dominio = web && !web.plataforma ? web.host : "";
   const necesidad = str(b.need, 800);
   const preferencia = ["llamada", "email", "whatsapp"].includes(String(b.preference)) ? String(b.preference) : "email";
   const franja = str(b.slot, 120);
@@ -59,9 +64,12 @@ export async function POST(req: NextRequest) {
   if ((preferencia === "llamada" || preferencia === "whatsapp") && !telefono)
     return NextResponse.json({ error: "Para llamarte o escribirte por WhatsApp necesito tu teléfono." }, { status: 400 });
 
+  if (tipo === "auditoria" && !dominio)
+    return NextResponse.json({ error: "Para preparar la auditoría necesito la dirección de tu web (por ejemplo, tunegocio.com)." }, { status: 400 });
+
   const id = randomUUID();
   // Antispam (lib/antispam.ts): campo trampa → descarte; sospechoso → solo email marcado, sin oportunidad en MktOS.
-  const spam = checkSpam({ honeypot: b._hp, startedAt: b._ts, texts: [nombre, negocio, necesidad], domains: [email.split("@")[1] ?? ""] });
+  const spam = checkSpam({ honeypot: b._hp, startedAt: b._ts, texts: [nombre, negocio, necesidad], domains: [email.split("@")[1] ?? "", dominio] });
   if (spam.level === "bot") return NextResponse.json({ ok: true, id });
   const suspicious = spam.level === "sospechoso";
   if (suspicious) console.warn("[chat/lead] Posible spam:", { reasons: spam.reasons });
@@ -77,6 +85,7 @@ export async function POST(req: NextRequest) {
   const mensaje = [
     `${urgente ? "URGENTE: quiere que le llames lo antes posible.\n" : ""}Solicitud desde el asistente de la web (${tipo === "presupuesto" ? "pide presupuesto" : tipo === "auditoria" ? "pide la auditoría gratuita" : "quiere hablar con José"}).`,
     negocio && `Negocio: ${negocio}`,
+    `Web: ${web?.url || webTexto || "no la ha indicado"}`,
     necesidad && `Necesidad: ${necesidad}`,
     `Prefiere: ${preferencia}${franja ? ` · ${franja}` : ""}`,
     pagina && `Página: ${pagina}`,
@@ -94,11 +103,11 @@ export async function POST(req: NextRequest) {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-webhook-secret": secret },
         body: JSON.stringify({
-          nombre, email, telefono, empresa: negocio, sector: "",
+          nombre, email, telefono, empresa: negocio, sector: "", dominio: dominio || undefined,
           canal: "web-chatbot", oferta: urgente ? "llamada-urgente" : tipo === "presupuesto" ? "presupuesto-chatbot" : tipo === "auditoria" ? "auditoria-seo-geo-gratuita" : "general",
           opcionPago: "", mensaje, fichaGoogle: "",
           // Auditoría gratuita: MktOS abre el expediente con la web indicada.
-          ...(tipo === "auditoria" ? { web: (negocio.match(/(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?/i)?.[0] ?? "") } : {}),
+          ...(tipo === "auditoria" ? { web: web?.url ?? "" } : {}),
           consentimientoComercial: marketing,
           ...(marketing
             ? { consentimientoComercialTexto: CONSENT_COMERCIAL[lang], idioma: lang, pagina, clientIp: ip, userAgent: req.headers.get("user-agent") ?? "" }

@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 
 import { TXT, bubbleFor, pick } from "@/lib/chatbot/texts";
 import { ctxOf, openingChips, type Chip, type ChipId } from "@/lib/chatbot/funnel";
-import type { Lang } from "@/lib/chatbot/core";
+import { findWebsite, websiteFieldOk, type Lang } from "@/lib/chatbot/core";
 import { CONSENT_COMERCIAL } from "@/lib/consent-texts";
 import { trackLead } from "@/lib/track";
 
@@ -28,34 +28,34 @@ const UI: Record<Lang, Record<string, string>> = {
   es: {
     open: "Abrir el asistente", close: "Cerrar", title: "Asistente Mkt Web 360", sub: "IA · te responde al momento",
     placeholder: "Escribe tu pregunta…", send: "Enviar", quote: "Pedir presupuesto", human: "Hablar con José",
-    name: "Nombre", email: "Email", phone: "Teléfono", business: "Tu negocio (sector y web, si tienes)", need: "¿Qué te gustaría conseguir?",
+    name: "Nombre", email: "Email", phone: "Teléfono", business: "Nombre de tu negocio y a qué se dedica", need: "¿Qué te gustaría conseguir?",
     pref: "¿Cómo prefieres que te contactemos?", llamada: "Llamada", whatsapp: "WhatsApp", slot: "Mejor momento para llamarte (opcional)",
     gdpr: "He leído la información sobre privacidad y acepto que Mkt Web 360 trate mis datos para responder a mi solicitud.",
     privacy: "Responsable: Mkt Web 360 SLU. Finalidad: responder a tu solicitud y preparar tu propuesta (medidas precontractuales a tu petición). Se envía la conversación de este chat junto con tus datos. Puedes ejercer tus derechos en info@mktweb360.com.",
     privacyLink: "Política de privacidad", submit: "Enviar mis datos", sending: "Enviando…", error: "No se ha podido enviar. Prueba otra vez o escríbenos por WhatsApp al 622 74 89 87.",
-    audit: "Pedir la auditoría gratuita", callme: "Que me llaméis", pickSlot: "Elige un hueco para la llamada (hora de España)", asap: "Lo antes posible", asapDone: "¡Hecho! José ya tiene el aviso en el móvil y te llamará lo antes posible.", booked: "¡Hecho! Llamada reservada para el", bookedTail: "José te llamará al teléfono que nos has dejado.", site: "Tu web (dirección) y tu sector",
+    audit: "Pedir la auditoría gratuita", callme: "Que me llaméis", pickSlot: "Elige un hueco para la llamada (hora de España)", asap: "Lo antes posible", asapDone: "¡Hecho! José ya tiene el aviso en el móvil y te llamará lo antes posible.", booked: "¡Hecho! Llamada reservada para el", bookedTail: "José te llamará al teléfono que nos has dejado.", site: "Dirección de tu web, p. ej. tunegocio.com", optional: "(opcional)", siteError: "Escribe la dirección de tu web así: tunegocio.com.", siteEmpty: "Si no tienes web, deja el campo vacío.",
     whats: "WhatsApp 622 74 89 87", call: "Llamar", mail: "info@mktweb360.com", restart: "Empezar de nuevo",
   },
   en: {
     open: "Open the assistant", close: "Close", title: "Mkt Web 360 assistant", sub: "AI · instant replies",
     placeholder: "Type your question…", send: "Send", quote: "Request a quote", human: "Talk to José",
-    name: "Name", email: "Email", phone: "Phone", business: "Your business (sector and website, if any)", need: "What would you like to achieve?",
+    name: "Name", email: "Email", phone: "Phone", business: "Your business name and what it does", need: "What would you like to achieve?",
     pref: "How should we contact you?", llamada: "Phone call", whatsapp: "WhatsApp", slot: "Best time to call you (optional)",
     gdpr: "I have read the privacy information and agree to Mkt Web 360 processing my data to answer my request.",
     privacy: "Controller: Mkt Web 360 SLU. Purpose: answering your request and preparing your proposal (pre-contractual steps at your request). This chat conversation is sent with your details. Exercise your rights at info@mktweb360.com.",
     privacyLink: "Privacy policy", submit: "Send my details", sending: "Sending…", error: "Couldn't send. Try again or message us on WhatsApp at +34 622 74 89 87.",
-    audit: "Request the free audit", callme: "Call me", pickSlot: "Pick a time for the call (Spain time)", asap: "As soon as possible", asapDone: "Done! José has the alert on his phone and will call you as soon as possible.", booked: "Done! Call booked for", bookedTail: "José will call you on the number you left.", site: "Your website (address) and sector",
+    audit: "Request the free audit", callme: "Call me", pickSlot: "Pick a time for the call (Spain time)", asap: "As soon as possible", asapDone: "Done! José has the alert on his phone and will call you as soon as possible.", booked: "Done! Call booked for", bookedTail: "José will call you on the number you left.", site: "Your website address, e.g. yourbusiness.com", optional: "(optional)", siteError: "Please write your website address like this: yourbusiness.com.", siteEmpty: "If you don't have one, leave the field empty.",
     whats: "WhatsApp +34 622 74 89 87", call: "Call", mail: "info@mktweb360.com", restart: "Start again",
   },
   fr: {
     open: "Ouvrir l'assistant", close: "Fermer", title: "Assistant Mkt Web 360", sub: "IA · réponse immédiate",
     placeholder: "Écrivez votre question…", send: "Envoyer", quote: "Demander un devis", human: "Parler à José",
-    name: "Nom", email: "Email", phone: "Téléphone", business: "Votre activité (secteur et site web)", need: "Qu'aimeriez-vous obtenir ?",
+    name: "Nom", email: "Email", phone: "Téléphone", business: "Nom de votre entreprise et son activité", need: "Qu'aimeriez-vous obtenir ?",
     pref: "Comment préférez-vous être contacté ?", llamada: "Appel", whatsapp: "WhatsApp", slot: "Meilleur moment pour vous appeler (facultatif)",
     gdpr: "J'ai lu les informations sur la confidentialité et j'accepte que Mkt Web 360 traite mes données pour répondre à ma demande.",
     privacy: "Responsable : Mkt Web 360 SLU. Finalité : répondre à votre demande et préparer votre proposition. La conversation de ce chat est envoyée avec vos coordonnées. Vos droits : info@mktweb360.com.",
     privacyLink: "Politique de confidentialité", submit: "Envoyer mes coordonnées", sending: "Envoi…", error: "Échec de l'envoi. Réessayez ou écrivez-nous sur WhatsApp au +34 622 74 89 87.",
-    audit: "Demander l'audit gratuit", callme: "Rappelez-moi", pickSlot: "Choisissez un créneau (heure d'Espagne)", asap: "Dès que possible", asapDone: "C'est fait ! José a reçu l'alerte et vous appellera dès que possible.", booked: "C'est fait ! Appel réservé pour le", bookedTail: "José vous appellera au numéro indiqué.", site: "Votre site (adresse) et votre secteur",
+    audit: "Demander l'audit gratuit", callme: "Rappelez-moi", pickSlot: "Choisissez un créneau (heure d'Espagne)", asap: "Dès que possible", asapDone: "C'est fait ! José a reçu l'alerte et vous appellera dès que possible.", booked: "C'est fait ! Appel réservé pour le", bookedTail: "José vous appellera au numéro indiqué.", site: "Adresse de votre site, p. ex. votreentreprise.com", optional: "(facultatif)", siteError: "Écrivez l'adresse de votre site ainsi : votreentreprise.com.", siteEmpty: "Si vous n'en avez pas, laissez le champ vide.",
     whats: "WhatsApp +34 622 74 89 87", call: "Appeler", mail: "info@mktweb360.com", restart: "Recommencer",
   },
 };
@@ -270,7 +270,8 @@ function LeadForm({ kind, t, lang, token, transcript, page, onDone, onCancel }: 
   kind: FormKind; t: Record<string, string>; lang: Lang; token: string | null; transcript: Msg[]; page: string;
   onDone: (ok: boolean, reserva?: string) => void; onCancel: () => void;
 }) {
-  const [v, setV] = useState({ name: "", email: "", phone: "", business: "", need: "", preference: kind === "llamada" ? "llamada" : "email", slot: "", gdpr: false, marketing: false, _hp: "" });
+  // Si ya ha escrito la dirección de su web en el chat, no se le pide otra vez.
+  const [v, setV] = useState(() => ({ name: "", email: "", phone: "", business: "", website: findWebsite(transcript.filter((m) => m.role === "user").map((m) => m.content).join("\n"))?.url ?? "", need: "", preference: kind === "llamada" ? "llamada" : "email", slot: "", gdpr: false, marketing: false, _hp: "" }));
   // Momento en que se abre el formulario del chat (antispam en el servidor).
   const [startedAt] = useState(() => Date.now());
   const [st, setSt] = useState<"idle" | "sending" | "error">("idle");
@@ -285,10 +286,16 @@ function LeadForm({ kind, t, lang, token, transcript, page, onDone, onCancel }: 
   const fmtSlot = (iso: string) => new Intl.DateTimeFormat(lang === "es" ? "es-ES" : lang === "fr" ? "fr-FR" : "en-GB", { timeZone: "Europe/Madrid", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
   const [err, setErr] = useState("");
   const set = (k: string, val: string | boolean) => setV((x) => ({ ...x, [k]: val }));
+  const siteLabel = kind === "auditoria" ? t.site : `${t.site} ${t.optional}`;
   const field = "w-full rounded-lg border border-gray-300 px-3 py-2 text-base sm:text-[14px] outline-none focus:border-[#f97316]";
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
+    if (!websiteFieldOk(v.website, kind === "auditoria")) {
+      setErr(kind === "auditoria" ? t.siteError : `${t.siteError} ${t.siteEmpty}`); setSt("error");
+      document.getElementById("mw360-l-website")?.focus();
+      return;
+    }
     setSt("sending"); setErr("");
     try {
       const utm = new URLSearchParams(window.location.search);
@@ -309,7 +316,9 @@ function LeadForm({ kind, t, lang, token, transcript, page, onDone, onCancel }: 
       <input id="mw360-l-email" aria-label={t.email} required type="email" placeholder={t.email} value={v.email} onChange={(e) => set("email", e.target.value)} className={field} autoComplete="email" />
       <input id="mw360-l-phone" aria-label={t.phone} type="tel" placeholder={t.phone} value={v.phone} onChange={(e) => set("phone", e.target.value)} className={field} autoComplete="tel"
         required={v.preference !== "email"} />
-      <input id="mw360-l-business" aria-label={kind === "auditoria" ? t.site : t.business} placeholder={kind === "auditoria" ? t.site : t.business} value={v.business} onChange={(e) => set("business", e.target.value)} className={field} />
+      <input id="mw360-l-business" aria-label={t.business} placeholder={t.business} value={v.business} onChange={(e) => set("business", e.target.value)} className={field} autoComplete="organization" />
+      <input id="mw360-l-website" aria-label={siteLabel} placeholder={siteLabel} value={v.website} onChange={(e) => set("website", e.target.value)} className={field}
+        required={kind === "auditoria"} inputMode="url" autoComplete="url" autoCapitalize="none" spellCheck={false} maxLength={200} />
       {(kind === "presupuesto" || kind === "auditoria") && <textarea id="mw360-l-need" aria-label={t.need} placeholder={t.need} value={v.need} onChange={(e) => set("need", e.target.value)} className={field} rows={2} />}
       <fieldset className="space-y-1">
         <legend className="text-[12.5px] text-gray-600">{t.pref}</legend>

@@ -89,6 +89,22 @@ t("valida: SEO Local 199 rechazado", !core.validateAiReply("El SEO Local cuesta 
 t("valida: chatbot 299 €/mes rechazado", !core.validateAiReply("Un chatbot cuesta 299 €/mes.", okImp).ok);
 t("kb: ninguna FAQ de servicio cita un precio que no sea de oferta", kb.faqs.filter((f) => f.tipo === "servicio").every((f) => core.amounts(f.a).every((n) => okImp.has(n))));
 t("kb: páginas de servicio sin precio propio en la descripción", kb.paginas.filter((p) => !/oferta|tienda-online|landing|diseno-web-toledo|diseno-web-tienda-online|diseno-de-paginas-web|cuota|metodos-pago|cuanto-cuesta|herramientas|hosting|cost|how-much/.test(p.ruta)).every((p) => core.amounts(p.description || "").every((n) => okImp.has(n))));
+// ── Web del visitante (21/12/2026, a raíz del lead Pomiser: tenía web en Wix y el asistente no pidió la dirección) ──
+const fw = (s) => core.findWebsite(s)?.url ?? null;
+t("web: dominio suelto", fw("es pomiser.com") === "pomiser.com");
+t("web: con www, ruta y punto final", fw("Mira https://www.Pomiser.com/servicios/.") === "www.pomiser.com/servicios");
+t("web: host sin www", core.findWebsite("www.pomiser.com").host === "pomiser.com");
+t("web: .es en mitad de frase", fw("mi web es talleres-lopez.es y quiero más clientes") === "talleres-lopez.es");
+t("web: subdominio de Wix sí", fw("es pomiser.wixsite.com/inicio") === "pomiser.wixsite.com/inicio");
+t("web: la plataforma no es su web", fw("la tengo en wix.com") === null && fw("instagram.com/pomiser") === null);
+t("web: un email no es una web", fw("escríbeme a ofertas@pomiser.com") === null);
+t("web: falta el espacio tras el punto", fw("Trabajáis con Wix.Es que ya tengo una") === null && fw("quiero presupuesto.gracias") === null);
+t("web: la nuestra no cuenta", fw("he visto www.mktweb360.com") === null);
+t("web: solo la dirección es señal de negocio", core.classify("www.pomiser.com").business === true);
+t("campo web: «Si» no vale", !core.websiteFieldOk("Si", false) && !core.websiteFieldOk("pomiser", false));
+t("campo web: vacío, «no tengo», Instagram o dominio valen", ["", "No tengo", "aún no", "instagram.com/pomiser", "pomiser.malaga"].every((x) => core.websiteFieldOk(x, false)));
+t("campo web: la auditoría la exige", !core.websiteFieldOk("", true) && !core.websiteFieldOk("instagram.com/x", true) && core.websiteFieldOk("pomiser.com", true));
+t("respuesta breve a una pregunta", core.respuestaBreve("no tengo", "¿Cuál es la dirección de tu web?") && !core.respuestaBreve("¿quién ganó la liga?", "¿Tienes web?") && !core.respuestaBreve("no tengo", "Gracias."));
 console.log(`check-chatbot: ${ok} correctas, ${ko} fallidas · KB ${kb.faqs.length} FAQs`);
 if (r1) console.log("  web sola:", r1.score.toFixed(2), "| corporativa:", r2?.score.toFixed(2), "| paella:", r3?.score?.toFixed(2) ?? "-");
 process.exit(ko ? 1 : 0);

@@ -71,3 +71,12 @@ La PR #55 se quedó atrás respecto a main (Toledo consolidado, ciudades retirad
 - Retirados: modalidad con permanencia de 6 meses y penalización del 50 % por baja anticipada; la oferta deja de decir «permanente».
 - `scripts/check-precios.mjs`: las páginas de GEO y los dos componentes nuevos pasan a la lista de páginas de oferta (llevan precio y schema Offer). `scripts/check-chatbot.mjs`: ahora el asistente puede citar los importes de campaña y habituales (12 importes); la prueba «199 rechazado» pasa a «299 rechazado». `tsconfig.json`: `allowImportingTsExtensions` (lib/ofertas.ts importa lib/black-friday.ts con extensión para que lo lean las pruebas con node).
 - Pendiente: OK de José para fusionar a `main`; crear en el catálogo de MktOS el plan «GEO solo 99 €/mes» y las promociones (hoy los importes de campaña viven en `lib/black-friday.ts`, no en el catálogo); aviso automático de MktOS un mes antes de que acabe el periodo de cada cliente (tarea de MktOS); retirar todo el 01/12/2026 si no se amplía (skill gestion-campanas-temporales); revisar a mano `public/llms*.txt` y las FAQ de `kb.json` si se amplía.
+
+## SESIÓN 21/12/2026: el asistente pide la web del visitante (rama `feat/asistente-pide-web`) — SIN PUBLICAR
+
+- Origen: lead de Pomiser. Tenía web en Wix y el asistente no le pidió la dirección. El campo «Tu negocio (sector y web, si tienes)» mezclaba dos datos y llegó «Si».
+- Formulario del chat (ES/EN/FR): «Nombre de tu negocio y a qué se dedica» y, aparte, la dirección de la web. Obligatoria en la auditoría gratuita, opcional en el resto. Si ya la ha escrito en el chat, sale rellena.
+- Conversación: si dice que tiene web y no da la dirección, la IA la pide en el siguiente mensaje. Contestar solo con la dirección, o con pocas palabras a una pregunta del asistente («no tengo»), ya no cuenta como fuera de ámbito.
+- Lead: línea «Web:» en el email y `dominio` en el webhook `web-lead` (dominio de la oportunidad y web de la cuenta en MktOS; la cuenta pasa a llamarse como el dominio).
+- Privacidad: la dirección se quita del registro seudonimizado y se añade al apartado 2.4 de la política.
+- Pruebas: `chatbot:check` 79/79, tipos, lint, i18n, precios, build y `check:seo` (434 URLs, 0 fallos). Probado en navegador con MktOS, el correo y la IA simulados. Sin probar: la redacción real de la IA (no hay clave en local).
