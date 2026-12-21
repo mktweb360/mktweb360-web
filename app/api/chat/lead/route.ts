@@ -47,6 +47,7 @@ export async function POST(req: NextRequest) {
   // Las pestañas abiertas antes de este cambio mandan la web dentro de «business».
   const web = parseWebsite(webTexto) ?? findWebsite(negocio);
   const dominio = web && !web.plataforma ? web.host : "";
+  const zona = str(b.area, 120);
   const necesidad = str(b.need, 800);
   const preferencia = ["llamada", "email", "whatsapp"].includes(String(b.preference)) ? String(b.preference) : "email";
   const franja = str(b.slot, 120);
@@ -69,7 +70,7 @@ export async function POST(req: NextRequest) {
 
   const id = randomUUID();
   // Antispam (lib/antispam.ts): campo trampa → descarte; sospechoso → solo email marcado, sin oportunidad en MktOS.
-  const spam = checkSpam({ honeypot: b._hp, startedAt: b._ts, texts: [nombre, negocio, necesidad], domains: [email.split("@")[1] ?? "", dominio] });
+  const spam = checkSpam({ honeypot: b._hp, startedAt: b._ts, texts: [nombre, negocio, zona, necesidad], domains: [email.split("@")[1] ?? "", dominio] });
   if (spam.level === "bot") return NextResponse.json({ ok: true, id });
   const suspicious = spam.level === "sospechoso";
   if (suspicious) console.warn("[chat/lead] Posible spam:", { reasons: spam.reasons });
@@ -86,6 +87,7 @@ export async function POST(req: NextRequest) {
     `${urgente ? "URGENTE: quiere que le llames lo antes posible.\n" : ""}Solicitud desde el asistente de la web (${tipo === "presupuesto" ? "pide presupuesto" : tipo === "auditoria" ? "pide la auditoría gratuita" : "quiere hablar con José"}).`,
     negocio && `Negocio: ${negocio}`,
     `Web: ${web?.url || webTexto || "no la ha indicado"}`,
+    zona && `Zona: ${zona}`,
     necesidad && `Necesidad: ${necesidad}`,
     `Prefiere: ${preferencia}${franja ? ` · ${franja}` : ""}`,
     pagina && `Página: ${pagina}`,

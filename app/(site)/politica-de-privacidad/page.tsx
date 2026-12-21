@@ -63,7 +63,7 @@ export default function PrivacidadPage() {
               <ul className="list-disc pl-6 mb-1 space-y-1">
                 <li><strong>Mensajes del chat:</strong> se usan para responderle. Sin cuenta ni cookies de seguimiento: la conversación se guarda solo en su navegador (almacenamiento de sesión) mientras la pestaña está abierta.</li>
                 <li><strong>Registro para mejorar el servicio:</strong> guardamos de forma seudonimizada las preguntas y respuestas, la página, la fecha y el resultado de la conversación, eliminando antes los emails, los teléfonos y la dirección de su web si los escribe. No se guarda la dirección IP. Se usa para medir el funcionamiento del asistente y ampliar sus respuestas.</li>
-                <li><strong>Si deja sus datos</strong> (nombre, email, teléfono, negocio, dirección de su web y lo que necesita) para pedir presupuesto o que le contactemos, los usamos para responder a su solicitud y preparar su propuesta, junto con la conversación del chat.</li>
+                <li><strong>Si deja sus datos</strong> (nombre, email, teléfono, negocio, dirección de su web, zona donde trabaja y lo que necesita) para pedir presupuesto o que le contactemos, los usamos para responder a su solicitud y preparar su propuesta, junto con la conversación del chat.</li>
               </ul>
               <p><strong>Base jurídica:</strong> interés legítimo en atender las consultas que se hacen en el chat y mejorar el servicio (art. 6.1.f RGPD); aplicación de medidas precontractuales a petición del interesado cuando deja sus datos (art. 6.1.b RGPD); y consentimiento para las comunicaciones comerciales, casilla aparte y opcional (art. 6.1.a RGPD).</p>
             </div>
