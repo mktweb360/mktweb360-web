@@ -33,7 +33,7 @@ const UI: Record<Lang, Record<string, string>> = {
     gdpr: "He leído la información sobre privacidad y acepto que Mkt Web 360 trate mis datos para responder a mi solicitud.",
     privacy: "Responsable: Mkt Web 360 SLU. Finalidad: responder a tu solicitud y preparar tu propuesta (medidas precontractuales a tu petición). Se envía la conversación de este chat junto con tus datos. Puedes ejercer tus derechos en info@mktweb360.com.",
     privacyLink: "Política de privacidad", submit: "Enviar mis datos", sending: "Enviando…", error: "No se ha podido enviar. Prueba otra vez o escríbenos por WhatsApp al 622 74 89 87.",
-    audit: "Pedir la auditoría gratuita", callme: "Que me llaméis", pickSlot: "Elige un hueco para la llamada (hora de España)", asap: "Lo antes posible", asapDone: "¡Hecho! José ya tiene el aviso en el móvil y te llamará lo antes posible.", booked: "¡Hecho! Llamada reservada para el", bookedTail: "José te llamará al teléfono que nos has dejado.", site: "Dirección de tu web, p. ej. tunegocio.com", optional: "(opcional)", siteError: "Escribe la dirección de tu web así: tunegocio.com.", siteEmpty: "Si no tienes web, deja el campo vacío.",
+    audit: "Pedir la auditoría gratuita", callme: "Que me llaméis", pickSlot: "Elige un hueco para la llamada (hora de España)", asap: "Lo antes posible", asapDone: "¡Hecho! José ya tiene el aviso en el móvil y te llamará lo antes posible.", booked: "¡Hecho! Llamada reservada para el", bookedTail: "José te llamará al teléfono que nos has dejado.", site: "Dirección de tu web, p. ej. tunegocio.com", optional: "(opcional)", siteError: "Escribe la dirección de tu web así: tunegocio.com.", siteEmpty: "Si no tienes web, deja el campo vacío.", area: "Zona donde trabajas (ciudad, provincia o toda España)",
     whats: "WhatsApp 622 74 89 87", call: "Llamar", mail: "info@mktweb360.com", restart: "Empezar de nuevo",
   },
   en: {
@@ -44,7 +44,7 @@ const UI: Record<Lang, Record<string, string>> = {
     gdpr: "I have read the privacy information and agree to Mkt Web 360 processing my data to answer my request.",
     privacy: "Controller: Mkt Web 360 SLU. Purpose: answering your request and preparing your proposal (pre-contractual steps at your request). This chat conversation is sent with your details. Exercise your rights at info@mktweb360.com.",
     privacyLink: "Privacy policy", submit: "Send my details", sending: "Sending…", error: "Couldn't send. Try again or message us on WhatsApp at +34 622 74 89 87.",
-    audit: "Request the free audit", callme: "Call me", pickSlot: "Pick a time for the call (Spain time)", asap: "As soon as possible", asapDone: "Done! José has the alert on his phone and will call you as soon as possible.", booked: "Done! Call booked for", bookedTail: "José will call you on the number you left.", site: "Your website address, e.g. yourbusiness.com", optional: "(optional)", siteError: "Please write your website address like this: yourbusiness.com.", siteEmpty: "If you don't have one, leave the field empty.",
+    audit: "Request the free audit", callme: "Call me", pickSlot: "Pick a time for the call (Spain time)", asap: "As soon as possible", asapDone: "Done! José has the alert on his phone and will call you as soon as possible.", booked: "Done! Call booked for", bookedTail: "José will call you on the number you left.", site: "Your website address, e.g. yourbusiness.com", optional: "(optional)", siteError: "Please write your website address like this: yourbusiness.com.", siteEmpty: "If you don't have one, leave the field empty.", area: "Area you work in (city, province or all of Spain)",
     whats: "WhatsApp +34 622 74 89 87", call: "Call", mail: "info@mktweb360.com", restart: "Start again",
   },
   fr: {
@@ -55,7 +55,7 @@ const UI: Record<Lang, Record<string, string>> = {
     gdpr: "J'ai lu les informations sur la confidentialité et j'accepte que Mkt Web 360 traite mes données pour répondre à ma demande.",
     privacy: "Responsable : Mkt Web 360 SLU. Finalité : répondre à votre demande et préparer votre proposition. La conversation de ce chat est envoyée avec vos coordonnées. Vos droits : info@mktweb360.com.",
     privacyLink: "Politique de confidentialité", submit: "Envoyer mes coordonnées", sending: "Envoi…", error: "Échec de l'envoi. Réessayez ou écrivez-nous sur WhatsApp au +34 622 74 89 87.",
-    audit: "Demander l'audit gratuit", callme: "Rappelez-moi", pickSlot: "Choisissez un créneau (heure d'Espagne)", asap: "Dès que possible", asapDone: "C'est fait ! José a reçu l'alerte et vous appellera dès que possible.", booked: "C'est fait ! Appel réservé pour le", bookedTail: "José vous appellera au numéro indiqué.", site: "Adresse de votre site, p. ex. votreentreprise.com", optional: "(facultatif)", siteError: "Écrivez l'adresse de votre site ainsi : votreentreprise.com.", siteEmpty: "Si vous n'en avez pas, laissez le champ vide.",
+    audit: "Demander l'audit gratuit", callme: "Rappelez-moi", pickSlot: "Choisissez un créneau (heure d'Espagne)", asap: "Dès que possible", asapDone: "C'est fait ! José a reçu l'alerte et vous appellera dès que possible.", booked: "C'est fait ! Appel réservé pour le", bookedTail: "José vous appellera au numéro indiqué.", site: "Adresse de votre site, p. ex. votreentreprise.com", optional: "(facultatif)", siteError: "Écrivez l'adresse de votre site ainsi : votreentreprise.com.", siteEmpty: "Si vous n'en avez pas, laissez le champ vide.", area: "Zone où vous travaillez (ville, province ou toute l'Espagne)",
     whats: "WhatsApp +34 622 74 89 87", call: "Appeler", mail: "info@mktweb360.com", restart: "Recommencer",
   },
 };
@@ -271,7 +271,7 @@ function LeadForm({ kind, t, lang, token, transcript, page, onDone, onCancel }: 
   onDone: (ok: boolean, reserva?: string) => void; onCancel: () => void;
 }) {
   // Si ya ha escrito la dirección de su web en el chat, no se le pide otra vez.
-  const [v, setV] = useState(() => ({ name: "", email: "", phone: "", business: "", website: findWebsite(transcript.filter((m) => m.role === "user").map((m) => m.content).join("\n"))?.url ?? "", need: "", preference: kind === "llamada" ? "llamada" : "email", slot: "", gdpr: false, marketing: false, _hp: "" }));
+  const [v, setV] = useState(() => ({ name: "", email: "", phone: "", business: "", website: findWebsite(transcript.filter((m) => m.role === "user").map((m) => m.content).join("\n"))?.url ?? "", area: "", need: "", preference: kind === "llamada" ? "llamada" : "email", slot: "", gdpr: false, marketing: false, _hp: "" }));
   // Momento en que se abre el formulario del chat (antispam en el servidor).
   const [startedAt] = useState(() => Date.now());
   const [st, setSt] = useState<"idle" | "sending" | "error">("idle");
@@ -319,6 +319,7 @@ function LeadForm({ kind, t, lang, token, transcript, page, onDone, onCancel }: 
       <input id="mw360-l-business" aria-label={t.business} placeholder={t.business} value={v.business} onChange={(e) => set("business", e.target.value)} className={field} autoComplete="organization" />
       <input id="mw360-l-website" aria-label={siteLabel} placeholder={siteLabel} value={v.website} onChange={(e) => set("website", e.target.value)} className={field}
         required={kind === "auditoria"} inputMode="url" autoComplete="url" autoCapitalize="none" spellCheck={false} maxLength={200} />
+      <input id="mw360-l-area" aria-label={`${t.area} ${t.optional}`} placeholder={`${t.area} ${t.optional}`} value={v.area} onChange={(e) => set("area", e.target.value)} className={field} maxLength={120} />
       {(kind === "presupuesto" || kind === "auditoria") && <textarea id="mw360-l-need" aria-label={t.need} placeholder={t.need} value={v.need} onChange={(e) => set("need", e.target.value)} className={field} rows={2} />}
       <fieldset className="space-y-1">
         <legend className="text-[12.5px] text-gray-600">{t.pref}</legend>

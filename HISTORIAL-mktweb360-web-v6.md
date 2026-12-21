@@ -80,3 +80,10 @@ La PR #55 se quedó atrás respecto a main (Toledo consolidado, ciudades retirad
 - Lead: línea «Web:» en el email y `dominio` en el webhook `web-lead` (dominio de la oportunidad y web de la cuenta en MktOS; la cuenta pasa a llamarse como el dominio).
 - Privacidad: la dirección se quita del registro seudonimizado y se añade al apartado 2.4 de la política.
 - Pruebas: `chatbot:check` 79/79, tipos, lint, i18n, precios, build y `check:seo` (434 URLs, 0 fallos). Probado en navegador con MktOS, el correo y la IA simulados. Sin probar: la redacción real de la IA (no hay clave en local).
+
+### Zona donde trabaja (rama `feat/asistente-pide-zona`)
+- OK de José al dato (21/12/2026); los siguientes se añadirán según aparezcan casos.
+- Casilla opcional en el formulario del chat (ES/EN/FR), la IA la pregunta al cualificar, línea «Zona:» en el email y apartado 2.4 de la política de privacidad.
+- MktOS no guarda el texto del mensaje en la ficha (`buildNoteBody` de `web-lead.ts`): la zona, la necesidad y la conversación solo llegan por email, salvo en la auditoría gratuita, donde el mensaje queda en el expediente.
+- Wix: José confirma (21/12/2026) que se trabaja con cualquier plataforma, Wix incluida; los cambios se presupuestan según el tiempo que llevan. Añadido a las reglas de la IA.
+- Idioma: en la web publicada la IA contestó en español a un mensaje en francés; ahora recibe el idioma de la página. Falta verificarlo con la IA real tras publicar.
