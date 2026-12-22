@@ -1,18 +1,20 @@
 import type { Articulo } from "./tipos";
 
-// Fuentes verificadas el 22/10/2026. Si Google cambia el Modo IA, revisar las secciones «octubre de 2026» y «medir».
+// Fuentes verificadas el 22/10/2026; Search Console revisado el 21/12/2026. Si Google cambia el Modo IA, revisar las secciones «octubre de 2026» y «medir».
 const F = {
   googleEs: "https://blog.google/intl/es-es/productos/la-busqueda-de-google-el-modo-ia-llega-a-espana/",
   googleOct: "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
   europaPress: "https://www.infobae.com/america/agencias/2026/10/16/google-actualiza-el-modo-ia-y-ai-overviews-con-enlaces-mas-claros-contexto-sobre-las-fuentes-y-articulos-de-actualidad/",
   aiFeatures: "https://developers.google.com/search/docs/appearance/ai-features",
   gscIA: "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+  gscIA2: "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
   ga4Canales: "https://support.google.com/analytics/answer/9756891",
 };
 
 export const modoIaGoogle: Articulo = {
   esPath: "/modo-ia-google-que-es-como-aparecer/",
   fecha: "2026-11-06",
+  modificado: "2026-12-21",
   contenido: {
     es: {
       title: "Modo IA de Google: qué es y cómo aparecer con tu negocio",
@@ -64,7 +66,7 @@ export const modoIaGoogle: Articulo = {
         { t: "p", x: "Datos de tu sector explicados con fuente, guías que resuelven un problema concreto y respuestas honestas (también «esto no te conviene si…») son más citables que textos genéricos. Lo desarrollamos en la [auditoría GEO para saber si apareces en ChatGPT, Perplexity y la IA de Google](/auditoria-geo-aparecer-chatgpt-gemini-google/)." },
         { t: "h2", x: "Cómo saber si el Modo IA te trae visitas" },
         { t: "p", x: "Aquí hay una sorpresa para muchos negocios: las visitas que llegan desde el Modo IA **no se separan** como tráfico de IA. En Google Analytics 4, el [grupo de canales predeterminado](" + F.ga4Canales + ") tiene un canal de asistentes de IA para fuentes como ChatGPT, Gemini o Copilot, pero Google indica que las visiones generales con IA y el Modo IA cuentan como **Búsqueda orgánica**. En Search Console, ese tráfico se incluye en el informe de rendimiento, tipo de búsqueda «Web»." },
-        { t: "p", x: "En junio de 2026 Google anunció [informes específicos de IA generativa en Search Console](" + F.gscIA + "), que se están probando con una parte de las webs. Te contamos cómo combinar todo esto en la guía para [medir el tráfico de la IA en Google Analytics y Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
+        { t: "p", x: "En junio de 2026 Google anunció [informes específicos de IA generativa en Search Console](" + F.gscIA + "), y el 1 de diciembre de 2026 [los amplió con clics y CTR](" + F.gscIA2 + ") de las funciones de IA (visiones generales y Modo IA), además de grupos de consultas y porcentaje de impresiones, que Google despliega de forma gradual. Si tu propiedad lo tiene, ya puedes ver cuánto te llega por esa vía. Te contamos cómo combinar todo esto en la guía para [medir el tráfico de la IA en Google Analytics y Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
         { t: "h2", x: "Qué no hacer" },
         {
           t: "ul",
@@ -92,6 +94,7 @@ export const modoIaGoogle: Articulo = {
         { texto: "Europa Press, vía Infobae: Google actualiza el Modo IA y AI Overviews con enlaces más claros (16 de octubre de 2026).", url: F.europaPress },
         { texto: "Google Search Central: Funciones de IA y tu sitio web.", url: F.aiFeatures },
         { texto: "Google Search Central Blog: informes de rendimiento de IA generativa en Search Console (junio de 2026).", url: F.gscIA },
+        { texto: "Google Search Central Blog: estadísticas más detalladas del rendimiento de la IA generativa en Search Console (1 de diciembre de 2026).", url: F.gscIA2 },
         { texto: "Ayuda de Google Analytics: grupo de canales predeterminado.", url: F.ga4Canales },
       ],
       cta: {
@@ -151,7 +154,7 @@ export const modoIaGoogle: Articulo = {
         { t: "p", x: "Sector data explained with a source, guides that solve a specific problem and honest answers (including “this is not for you if…”) are more citable than generic copy. We go deeper in our [GEO audit to check whether you appear in ChatGPT, Perplexity and Google's AI](/auditoria-geo-aparecer-chatgpt-gemini-google/) (in Spanish)." },
         { t: "h2", x: "How to know whether AI Mode sends you visits" },
         { t: "p", x: "Many businesses are surprised here: visits from AI Mode are **not separated** as AI traffic. In Google Analytics 4, the [default channel group](" + F.ga4Canales + ") includes a channel for AI assistants such as ChatGPT, Gemini or Copilot, but Google states that AI Overviews and AI Mode count as **Organic Search**. In Search Console, that traffic is included in the performance report, search type “Web”." },
-        { t: "p", x: "In June 2026 Google announced [dedicated generative AI reports in Search Console](" + F.gscIA + "), which are being tested with a subset of websites. We explain how to combine all of this in our guide to [measuring AI traffic in Google Analytics and Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
+        { t: "p", x: "In June 2026 Google announced [dedicated generative AI reports in Search Console](" + F.gscIA + "), and on 1 December 2026 [extended them with clicks and CTR](" + F.gscIA2 + ") for AI features (AI Overviews and AI Mode), plus query groups and impression share, which Google is rolling out gradually. If your property has it, you can already see how much traffic arrives this way. We explain how to combine all of this in our guide to [measuring AI traffic in Google Analytics and Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
         { t: "h2", x: "What not to do" },
         {
           t: "ul",
@@ -179,6 +182,7 @@ export const modoIaGoogle: Articulo = {
         { texto: "Europa Press, via Infobae: Google updates AI Mode and AI Overviews with clearer links (16 October 2026, in Spanish).", url: F.europaPress },
         { texto: "Google Search Central: AI features and your website.", url: F.aiFeatures },
         { texto: "Google Search Central Blog: generative AI performance reports in Search Console (June 2026).", url: F.gscIA },
+        { texto: "Google Search Central Blog: deeper insights into Search generative AI performance in Search Console (1 December 2026).", url: F.gscIA2 },
         { texto: "Google Analytics Help: default channel group.", url: F.ga4Canales },
       ],
       cta: {
@@ -238,7 +242,7 @@ export const modoIaGoogle: Articulo = {
         { t: "p", x: "Des données de votre secteur expliquées avec leur source, des guides qui résolvent un problème précis et des réponses honnêtes (y compris « ce n'est pas pour vous si… ») sont plus citables que des textes génériques. Nous l'approfondissons dans notre [audit GEO pour savoir si vous apparaissez dans ChatGPT, Perplexity et l'IA de Google](/auditoria-geo-aparecer-chatgpt-gemini-google/) (en espagnol)." },
         { t: "h2", x: "Comment savoir si le Mode IA vous apporte des visites" },
         { t: "p", x: "Beaucoup d'entreprises sont surprises : les visites issues du Mode IA **ne sont pas isolées** comme trafic IA. Dans Google Analytics 4, le [groupe de canaux par défaut](" + F.ga4Canales + ") comprend un canal pour les assistants IA comme ChatGPT, Gemini ou Copilot, mais Google précise que les aperçus IA et le Mode IA sont comptés en **recherche organique**. Dans Search Console, ce trafic est inclus dans le rapport sur les performances, type de recherche « Web »." },
-        { t: "p", x: "En juin 2026, Google a annoncé [des rapports dédiés à l'IA générative dans Search Console](" + F.gscIA + "), en test auprès d'une partie des sites. Nous expliquons comment combiner tout cela dans notre guide pour [mesurer le trafic issu de l'IA dans Google Analytics et Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
+        { t: "p", x: "En juin 2026, Google a annoncé [des rapports dédiés à l'IA générative dans Search Console](" + F.gscIA + "), et, le 1er décembre 2026, [les a étendus aux clics et au CTR](" + F.gscIA2 + ") des fonctionnalités d'IA (aperçus IA et Mode IA), avec en plus des groupes de requêtes et la part d'impressions, déployés progressivement par Google. Si votre propriété en dispose, vous voyez déjà ce qui arrive par cette voie. Nous expliquons comment combiner tout cela dans notre guide pour [mesurer le trafic issu de l'IA dans Google Analytics et Search Console](/medir-trafico-ia-google-analytics-search-console/)." },
         { t: "h2", x: "Ce qu'il ne faut pas faire" },
         {
           t: "ul",
@@ -266,6 +270,7 @@ export const modoIaGoogle: Articulo = {
         { texto: "Europa Press, via Infobae : Google met à jour le Mode IA et les aperçus IA avec des liens plus clairs (16 octobre 2026, en espagnol).", url: F.europaPress },
         { texto: "Google Search Central : Fonctionnalités d'IA et votre site web.", url: F.aiFeatures },
         { texto: "Blog Google Search Central : rapports de performances de l'IA générative dans Search Console (juin 2026).", url: F.gscIA },
+        { texto: "Blog Google Search Central : statistiques plus détaillées sur la performance de l'IA générative dans Search Console (1er décembre 2026).", url: F.gscIA2 },
         { texto: "Aide Google Analytics : groupe de canaux par défaut.", url: F.ga4Canales },
       ],
       cta: {

@@ -193,7 +193,7 @@ export default function GEOPage() {
             La ventana de oportunidad es estrecha. Las empresas que construyan autoridad en la IA ahora tendrán una ventaja acumulada similar a la del dominio authority en SEO: cuanto antes empieces, mayor ventaja. Las que esperen partirán desde cero en un entorno donde la competencia ya habrá construido presencia. En SEO, sabemos lo que cuesta recuperar posiciones perdidas. En GEO, el mecanismo es el mismo.
           </p>
           <p className="text-gray-700 leading-relaxed mt-4">
-            Si quieres ver qué significa esto para un negocio concreto, lee <Link href="/geo-posicionamiento-ia-chatgpt-empresas-espana/" className="text-primary-600 underline underline-offset-2">cómo aparecer en ChatGPT si tienes un negocio</Link>.
+            Si quieres ver qué significa esto para un negocio concreto, lee <Link href="/geo-posicionamiento-ia-chatgpt-empresas-espana/" className="text-primary-600 underline underline-offset-2">cómo aparecer en ChatGPT si tienes un negocio</Link>. Y si lo que te interesa es la IA de Google, te explicamos <Link href="/modo-ia-google-que-es-como-aparecer/" className="text-primary-600 underline underline-offset-2">qué es el Modo IA de Google y cómo puede aparecer tu negocio en sus respuestas</Link>, y cómo <Link href="/medir-trafico-ia-google-analytics-search-console/" className="text-primary-600 underline underline-offset-2">medir el tráfico que llega de la IA</Link>. El primer paso es el <Link href="/auditoria-geo-aparecer-chatgpt-gemini-google/" className="text-primary-600 underline underline-offset-2">diagnóstico de visibilidad en IA</Link>.
           </p>
           </div>
           </div>

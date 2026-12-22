@@ -1,12 +1,13 @@
 import type { Articulo } from "./tipos";
 
-// Fuentes verificadas el 22/10/2026. Revisar si Google cambia el canal de IA de GA4 o el informe de Search Console.
+// Fuentes verificadas el 22/10/2026; Search Console revisado el 21/12/2026. Revisar si Google cambia el canal de IA de GA4 o el informe de Search Console.
 const F = {
   ga4Canales: "https://support.google.com/analytics/answer/9756891",
   ga4Personalizados: "https://support.google.com/analytics/answer/13051316",
   openai: "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
   aiFeatures: "https://developers.google.com/search/docs/appearance/ai-features",
   gscIA: "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+  gscIA2: "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
   bingFeb: "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
   bingJun: "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
   googleOct: "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
@@ -17,7 +18,7 @@ const REGEX = "chatgpt|openai|perplexity|gemini\\.google|copilot|claude\\.ai|dee
 export const medirTraficoIa: Articulo = {
   esPath: "/medir-trafico-ia-google-analytics-search-console/",
   fecha: "2026-11-07",
-  modificado: "2026-12-20",
+  modificado: "2026-12-21",
   contenido: {
     es: {
       title: "Medir el tráfico de la IA en Analytics y Search Console",
@@ -72,7 +73,7 @@ export const medirTraficoIa: Articulo = {
           items: [
             "**Rendimiento > Resultados de búsqueda:** compara periodos y fíjate en consultas largas, con forma de pregunta. Suelen ser las que activan respuestas de IA.",
             "**Páginas:** identifica qué URLs ganan impresiones con consultas de este tipo. Son tus páginas más «citables».",
-            "**Informe de IA generativa:** Google lo está probando con una parte de las webs. Según el anuncio, muestra impresiones por página, país, dispositivo y fecha en las funciones de IA. Si tu propiedad lo tiene, úsalo para ver qué páginas aparecen en el Modo IA y en las visiones generales.",
+            "**Informe de IA generativa:** Desde el 1 de diciembre de 2026 [incluye clics y CTR](" + F.gscIA2 + ") además de impresiones, y se pueden segmentar por página, país, dispositivo y fecha. Google también despliega de forma gradual una tarjeta de grupos de consultas con el porcentaje de impresiones. Si tu propiedad lo tiene, úsalo para ver qué páginas aparecen en el Modo IA y en las visiones generales.",
           ],
         },
         { t: "h2", x: "Paso a paso en Bing Webmaster Tools (citas de Copilot)" },
@@ -96,7 +97,7 @@ export const medirTraficoIa: Articulo = {
       faqs: [
         { q: "¿Google Analytics 4 separa el tráfico que llega desde la IA?", a: "Sí, en parte. El grupo de canales predeterminado de GA4 tiene un canal de asistentes de IA para fuentes como ChatGPT, Gemini, Deepseek, Copilot o Grok. No incluye el Modo IA ni las visiones generales de Google, que cuentan como Búsqueda orgánica." },
         { q: "¿Cómo sé si una visita viene de ChatGPT?", a: "OpenAI indica que ChatGPT añade automáticamente utm_source=chatgpt.com a los enlaces que envía. En GA4 lo verás como origen chatgpt.com dentro del canal de asistentes de IA." },
-        { q: "¿Dónde veo los clics que vienen del Modo IA de Google?", a: "En Search Console, dentro del informe de rendimiento con el tipo de búsqueda Web, mezclados con el resto de resultados. Google prueba además un informe de IA generativa con una parte de las webs." },
+        { q: "¿Dónde veo los clics que vienen del Modo IA de Google?", a: "En Search Console, dentro del informe de rendimiento con el tipo de búsqueda Web, mezclados con el resto de resultados. Además, Search Console tiene un informe de IA generativa con clics, impresiones y CTR de las funciones de IA (según Google, desde el 1 de diciembre de 2026), si tu propiedad lo tiene." },
         { q: "¿Por qué tengo pocas visitas de la IA si me mencionan?", a: "Porque muchas respuestas de IA se leen sin hacer clic y algunas visitas llegan sin información de origen y se cuentan como tráfico directo. Combina la analítica con revisiones manuales y con la pregunta de cómo te encontraron." },
         { q: "¿Necesito un grupo de canales personalizado?", a: "No es imprescindible, porque GA4 ya tiene un canal de asistentes de IA. Es útil si quieres incluir asistentes que no reconoce o separar cada herramienta en tus informes." },
       ],
@@ -108,6 +109,7 @@ export const medirTraficoIa: Articulo = {
         { texto: "OpenAI: Publishers and developers FAQ.", url: F.openai },
         { texto: "Google Search Central: Funciones de IA y tu sitio web.", url: F.aiFeatures },
         { texto: "Google Search Central Blog: informes de rendimiento de IA generativa en Search Console (junio de 2026).", url: F.gscIA },
+        { texto: "Google Search Central Blog: estadísticas más detalladas del rendimiento de la IA generativa en Search Console (1 de diciembre de 2026).", url: F.gscIA2 },
         { texto: "Google: More ways to connect with the web from Search (15 de octubre de 2026).", url: F.googleOct },
       ],
       cta: {
@@ -170,7 +172,7 @@ export const medirTraficoIa: Articulo = {
           items: [
             "**Performance > Search results:** compare periods and look at long, question-style queries. They are the ones most likely to trigger AI answers.",
             "**Pages:** identify which URLs gain impressions for this kind of query. They are your most “citable” pages.",
-            "**Generative AI report:** Google is testing it with a subset of websites. According to the announcement, it shows impressions by page, country, device and date in AI features. If your property has it, use it to see which pages appear in AI Mode and AI Overviews.",
+            "**Generative AI report:** Since 1 December 2026 it [includes clicks and CTR](" + F.gscIA2 + ") as well as impressions, which can be segmented by page, country, device and date. Google is also gradually rolling out a query-groups card with impression share. If your property has it, use it to see which pages appear in AI Mode and AI Overviews.",
           ],
         },
         { t: "h2", x: "Step by step in Bing Webmaster Tools (Copilot citations)" },
@@ -194,7 +196,7 @@ export const medirTraficoIa: Articulo = {
       faqs: [
         { q: "Does Google Analytics 4 separate traffic coming from AI?", a: "Partly, yes. The GA4 default channel group has an AI assistant channel for sources such as ChatGPT, Gemini, Deepseek, Copilot or Grok. It does not include Google AI Mode or AI Overviews, which count as Organic Search." },
         { q: "How do I know whether a visit comes from ChatGPT?", a: "OpenAI says ChatGPT automatically adds utm_source=chatgpt.com to the links it sends. In GA4 you will see it as source chatgpt.com within the AI assistant channel." },
-        { q: "Where can I see clicks from Google AI Mode?", a: "In Search Console, in the performance report with the Web search type, mixed with the rest of the results. Google is also testing a generative AI report with a subset of websites." },
+        { q: "Where can I see clicks from Google AI Mode?", a: "In Search Console, in the performance report with the Web search type, mixed with the rest of the results. Search Console also has a generative AI report with clicks, impressions and CTR for AI features (according to Google, since 1 December 2026), if your property has it." },
         { q: "Why do I get few AI visits if AI mentions me?", a: "Because many AI answers are read without a click, and some visits arrive without source information and are counted as direct traffic. Combine analytics with manual reviews and with asking customers how they found you." },
         { q: "Do I need a custom channel group?", a: "It is not essential, because GA4 already has an AI assistant channel. It is useful if you want to include assistants it does not recognise or separate each tool in your reports." },
       ],
@@ -206,6 +208,7 @@ export const medirTraficoIa: Articulo = {
         { texto: "OpenAI: Publishers and developers FAQ.", url: F.openai },
         { texto: "Google Search Central: AI features and your website.", url: F.aiFeatures },
         { texto: "Google Search Central Blog: generative AI performance reports in Search Console (June 2026).", url: F.gscIA },
+        { texto: "Google Search Central Blog: deeper insights into Search generative AI performance in Search Console (1 December 2026).", url: F.gscIA2 },
         { texto: "Google: More ways to connect with the web from Search (15 October 2026).", url: F.googleOct },
       ],
       cta: {
@@ -268,7 +271,7 @@ export const medirTraficoIa: Articulo = {
           items: [
             "**Performances > Résultats de recherche :** comparez les périodes et observez les requêtes longues, formulées comme des questions. Ce sont celles qui déclenchent le plus souvent des réponses IA.",
             "**Pages :** identifiez les URL qui gagnent des impressions sur ce type de requêtes. Ce sont vos pages les plus « citables ».",
-            "**Rapport IA générative :** Google le teste auprès d'une partie des sites. Selon l'annonce, il affiche les impressions par page, pays, appareil et date dans les fonctionnalités d'IA. Si votre propriété en dispose, utilisez-le pour voir quelles pages apparaissent dans le Mode IA et les aperçus IA.",
+            "**Rapport IA générative :** Depuis le 1er décembre 2026, il [inclut les clics et le CTR](" + F.gscIA2 + ") en plus des impressions, segmentables par page, pays, appareil et date. Google déploie aussi progressivement une carte de groupes de requêtes avec la part d'impressions. Si votre propriété en dispose, utilisez-le pour voir quelles pages apparaissent dans le Mode IA et les aperçus IA.",
           ],
         },
         { t: "h2", x: "Étape par étape dans Bing Webmaster Tools (citations de Copilot)" },
@@ -292,7 +295,7 @@ export const medirTraficoIa: Articulo = {
       faqs: [
         { q: "Google Analytics 4 distingue-t-il le trafic issu de l'IA ?", a: "En partie, oui. Le groupe de canaux par défaut de GA4 comprend un canal des assistants IA pour des sources comme ChatGPT, Gemini, Deepseek, Copilot ou Grok. Il n'inclut pas le Mode IA ni les aperçus IA de Google, comptés en recherche organique." },
         { q: "Comment savoir si une visite vient de ChatGPT ?", a: "OpenAI indique que ChatGPT ajoute automatiquement utm_source=chatgpt.com aux liens qu'il envoie. Dans GA4, vous la verrez avec la source chatgpt.com dans le canal des assistants IA." },
-        { q: "Où voir les clics issus du Mode IA de Google ?", a: "Dans Search Console, dans le rapport sur les performances avec le type de recherche Web, mélangés au reste des résultats. Google teste aussi un rapport IA générative auprès d'une partie des sites." },
+        { q: "Où voir les clics issus du Mode IA de Google ?", a: "Dans Search Console, dans le rapport sur les performances avec le type de recherche Web, mélangés au reste des résultats. Search Console propose aussi un rapport IA générative avec clics, impressions et CTR des fonctionnalités d'IA (selon Google, depuis le 1er décembre 2026), si votre propriété en dispose." },
         { q: "Pourquoi ai-je peu de visites de l'IA alors qu'elle me cite ?", a: "Parce que beaucoup de réponses IA sont lues sans clic et que certaines visites arrivent sans information de provenance et sont comptées en trafic direct. Combinez l'analytique avec des contrôles manuels et en demandant à vos clients comment ils vous ont trouvé." },
         { q: "Ai-je besoin d'un groupe de canaux personnalisé ?", a: "Ce n'est pas indispensable, car GA4 dispose déjà d'un canal des assistants IA. C'est utile pour inclure des assistants qu'il ne reconnaît pas ou pour isoler chaque outil dans vos rapports." },
       ],
@@ -304,6 +307,7 @@ export const medirTraficoIa: Articulo = {
         { texto: "OpenAI : Publishers and developers FAQ (en anglais).", url: F.openai },
         { texto: "Google Search Central : Fonctionnalités d'IA et votre site web.", url: F.aiFeatures },
         { texto: "Blog Google Search Central : rapports de performances de l'IA générative dans Search Console (juin 2026).", url: F.gscIA },
+        { texto: "Blog Google Search Central : statistiques plus détaillées sur la performance de l'IA générative dans Search Console (1er décembre 2026).", url: F.gscIA2 },
         { texto: "Google : More ways to connect with the web from Search (15 octobre 2026, en anglais).", url: F.googleOct },
       ],
       cta: {
