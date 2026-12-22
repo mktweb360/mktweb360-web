@@ -69,6 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/como-puede-un-autonomo-conseguir-clientes-por-internet/", priority: 0.8, changeFrequency: "monthly" as const },
     { url: "/nosotros/", priority: 0.8, changeFrequency: "monthly" as const },
     { url: "/auditoria-digital/", priority: 0.9, changeFrequency: "monthly" as const },
+    { url: "/auditoria-visibilidad-ia/", priority: 0.9, changeFrequency: "monthly" as const },
     { url: "/comunicacion-audiovisual/", priority: 0.9, changeFrequency: "monthly" as const },
     { url: "/casos/", priority: 0.8, changeFrequency: "monthly" as const },
     { url: "/blog/", priority: 0.8, changeFrequency: "weekly" as const },

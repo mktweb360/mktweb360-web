@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 170,
+ "total": 171,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -218,6 +218,14 @@
    "servicio": "ia-chatbots",
    "title": "Auditoría SEO gratuita de tu web en 24 h",
    "description": "Auditoría SEO gratuita con visibilidad en IA y ficha de Google: errores técnicos, oportunidades, competencia y plan de mejora en 24 h laborables."
+  },
+  {
+   "ruta": "/auditoria-visibilidad-ia/",
+   "url": "https://www.mktweb360.com/auditoria-visibilidad-ia/",
+   "tipo": "servicio",
+   "servicio": "seo",
+   "title": "Auditoría gratuita de visibilidad en IA para empresas",
+   "description": "Comprobamos si ChatGPT, Gemini, Perplexity y la IA de Google citan tu web o recomiendan a tu competencia. Informe gratuito en tu correo en 24 h laborables."
   },
   {
    "ruta": "/auditoria-geo-aparecer-chatgpt-gemini-google/",

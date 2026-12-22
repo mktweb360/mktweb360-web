@@ -114,8 +114,9 @@ export const medirTraficoIa: Articulo = {
       ],
       cta: {
         titulo: "¿Quieres saber qué te aporta hoy la IA?",
-        texto: "Pide el diagnóstico gratuito de tu web: revisamos tu SEO, tu ficha de Google y tu visibilidad en IA, y te enviamos un plan de mejora en tu correo en un máximo de 24 horas laborables, sin compromiso.",
-        boton: "Quiero mi diagnóstico gratuito",
+        texto: "Pide la auditoría gratuita de visibilidad en IA: comprobamos si ChatGPT, Gemini y Perplexity te citan y qué le falta a tu web para que lo hagan, y te enviamos el informe a tu correo en un máximo de 24 horas laborables, sin compromiso.",
+        boton: "Quiero mi auditoría en IA",
+        href: "/auditoria-visibilidad-ia/",
       },
     },
 
@@ -213,8 +214,9 @@ export const medirTraficoIa: Articulo = {
       ],
       cta: {
         titulo: "Want to know what AI brings you today?",
-        texto: "Request the free audit of your website: we review your SEO, your Google Business Profile and your AI visibility, and email you an improvement plan within 24 business hours, with no obligation.",
-        boton: "Get my free audit",
+        texto: "Request the free AI visibility audit: we check whether ChatGPT, Gemini and Perplexity cite you and what your website lacks for them to do so, and email you the report within 24 business hours, with no obligation.",
+        boton: "Get my free AI audit",
+        href: "/auditoria-visibilidad-ia/",
       },
     },
 
@@ -312,8 +314,9 @@ export const medirTraficoIa: Articulo = {
       ],
       cta: {
         titulo: "Vous voulez savoir ce que l'IA vous apporte aujourd'hui ?",
-        texto: "Demandez l'audit gratuit de votre site : nous analysons votre SEO, votre fiche Google et votre visibilité dans l'IA, et vous envoyons un plan d'amélioration par e-mail sous 24 heures ouvrées, sans engagement.",
-        boton: "Je veux mon audit gratuit",
+        texto: "Demandez l'audit gratuit de visibilité dans l'IA : nous vérifions si ChatGPT, Gemini et Perplexity vous citent et ce qui manque à votre site pour qu'ils le fassent, et vous envoyons le rapport par e-mail sous 24 heures ouvrées, sans engagement.",
+        boton: "Je veux mon audit IA gratuit",
+        href: "/auditoria-visibilidad-ia/",
       },
     },
   },

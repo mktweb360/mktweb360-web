@@ -1,5 +1,6 @@
 import { ContactForm } from "@/components/ContactForm";
 import { openGraphIntl } from "@/lib/og";
+import { BlogBanner } from "@/components/BlogBanner";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { alternatesFor } from "@/lib/i18n/routes";
@@ -223,6 +224,10 @@ export default async function AiAppliedMarketingPage({ params }: { params: Promi
           ))}
         </div>
       </section>
+
+      <div className="max-w-4xl mx-auto px-4 pt-2">
+        <BlogBanner variant="geo" lang={lang} />
+      </div>
 
       {/* IA Services grid */}
       <section className="py-16 px-4 bg-gray-50">

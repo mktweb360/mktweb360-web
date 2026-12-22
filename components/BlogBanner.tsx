@@ -54,11 +54,11 @@ const BANNERS_ES: BannerVariants = {
     href: "/tienda-online/",
   },
   geo: {
-    badge: "Nuevo servicio",
-    title: "Auditoría GEO gratuita",
-    desc: "Analizamos cómo aparece tu marca en ChatGPT, Perplexity y Gemini y te decimos qué oportunidades estás perdiendo.",
-    cta: "Solicitar auditoría gratuita",
-    href: "/geo-posicionamiento-ia/",
+    badge: "Gratis y sin compromiso",
+    title: "¿Te recomienda la IA cuando preguntan por tu sector?",
+    desc: "Auditoría gratuita de visibilidad en IA: comprobamos si ChatGPT, Gemini y Perplexity te citan y qué le falta a tu web para que lo hagan. Informe por email en 24 horas laborables como máximo.",
+    cta: "Pedir mi auditoría en IA",
+    href: "/auditoria-visibilidad-ia/",
   },
   seogeogbp: {
     badge: "SEO + GEO + Google Maps",
@@ -94,11 +94,11 @@ const BANNERS_EN: BannerVariants = {
     href: "/en/online-store-offer/",
   },
   geo: {
-    badge: "New service",
-    title: "Free GEO audit",
-    desc: "We analyse how your brand appears in ChatGPT, Perplexity and Gemini and tell you what opportunities you are missing.",
-    cta: "Request free audit",
-    href: "/en/geo-generative-engine-optimization/",
+    badge: "Free, no commitment",
+    title: "Does AI recommend you when people ask about your sector?",
+    desc: "Free AI visibility audit: we check whether ChatGPT, Gemini and Perplexity cite you and what your website lacks for them to do so. Report by email within 24 business hours at most.",
+    cta: "Request my AI audit",
+    href: "/en/ai-visibility-audit/",
   },
   // La oferta SEO + GEO + Maps solo tiene landing en ES: en EN/FR se muestra el precio y el CTA lleva al diagnóstico gratuito.
   seogeogbp: {
@@ -134,11 +134,11 @@ const BANNERS_FR: BannerVariants = {
     href: "/fr/offre-boutique-en-ligne/",
   },
   geo: {
-    badge: "Nouveau service",
-    title: "Audit GEO gratuit",
-    desc: "Nous analysons comment votre marque apparaît dans ChatGPT, Perplexity et Gemini et vous indiquons les opportunités manquées.",
-    cta: "Demander un audit gratuit",
-    href: "/fr/geo-optimisation-moteurs-generatifs/",
+    badge: "Gratuit et sans engagement",
+    title: "L'IA vous recommande-t-elle quand on l'interroge sur votre secteur ?",
+    desc: "Audit gratuit de visibilité dans l'IA : nous vérifions si ChatGPT, Gemini et Perplexity vous citent et ce qui manque à votre site pour qu'ils le fassent. Rapport par e-mail sous 24 heures ouvrables maximum.",
+    cta: "Demander mon audit IA",
+    href: "/fr/audit-visibilite-ia/",
   },
   seogeogbp: {
     badge: "SEO + GEO + Google Maps",

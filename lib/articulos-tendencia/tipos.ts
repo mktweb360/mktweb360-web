@@ -37,7 +37,7 @@ export type ContenidoArticulo = {
   /** 4-6 preguntas, texto plano: se usa igual en la página y en el JSON-LD FAQPage. */
   faqs: { q: string; a: string }[];
   fuentes: { texto: string; url: string }[];
-  cta: { titulo: string; texto: string; boton: string };
+  cta: { titulo: string; texto: string; boton: string; /** Ruta ES de destino; por defecto la auditoría digital. */ href?: string };
 };
 
 export type Articulo = {
