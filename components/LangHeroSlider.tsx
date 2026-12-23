@@ -28,7 +28,7 @@ export function LangHeroSlider({ lang }: { lang: string }) {
         ? "We check whether ChatGPT, Gemini and Perplexity cite you and what your website lacks for them to do so. Free report by email, no commitment."
         : "Nous vérifions si ChatGPT, Gemini et Perplexity vous citent et ce qui manque à votre site pour qu'ils le fassent. Rapport gratuit par e-mail, sans engagement.",
       cta: { text: isEn ? "I want my AI audit" : "Je veux mon audit IA", href: `/${lang}/${langSlug(lang, "ai-visibility-audit")}/` },
-      cta2: { text: isEn ? "See the GEO service" : "Voir le service GEO", href: `/${lang}/${langSlug(lang, "generative-engine-optimization")}/` },
+      cta2: { text: isEn ? "See the GEO service" : "Voir le service GEO", href: `/${lang}/${langSlug(lang, "geo-generative-engine-optimization")}/` },
       bg: "/hero-slide-ia.jpg",
       overlay: "bg-primary-900/30",
     },
