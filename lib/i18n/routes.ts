@@ -16,6 +16,7 @@ export const ROUTES: Route[] = [
   { es: "/", en: "", fr: "" },
       { es: "/analitica-web/", en: "web-analytics", fr: "analytique-web", aliases: [{ lang: "fr", slug: "service-analytique-web" }, { lang: "en", slug: "web-analytics-service" }] },
   { es: "/auditoria-digital/", en: "digital-audit", fr: "audit-digital" },
+  { es: "/auditoria-visibilidad-ia/", en: "ai-visibility-audit", fr: "audit-visibilite-ia" },
   { es: "/aviso-legal/", en: "legal-notice", fr: "mentions-legales" },
   { es: "/blog/", en: "blog", fr: "blog" },
   { es: "/chatgpt-para-marketing-digital/", en: "chatgpt-for-digital-marketing", fr: "chatgpt-pour-marketing-digital" },

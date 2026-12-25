@@ -290,6 +290,10 @@ export default async function GeoPage({ params }: { params: Promise<{ lang: stri
         </div>
       </section>
 
+      <div className="max-w-4xl mx-auto px-4 pt-2">
+        <BlogBanner variant="geo" lang={lang} />
+      </div>
+
       {/* SEO vs GEO comparison */}
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-5xl mx-auto">

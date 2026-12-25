@@ -11,6 +11,8 @@ const FORM_MAP: Record<string, { oferta: string; canal: string }> = {
   "email-marketing":       { oferta: "email-marketing",   canal: "web-servicio-email" },
   "diseno-web":            { oferta: "diseno-web",        canal: "web-servicio-web" },
   "auditoria":             { oferta: "auditoria-seo-geo-gratuita", canal: "web-auditoria-gratuita" },
+  // Landing de visibilidad en IA (22/12/2026): misma oferta que la auditoría gratuita, canal propio para medir la landing.
+  "auditoria-ia":          { oferta: "auditoria-seo-geo-gratuita", canal: "web-landing-auditoria-ia" },
   "google-business":       { oferta: "gbp",               canal: "web-servicio-gbp" },
   "oferta-seo-geo-gbp":    { oferta: "seo-geo-gbp-349",   canal: "web-oferta-seo-geo-gbp" },
   "oferta-web-corporativa": { oferta: "web-corporativa-249", canal: "web-oferta-web" },
@@ -69,7 +71,7 @@ export async function POST(req: NextRequest) {
   const consentComercial = marketing === "si" || marketing === true;
   // En la auditoría gratuita el mensaje es opcional (11/10/2026).
   const message: string = typeof body.message === "string" ? body.message : "";
-  const messageOptional = form_type === "auditoria";
+  const messageOptional = form_type === "auditoria" || form_type === "auditoria-ia";
 
   // «Te llamamos» (landing GEO): solo teléfono. Por ahora avisa por email a info@; no crea oportunidad en MktOS
   // porque su webhook exige nombre y email (pendiente de OK de José para aceptar solo teléfono).

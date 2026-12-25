@@ -235,6 +235,16 @@ export function HeroSlider({ slides: slidesProp, dotLabel = "Ir a la diapositiva
       overlay: "bg-transparent",
     },
     {
+      badge: "Auditoría gratuita en IA",
+      headline: "¿Te recomienda la IA",
+      subheadline: "cuando preguntan por tu sector?",
+      subtitle: "Comprobamos si ChatGPT, Gemini y Perplexity te citan y qué le falta a tu web para que lo hagan. Informe gratuito por email, sin compromiso.",
+      cta: { text: "Quiero mi auditoría en IA", href: "/auditoria-visibilidad-ia/" },
+      cta2: { text: "Ver el servicio GEO", href: "/geo-posicionamiento-ia/" },
+      bg: "/hero-slide-ia.jpg",
+      overlay: "bg-primary-900/30",
+    },
+    {
       badge: "Oferta tienda online",
       headline: "Tu tienda online",
       subheadline: "profesional desde 490€",

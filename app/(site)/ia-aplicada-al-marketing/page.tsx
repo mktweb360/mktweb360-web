@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BlogBanner } from "@/components/BlogBanner";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContactForm } from "@/components/ContactForm";
 import { RelatedArticles } from "@/components/RelatedArticles";
@@ -108,6 +109,10 @@ export default function IAMarketingPage() {
           ))}
         </div>
       </section>
+
+      <div className="max-w-4xl mx-auto px-4 pt-2">
+        <BlogBanner variant="geo" />
+      </div>
 
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-5xl mx-auto">

@@ -266,7 +266,7 @@ export function ArticuloTendencia({ articulo, lang }: { articulo: Articulo; lang
             <p className="font-semibold text-primary-700 mb-2">{c.cta.titulo}</p>
             <p className="text-gray-600 text-sm mb-4">{c.cta.texto}</p>
             <Link
-              href={rutaEn("/auditoria-digital/", lang)}
+              href={rutaEn(c.cta.href ?? "/auditoria-digital/", lang)}
               className="inline-block bg-accent-500 text-white px-6 py-2.5 rounded-full font-semibold text-sm hover:bg-accent-600 transition-colors"
             >
               {c.cta.boton}
