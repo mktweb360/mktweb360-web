@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 171,
+ "total": 173,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -220,14 +220,6 @@
    "description": "Auditoría SEO gratuita con visibilidad en IA y ficha de Google: errores técnicos, oportunidades, competencia y plan de mejora en 24 h laborables."
   },
   {
-   "ruta": "/auditoria-visibilidad-ia/",
-   "url": "https://www.mktweb360.com/auditoria-visibilidad-ia/",
-   "tipo": "servicio",
-   "servicio": "seo",
-   "title": "Auditoría gratuita de visibilidad en IA para empresas",
-   "description": "Comprobamos si ChatGPT, Gemini, Perplexity y la IA de Google citan tu web o recomiendan a tu competencia. Informe gratuito en tu correo en 24 h laborables."
-  },
-  {
    "ruta": "/auditoria-geo-aparecer-chatgpt-gemini-google/",
    "url": "https://www.mktweb360.com/auditoria-geo-aparecer-chatgpt-gemini-google/",
    "tipo": "servicio",
@@ -250,6 +242,14 @@
    "servicio": "seo",
    "title": "Auditoría web paso a paso: checklist de 30 puntos",
    "description": "Cómo hacer una auditoría web con herramientas gratuitas: 30 puntos de indexación, velocidad, contenido, ficha de Google y visibilidad en IA, y cómo leerlos."
+  },
+  {
+   "ruta": "/auditoria-visibilidad-ia/",
+   "url": "https://www.mktweb360.com/auditoria-visibilidad-ia/",
+   "tipo": "servicio",
+   "servicio": "seo",
+   "title": "Auditoría gratuita de visibilidad en IA para empresas",
+   "description": "Comprobamos si ChatGPT, Gemini, Perplexity y la IA de Google citan tu web o recomiendan a tu competencia. Informe gratuito en tu correo en 24 h laborables."
   },
   {
    "ruta": "/aviso-legal/",
@@ -708,6 +708,14 @@
    "description": "Modelo híbrido de ecommerce: montamos toda la infraestructura digital y participamos en el éxito. Setup fijo, gestión mensual y bonus por resultados."
   },
   {
+   "ruta": "/eeat-contenido-util-pyme/",
+   "url": "https://www.mktweb360.com/eeat-contenido-util-pyme/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "E-E-A-T para pymes: cómo demostrar experiencia y confianza",
+   "description": "Qué es E-E-A-T según Google, qué no es (no es un factor de ranking) y qué puede hacer una pyme: autoría, fuentes, casos propios y contacto visible."
+  },
+  {
    "ruta": "/ejemplos-y-diferencias-entre-buscadores-y-navegadores/",
    "url": "https://www.mktweb360.com/ejemplos-y-diferencias-entre-buscadores-y-navegadores/",
    "tipo": "articulo",
@@ -914,6 +922,14 @@
    "servicio": "tienda-online",
    "title": "Importar productos en WooCommerce con CSV",
    "description": "Aprende a importar productos en WooCommerce usando archivos CSV. Formato correcto, errores comunes y cómo subir miles de productos sin trabajo manual."
+  },
+  {
+   "ruta": "/informe-mensual-marketing-digital-pyme/",
+   "url": "https://www.mktweb360.com/informe-mensual-marketing-digital-pyme/",
+   "tipo": "articulo",
+   "servicio": "analitica",
+   "title": "Informe mensual de marketing digital para una pyme",
+   "description": "Cómo montar un informe mensual de una página con GA4, Search Console y la ficha de Google: qué medir, cómo leerlo y qué decisiones tomar cada mes."
   },
   {
    "ruta": "/instagram-para-empresas-que-poner-en-la-biografia-de-instagram/",

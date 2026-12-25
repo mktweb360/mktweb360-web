@@ -17,6 +17,26 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "eeat-contenido-util-pyme": {
+    en: {
+      title: "E-E-A-T for small businesses: how to show experience and trust on your website",
+      excerpt: "What E-E-A-T means according to Google, what it is not (not a ranking factor) and what a small business can do: authorship, sources, own cases and visible contact.",
+    },
+    fr: {
+      title: "E-E-A-T pour les PME : comment montrer expérience et confiance sur votre site",
+      excerpt: "Ce qu’est E-E-A-T selon Google, ce qu’il n’est pas (pas un facteur de classement) et ce qu’une PME peut faire : auteur, sources, cas réels et contact visible.",
+    },
+  },
+  "informe-mensual-marketing-digital-pyme": {
+    en: {
+      title: "Monthly digital marketing report for a small business: what to measure and how to read it",
+      excerpt: "How to build a one-page monthly report with GA4, Search Console and your Google profile: what to measure, how to read it and what to decide each month.",
+    },
+    fr: {
+      title: "Rapport mensuel de marketing digital pour une PME : quoi mesurer et comment le lire",
+      excerpt: "Comment monter un rapport mensuel d’une page avec GA4, Search Console et votre fiche Google : quoi mesurer, comment le lire et quelles décisions prendre.",
+    },
+  },
   "seo-local-conversacional-ficha-google": {
     en: {
       title: "Conversational local SEO: how to adapt your Google Business Profile",
