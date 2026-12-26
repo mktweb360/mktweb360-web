@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 176,
+ "total": 177,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -250,6 +250,14 @@
    "servicio": "seo",
    "title": "Auditoría gratuita de visibilidad en IA para empresas",
    "description": "Comprobamos si ChatGPT, Gemini, Perplexity y la IA de Google citan tu web o recomiendan a tu competencia. Informe gratuito en tu correo en 24 h laborables."
+  },
+  {
+   "ruta": "/aviso-legal-condiciones-venta-desistimiento-tienda-online/",
+   "url": "https://www.mktweb360.com/aviso-legal-condiciones-venta-desistimiento-tienda-online/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Tienda online: aviso legal, condiciones y desistimiento",
+   "description": "Qué datos exige la LSSI en tu web, qué informar antes de vender, cuándo hay 14 días de desistimiento y qué cambia con el nuevo botón de desistimiento."
   },
   {
    "ruta": "/aviso-legal/",

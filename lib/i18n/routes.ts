@@ -187,6 +187,7 @@ export const ROUTES: Route[] = [
   { es: "/email-marketing-legal-espana-lssi/", en: "legal-email-marketing-spain-lssi", fr: "email-marketing-legal-espagne-lssi" },
   { es: "/eeat-contenido-util-pyme/", en: "eeat-helpful-content-small-business", fr: "eeat-contenu-utile-pme" },
   { es: "/informe-mensual-marketing-digital-pyme/", en: "monthly-digital-marketing-report-small-business", fr: "rapport-mensuel-marketing-digital-pme" },
+  { es: "/aviso-legal-condiciones-venta-desistimiento-tienda-online/", en: "legal-notice-terms-withdrawal-online-shop-spain", fr: "mentions-legales-conditions-vente-retractation-boutique-en-ligne" },
   { es: "/ga4-consent-mode-medir-cumpliendo-normativa/", en: "ga4-consent-mode-measure-compliantly", fr: "ga4-consent-mode-mesurer-conformite" },
   { es: "/cookies-web-pyme-consentimiento-banner/", en: "cookies-small-business-website-consent-banner", fr: "cookies-site-web-pme-consentement-banniere" },
   { es: "/rgpd-web-pyme-politica-privacidad-formularios/", en: "gdpr-small-business-website-privacy-policy-forms", fr: "rgpd-site-web-pme-politique-confidentialite-formulaires" },

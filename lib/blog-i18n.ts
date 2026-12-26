@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "aviso-legal-condiciones-venta-desistimiento-tienda-online": {
+    en: {
+      title: "Online shop in Spain: legal notice, terms of sale and right of withdrawal",
+      excerpt: "What Spain’s LSSI requires on your site, what to disclose before selling, when the 14-day withdrawal applies and what the new withdrawal button changes.",
+    },
+    fr: {
+      title: "Boutique en ligne en Espagne : mentions légales, conditions de vente et rétractation",
+      excerpt: "Ce qu’exige la LSSI sur votre site, quoi indiquer avant de vendre, quand joue le délai de 14 jours et ce que change le nouveau bouton de rétractation.",
+    },
+  },
   "ga4-consent-mode-medir-cumpliendo-normativa": {
     en: {
       title: "Consent Mode and GA4: how to measure your website with consent",
