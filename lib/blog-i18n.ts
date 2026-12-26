@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "cookies-web-pyme-consentimiento-banner": {
+    en: {
+      title: "Cookies on a small business website: consent, banner and exemptions",
+      excerpt: "How to comply with cookie rules in Spain: prior consent, a reject button at the same level, exempt cookies and what to check on your website.",
+    },
+    fr: {
+      title: "Cookies sur le site d’une PME : consentement, bandeau et exemptions",
+      excerpt: "Comment respecter les règles sur les cookies en Espagne : consentement préalable, bouton de refus au même niveau, cookies exemptés et points à vérifier.",
+    },
+  },
   "rgpd-web-pyme-politica-privacidad-formularios": {
     en: {
       title: "GDPR on your small business website: privacy policy, forms and record of processing",

@@ -187,6 +187,7 @@ export const ROUTES: Route[] = [
   { es: "/email-marketing-legal-espana-lssi/", en: "legal-email-marketing-spain-lssi", fr: "email-marketing-legal-espagne-lssi" },
   { es: "/eeat-contenido-util-pyme/", en: "eeat-helpful-content-small-business", fr: "eeat-contenu-utile-pme" },
   { es: "/informe-mensual-marketing-digital-pyme/", en: "monthly-digital-marketing-report-small-business", fr: "rapport-mensuel-marketing-digital-pme" },
+  { es: "/cookies-web-pyme-consentimiento-banner/", en: "cookies-small-business-website-consent-banner", fr: "cookies-site-web-pme-consentement-banniere" },
   { es: "/rgpd-web-pyme-politica-privacidad-formularios/", en: "gdpr-small-business-website-privacy-policy-forms", fr: "rgpd-site-web-pme-politique-confidentialite-formulaires" },
   { es: "/ayudas-digitalizar-pyme-2026-tras-kit-digital/", en: "grants-digitalise-sme-spain-2026-after-kit-digital", fr: "aides-numerisation-pme-espagne-2026-apres-kit-digital" },
   { es: "/accesibilidad-web-obligatoria-tiendas-online-espana/", en: "web-accessibility-spain-online-shops-law-11-2023", fr: "accessibilite-web-boutiques-en-ligne-espagne" },

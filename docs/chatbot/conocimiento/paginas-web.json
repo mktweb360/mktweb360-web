@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 174,
+ "total": 175,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -530,6 +530,14 @@
    "servicio": null,
    "title": "Contacto: presupuesto de marketing digital",
    "description": "Contacta con Mkt Web 360. Solicita tu presupuesto gratuito de marketing digital, SEO, Google Ads, redes sociales o diseño web. Tel: +34 622 748 987."
+  },
+  {
+   "ruta": "/cookies-web-pyme-consentimiento-banner/",
+   "url": "https://www.mktweb360.com/cookies-web-pyme-consentimiento-banner/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Cookies en tu web: qué exige la AEPD a una pyme",
+   "description": "Cómo cumplir con las cookies en España: consentimiento previo, botón de rechazar al mismo nivel, cookies exentas y qué revisar en tu web."
   },
   {
    "ruta": "/creacion-de-blog/",
