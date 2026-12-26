@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 173,
+ "total": 180,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -250,6 +250,14 @@
    "servicio": "seo",
    "title": "Auditoría gratuita de visibilidad en IA para empresas",
    "description": "Comprobamos si ChatGPT, Gemini, Perplexity y la IA de Google citan tu web o recomiendan a tu competencia. Informe gratuito en tu correo en 24 h laborables."
+  },
+  {
+   "ruta": "/aviso-legal-condiciones-venta-desistimiento-tienda-online/",
+   "url": "https://www.mktweb360.com/aviso-legal-condiciones-venta-desistimiento-tienda-online/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Tienda online: aviso legal, condiciones y desistimiento",
+   "description": "Qué datos exige la LSSI en tu web, qué informar antes de vender, cuándo hay 14 días de desistimiento y qué cambia con el nuevo botón de desistimiento."
   },
   {
    "ruta": "/aviso-legal/",
@@ -532,6 +540,22 @@
    "description": "Contacta con Mkt Web 360. Solicita tu presupuesto gratuito de marketing digital, SEO, Google Ads, redes sociales o diseño web. Tel: +34 622 748 987."
   },
   {
+   "ruta": "/cookies-web-pyme-consentimiento-banner/",
+   "url": "https://www.mktweb360.com/cookies-web-pyme-consentimiento-banner/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Cookies en tu web: qué exige la AEPD a una pyme",
+   "description": "Cómo cumplir con las cookies en España: consentimiento previo, botón de rechazar al mismo nivel, cookies exentas y qué revisar en tu web."
+  },
+  {
+   "ruta": "/core-web-vitals-que-revisar-web-pyme/",
+   "url": "https://www.mktweb360.com/core-web-vitals-que-revisar-web-pyme/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Core Web Vitals para pymes: qué medir",
+   "description": "Qué son LCP, INP y CLS, cuáles son los umbrales de Google, cómo leer PageSpeed Insights y Search Console y qué papel tienen en el SEO de tu web."
+  },
+  {
    "ruta": "/creacion-de-blog/",
    "url": "https://www.mktweb360.com/creacion-de-blog/",
    "tipo": "servicio",
@@ -594,6 +618,14 @@
    "servicio": null,
    "title": "Cuota de autónomos 2026: tramos y cambios",
    "description": "Cuota de autónomos 2026: tabla de tramos por rendimientos, MEI, tarifa plana de 80 € y cómo cambiar tu base de cotización durante el año."
+  },
+  {
+   "ruta": "/datos-estructurados-negocio-local-localbusiness/",
+   "url": "https://www.mktweb360.com/datos-estructurados-negocio-local-localbusiness/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Datos estructurados LocalBusiness para negocios locales",
+   "description": "Cómo marcar con JSON-LD los datos de tu negocio local: propiedades obligatorias y recomendadas de Google, pruebas y por qué no sirve marcar tus reseñas."
   },
   {
    "ruta": "/descubre-el-analisis-pestel-en-el-marketing-digital/",
@@ -770,6 +802,14 @@
    "servicio": "ia-chatbots",
    "title": "Verifactu aplazado a 2028 y factura electrónica: fechas para autónomos y pymes",
    "description": "Verifactu y la factura electrónica obligatoria son dos cosas distintas. Verifactu se aplaza al 6 de octubre de 2028 (RDL 43/2026) y la factura electrónica entre empresas llega en 2027-2029. A quién afecta cada una y qué revisar en tu tienda online, tu TPV y tu programa de facturación."
+  },
+  {
+   "ruta": "/ga4-consent-mode-medir-cumpliendo-normativa/",
+   "url": "https://www.mktweb360.com/ga4-consent-mode-medir-cumpliendo-normativa/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Consent Mode y GA4: medir con consentimiento",
+   "description": "Qué es Google Consent Mode, qué cambia entre modo básico y avanzado, qué señales enviar y cómo encaja con la guía de cookies de la AEPD."
   },
   {
    "ruta": "/geo-para-pymes-como-aparecer-en-respuestas-ia-sin-ser-una-gran-marca/",
@@ -1180,6 +1220,14 @@
    "description": "Cómo conseguir más reseñas en Google sin infringir las políticas ni la ley española: qué está prohibido, cómo pedirlas bien y cómo responder a las negativas."
   },
   {
+   "ruta": "/rgpd-web-pyme-politica-privacidad-formularios/",
+   "url": "https://www.mktweb360.com/rgpd-web-pyme-politica-privacidad-formularios/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "RGPD en la web de tu pyme: qué hacer paso a paso",
+   "description": "Qué debe incluir tu política de privacidad y tus formularios, cuándo necesitas registro de tratamientos, cómo usar Facilita RGPD y qué plazos marca la AEPD."
+  },
+  {
    "ruta": "/sem-publicidad-ppc/",
    "url": "https://www.mktweb360.com/sem-publicidad-ppc/",
    "tipo": "articulo",
@@ -1362,6 +1410,14 @@
    "servicio": "ia-chatbots",
    "title": "Análisis DAFO en marketing: guía completa",
    "description": "Qué es el análisis DAFO y cómo aplicarlo a tu estrategia de marketing digital: debilidades, amenazas, fortalezas y oportunidades con ejemplos prácticos."
+  },
+  {
+   "ruta": "/whatsapp-business-marketing-ley-plataforma/",
+   "url": "https://www.mktweb360.com/whatsapp-business-marketing-ley-plataforma/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "WhatsApp Business y marketing: ley y reglas de Meta",
+   "description": "Cómo enviar mensajes comerciales por WhatsApp sin incumplir la LSSI ni la política de WhatsApp: consentimiento, listas de difusión, plantillas y bajas."
   },
   {
    "ruta": "/whatsapp-business-para-empresas/",

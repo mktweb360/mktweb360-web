@@ -17,6 +17,76 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "datos-estructurados-negocio-local-localbusiness": {
+    en: {
+      title: "LocalBusiness structured data: a guide for local businesses",
+      excerpt: "How to mark up your local business with JSON-LD: Google’s required and recommended properties, testing, and why marking up your own reviews fails.",
+    },
+    fr: {
+      title: "Données structurées LocalBusiness : guide pour entreprises locales",
+      excerpt: "Baliser en JSON-LD votre entreprise locale : propriétés requises et recommandées par Google, tests, et pourquoi baliser vos propres avis ne sert à rien.",
+    },
+  },
+  "core-web-vitals-que-revisar-web-pyme": {
+    en: {
+      title: "Core Web Vitals for small businesses: what to measure and how to read it",
+      excerpt: "What LCP, INP and CLS are, Google’s thresholds, how to read PageSpeed Insights and Search Console, and what role they play in your site’s SEO.",
+    },
+    fr: {
+      title: "Core Web Vitals pour PME : que mesurer et comment les interpréter",
+      excerpt: "Ce que sont LCP, INP et CLS, les seuils de Google, comment lire PageSpeed Insights et Search Console et leur rôle dans le SEO de votre site.",
+    },
+  },
+  "whatsapp-business-marketing-ley-plataforma": {
+    en: {
+      title: "WhatsApp Business marketing: what Spanish law allows and what Meta requires",
+      excerpt: "How to send marketing messages on WhatsApp without breaking Spain’s LSSI or WhatsApp’s policy: consent, broadcast lists, templates and opt-outs.",
+    },
+    fr: {
+      title: "WhatsApp Business et marketing : ce que permet la loi et ce qu’exige Meta",
+      excerpt: "Envoyer des messages commerciaux sur WhatsApp sans enfreindre la LSSI ni la politique de WhatsApp : consentement, listes de diffusion, modèles, désabonnement.",
+    },
+  },
+  "aviso-legal-condiciones-venta-desistimiento-tienda-online": {
+    en: {
+      title: "Online shop in Spain: legal notice, terms of sale and right of withdrawal",
+      excerpt: "What Spain’s LSSI requires on your site, what to disclose before selling, when the 14-day withdrawal applies and what the new withdrawal button changes.",
+    },
+    fr: {
+      title: "Boutique en ligne en Espagne : mentions légales, conditions de vente et rétractation",
+      excerpt: "Ce qu’exige la LSSI sur votre site, quoi indiquer avant de vendre, quand joue le délai de 14 jours et ce que change le nouveau bouton de rétractation.",
+    },
+  },
+  "ga4-consent-mode-medir-cumpliendo-normativa": {
+    en: {
+      title: "Consent Mode and GA4: how to measure your website with consent",
+      excerpt: "What Google Consent Mode is, how basic and advanced modes differ, which signals to send and how it fits the AEPD cookie guide.",
+    },
+    fr: {
+      title: "Consent Mode et GA4 : comment mesurer votre site avec consentement",
+      excerpt: "Ce qu’est Google Consent Mode, la différence entre mode de base et avancé, les signaux à envoyer et le lien avec le guide cookies de l’AEPD.",
+    },
+  },
+  "cookies-web-pyme-consentimiento-banner": {
+    en: {
+      title: "Cookies on a small business website: consent, banner and exemptions",
+      excerpt: "How to comply with cookie rules in Spain: prior consent, a reject button at the same level, exempt cookies and what to check on your website.",
+    },
+    fr: {
+      title: "Cookies sur le site d’une PME : consentement, bandeau et exemptions",
+      excerpt: "Comment respecter les règles sur les cookies en Espagne : consentement préalable, bouton de refus au même niveau, cookies exemptés et points à vérifier.",
+    },
+  },
+  "rgpd-web-pyme-politica-privacidad-formularios": {
+    en: {
+      title: "GDPR on your small business website: privacy policy, forms and record of processing",
+      excerpt: "What your privacy policy and forms must include, when you need a record of processing, how to use the AEPD's Facilita RGPD tool and which deadlines apply.",
+    },
+    fr: {
+      title: "RGPD sur le site de votre PME : politique de confidentialité, formulaires et registre des traitements",
+      excerpt: "Ce que doivent contenir votre politique de confidentialité et vos formulaires, quand tenir un registre des traitements, comment utiliser Facilita RGPD et quels délais.",
+    },
+  },
   "eeat-contenido-util-pyme": {
     en: {
       title: "E-E-A-T for small businesses: how to show experience and trust on your website",
