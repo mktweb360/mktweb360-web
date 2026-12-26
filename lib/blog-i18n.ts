@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "datos-estructurados-negocio-local-localbusiness": {
+    en: {
+      title: "LocalBusiness structured data: a guide for local businesses",
+      excerpt: "How to mark up your local business with JSON-LD: Google’s required and recommended properties, testing, and why marking up your own reviews fails.",
+    },
+    fr: {
+      title: "Données structurées LocalBusiness : guide pour entreprises locales",
+      excerpt: "Baliser en JSON-LD votre entreprise locale : propriétés requises et recommandées par Google, tests, et pourquoi baliser vos propres avis ne sert à rien.",
+    },
+  },
   "core-web-vitals-que-revisar-web-pyme": {
     en: {
       title: "Core Web Vitals for small businesses: what to measure and how to read it",

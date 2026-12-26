@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 179,
+ "total": 180,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -618,6 +618,14 @@
    "servicio": null,
    "title": "Cuota de autónomos 2026: tramos y cambios",
    "description": "Cuota de autónomos 2026: tabla de tramos por rendimientos, MEI, tarifa plana de 80 € y cómo cambiar tu base de cotización durante el año."
+  },
+  {
+   "ruta": "/datos-estructurados-negocio-local-localbusiness/",
+   "url": "https://www.mktweb360.com/datos-estructurados-negocio-local-localbusiness/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Datos estructurados LocalBusiness para negocios locales",
+   "description": "Cómo marcar con JSON-LD los datos de tu negocio local: propiedades obligatorias y recomendadas de Google, pruebas y por qué no sirve marcar tus reseñas."
   },
   {
    "ruta": "/descubre-el-analisis-pestel-en-el-marketing-digital/",

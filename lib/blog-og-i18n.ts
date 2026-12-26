@@ -21,6 +21,7 @@ export const OG_I18N: Record<string, { en: string; fr: string }> = {
   "email-marketing-legal-espana-lssi": { en: "/og-legal-email-marketing-spain-lssi.jpg", fr: "/og-email-marketing-legal-espagne-lssi.jpg" },
   "eeat-contenido-util-pyme": { en: "/og-eeat-helpful-content-small-business.jpg", fr: "/og-eeat-contenu-utile-pme.jpg" },
   "informe-mensual-marketing-digital-pyme": { en: "/og-monthly-digital-marketing-report-small-business.jpg", fr: "/og-rapport-mensuel-marketing-digital-pme.jpg" },
+  "datos-estructurados-negocio-local-localbusiness": { en: "/og-structured-data-local-business-localbusiness.jpg", fr: "/og-donnees-structurees-entreprise-locale-localbusiness.jpg" },
   "core-web-vitals-que-revisar-web-pyme": { en: "/og-core-web-vitals-small-business-website.jpg", fr: "/og-core-web-vitals-site-web-pme.jpg" },
   "whatsapp-business-marketing-ley-plataforma": { en: "/og-whatsapp-business-marketing-law-platform-rules.jpg", fr: "/og-whatsapp-business-marketing-loi-regles-plateforme.jpg" },
   "aviso-legal-condiciones-venta-desistimiento-tienda-online": { en: "/og-legal-notice-terms-withdrawal-online-shop-spain.jpg", fr: "/og-mentions-legales-conditions-vente-retractation-boutique-en-ligne.jpg" },

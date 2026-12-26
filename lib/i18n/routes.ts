@@ -187,6 +187,7 @@ export const ROUTES: Route[] = [
   { es: "/email-marketing-legal-espana-lssi/", en: "legal-email-marketing-spain-lssi", fr: "email-marketing-legal-espagne-lssi" },
   { es: "/eeat-contenido-util-pyme/", en: "eeat-helpful-content-small-business", fr: "eeat-contenu-utile-pme" },
   { es: "/informe-mensual-marketing-digital-pyme/", en: "monthly-digital-marketing-report-small-business", fr: "rapport-mensuel-marketing-digital-pme" },
+  { es: "/datos-estructurados-negocio-local-localbusiness/", en: "structured-data-local-business-localbusiness", fr: "donnees-structurees-entreprise-locale-localbusiness" },
   { es: "/core-web-vitals-que-revisar-web-pyme/", en: "core-web-vitals-small-business-website", fr: "core-web-vitals-site-web-pme" },
   { es: "/whatsapp-business-marketing-ley-plataforma/", en: "whatsapp-business-marketing-law-platform-rules", fr: "whatsapp-business-marketing-loi-regles-plateforme" },
   { es: "/aviso-legal-condiciones-venta-desistimiento-tienda-online/", en: "legal-notice-terms-withdrawal-online-shop-spain", fr: "mentions-legales-conditions-vente-retractation-boutique-en-ligne" },
