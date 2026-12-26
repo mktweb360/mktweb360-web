@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "core-web-vitals-que-revisar-web-pyme": {
+    en: {
+      title: "Core Web Vitals for small businesses: what to measure and how to read it",
+      excerpt: "What LCP, INP and CLS are, Google’s thresholds, how to read PageSpeed Insights and Search Console, and what role they play in your site’s SEO.",
+    },
+    fr: {
+      title: "Core Web Vitals pour PME : que mesurer et comment les interpréter",
+      excerpt: "Ce que sont LCP, INP et CLS, les seuils de Google, comment lire PageSpeed Insights et Search Console et leur rôle dans le SEO de votre site.",
+    },
+  },
   "whatsapp-business-marketing-ley-plataforma": {
     en: {
       title: "WhatsApp Business marketing: what Spanish law allows and what Meta requires",

@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 178,
+ "total": 179,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -546,6 +546,14 @@
    "servicio": "seo",
    "title": "Cookies en tu web: qué exige la AEPD a una pyme",
    "description": "Cómo cumplir con las cookies en España: consentimiento previo, botón de rechazar al mismo nivel, cookies exentas y qué revisar en tu web."
+  },
+  {
+   "ruta": "/core-web-vitals-que-revisar-web-pyme/",
+   "url": "https://www.mktweb360.com/core-web-vitals-que-revisar-web-pyme/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Core Web Vitals para pymes: qué medir",
+   "description": "Qué son LCP, INP y CLS, cuáles son los umbrales de Google, cómo leer PageSpeed Insights y Search Console y qué papel tienen en el SEO de tu web."
   },
   {
    "ruta": "/creacion-de-blog/",
