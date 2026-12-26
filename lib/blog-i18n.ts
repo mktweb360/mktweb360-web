@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "whatsapp-business-marketing-ley-plataforma": {
+    en: {
+      title: "WhatsApp Business marketing: what Spanish law allows and what Meta requires",
+      excerpt: "How to send marketing messages on WhatsApp without breaking Spain’s LSSI or WhatsApp’s policy: consent, broadcast lists, templates and opt-outs.",
+    },
+    fr: {
+      title: "WhatsApp Business et marketing : ce que permet la loi et ce qu’exige Meta",
+      excerpt: "Envoyer des messages commerciaux sur WhatsApp sans enfreindre la LSSI ni la politique de WhatsApp : consentement, listes de diffusion, modèles, désabonnement.",
+    },
+  },
   "aviso-legal-condiciones-venta-desistimiento-tienda-online": {
     en: {
       title: "Online shop in Spain: legal notice, terms of sale and right of withdrawal",

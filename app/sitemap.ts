@@ -180,6 +180,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/email-marketing-legal-espana-lssi/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/eeat-contenido-util-pyme/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/informe-mensual-marketing-digital-pyme/", priority: 0.7, changeFrequency: "monthly" as const },
+    { url: "/whatsapp-business-marketing-ley-plataforma/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/aviso-legal-condiciones-venta-desistimiento-tienda-online/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/ga4-consent-mode-medir-cumpliendo-normativa/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/cookies-web-pyme-consentimiento-banner/", priority: 0.7, changeFrequency: "monthly" as const },

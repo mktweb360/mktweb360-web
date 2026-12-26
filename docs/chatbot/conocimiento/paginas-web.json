@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 177,
+ "total": 178,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -1394,6 +1394,14 @@
    "servicio": "ia-chatbots",
    "title": "Análisis DAFO en marketing: guía completa",
    "description": "Qué es el análisis DAFO y cómo aplicarlo a tu estrategia de marketing digital: debilidades, amenazas, fortalezas y oportunidades con ejemplos prácticos."
+  },
+  {
+   "ruta": "/whatsapp-business-marketing-ley-plataforma/",
+   "url": "https://www.mktweb360.com/whatsapp-business-marketing-ley-plataforma/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "WhatsApp Business y marketing: ley y reglas de Meta",
+   "description": "Cómo enviar mensajes comerciales por WhatsApp sin incumplir la LSSI ni la política de WhatsApp: consentimiento, listas de difusión, plantillas y bajas."
   },
   {
    "ruta": "/whatsapp-business-para-empresas/",
