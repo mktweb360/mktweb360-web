@@ -21,6 +21,7 @@ export const OG_I18N: Record<string, { en: string; fr: string }> = {
   "email-marketing-legal-espana-lssi": { en: "/og-legal-email-marketing-spain-lssi.jpg", fr: "/og-email-marketing-legal-espagne-lssi.jpg" },
   "eeat-contenido-util-pyme": { en: "/og-eeat-helpful-content-small-business.jpg", fr: "/og-eeat-contenu-utile-pme.jpg" },
   "informe-mensual-marketing-digital-pyme": { en: "/og-monthly-digital-marketing-report-small-business.jpg", fr: "/og-rapport-mensuel-marketing-digital-pme.jpg" },
+  "rgpd-web-pyme-politica-privacidad-formularios": { en: "/og-gdpr-small-business-website-privacy-policy-forms.jpg", fr: "/og-rgpd-site-web-pme-politique-confidentialite-formulaires.jpg" },
   "ayudas-digitalizar-pyme-2026-tras-kit-digital": { en: "/og-grants-digitalise-sme-spain-2026-after-kit-digital.jpg", fr: "/og-aides-numerisation-pme-espagne-2026-apres-kit-digital.jpg" },
   "accesibilidad-web-obligatoria-tiendas-online-espana": { en: "/og-web-accessibility-spain-online-shops-law-11-2023.jpg", fr: "/og-accessibilite-web-boutiques-en-ligne-espagne.jpg" },
 };

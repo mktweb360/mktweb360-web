@@ -180,6 +180,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/email-marketing-legal-espana-lssi/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/eeat-contenido-util-pyme/", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/informe-mensual-marketing-digital-pyme/", priority: 0.7, changeFrequency: "monthly" as const },
+    { url: "/rgpd-web-pyme-politica-privacidad-formularios/", priority: 0.7, changeFrequency: "monthly" as const },
   ];
 
   // Páginas legales con noindex: fuera del sitemap en los tres idiomas (28/10/2026).

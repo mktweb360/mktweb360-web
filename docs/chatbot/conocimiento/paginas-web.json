@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 173,
+ "total": 174,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -1178,6 +1178,14 @@
    "servicio": null,
    "title": "Reseñas en Google: cómo conseguirlas legalmente en 2026 | Mkt Web 360",
    "description": "Cómo conseguir más reseñas en Google sin infringir las políticas ni la ley española: qué está prohibido, cómo pedirlas bien y cómo responder a las negativas."
+  },
+  {
+   "ruta": "/rgpd-web-pyme-politica-privacidad-formularios/",
+   "url": "https://www.mktweb360.com/rgpd-web-pyme-politica-privacidad-formularios/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "RGPD en la web de tu pyme: qué hacer paso a paso",
+   "description": "Qué debe incluir tu política de privacidad y tus formularios, cuándo necesitas registro de tratamientos, cómo usar Facilita RGPD y qué plazos marca la AEPD."
   },
   {
    "ruta": "/sem-publicidad-ppc/",

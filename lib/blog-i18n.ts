@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "rgpd-web-pyme-politica-privacidad-formularios": {
+    en: {
+      title: "GDPR on your small business website: privacy policy, forms and record of processing",
+      excerpt: "What your privacy policy and forms must include, when you need a record of processing, how to use the AEPD's Facilita RGPD tool and which deadlines apply.",
+    },
+    fr: {
+      title: "RGPD sur le site de votre PME : politique de confidentialité, formulaires et registre des traitements",
+      excerpt: "Ce que doivent contenir votre politique de confidentialité et vos formulaires, quand tenir un registre des traitements, comment utiliser Facilita RGPD et quels délais.",
+    },
+  },
   "eeat-contenido-util-pyme": {
     en: {
       title: "E-E-A-T for small businesses: how to show experience and trust on your website",
