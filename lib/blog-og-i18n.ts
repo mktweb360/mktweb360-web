@@ -21,6 +21,7 @@ export const OG_I18N: Record<string, { en: string; fr: string }> = {
   "email-marketing-legal-espana-lssi": { en: "/og-legal-email-marketing-spain-lssi.jpg", fr: "/og-email-marketing-legal-espagne-lssi.jpg" },
   "eeat-contenido-util-pyme": { en: "/og-eeat-helpful-content-small-business.jpg", fr: "/og-eeat-contenu-utile-pme.jpg" },
   "informe-mensual-marketing-digital-pyme": { en: "/og-monthly-digital-marketing-report-small-business.jpg", fr: "/og-rapport-mensuel-marketing-digital-pme.jpg" },
+  "ga4-consent-mode-medir-cumpliendo-normativa": { en: "/og-ga4-consent-mode-measure-compliantly.jpg", fr: "/og-ga4-consent-mode-mesurer-conformite.jpg" },
   "cookies-web-pyme-consentimiento-banner": { en: "/og-cookies-small-business-website-consent-banner.jpg", fr: "/og-cookies-site-web-pme-consentement-banniere.jpg" },
   "rgpd-web-pyme-politica-privacidad-formularios": { en: "/og-gdpr-small-business-website-privacy-policy-forms.jpg", fr: "/og-rgpd-site-web-pme-politique-confidentialite-formulaires.jpg" },
   "ayudas-digitalizar-pyme-2026-tras-kit-digital": { en: "/og-grants-digitalise-sme-spain-2026-after-kit-digital.jpg", fr: "/og-aides-numerisation-pme-espagne-2026-apres-kit-digital.jpg" },

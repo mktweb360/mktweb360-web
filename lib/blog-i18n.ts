@@ -17,6 +17,16 @@ export type PostI18n = {
 };
 
 export const BLOG_I18N: Record<string, PostI18n> = {
+  "ga4-consent-mode-medir-cumpliendo-normativa": {
+    en: {
+      title: "Consent Mode and GA4: how to measure your website with consent",
+      excerpt: "What Google Consent Mode is, how basic and advanced modes differ, which signals to send and how it fits the AEPD cookie guide.",
+    },
+    fr: {
+      title: "Consent Mode et GA4 : comment mesurer votre site avec consentement",
+      excerpt: "Ce qu’est Google Consent Mode, la différence entre mode de base et avancé, les signaux à envoyer et le lien avec le guide cookies de l’AEPD.",
+    },
+  },
   "cookies-web-pyme-consentimiento-banner": {
     en: {
       title: "Cookies on a small business website: consent, banner and exemptions",

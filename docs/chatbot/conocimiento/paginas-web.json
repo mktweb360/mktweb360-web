@@ -1,7 +1,7 @@
 {
  "generado": "2026-10-17T19:09:54.935Z",
  "fuente": "app/(site)/*/page.tsx (metadata)",
- "total": 175,
+ "total": 176,
  "paginas": [
   {
    "ruta": "/5-factores-web-academias-centros-formacion/",
@@ -778,6 +778,14 @@
    "servicio": "ia-chatbots",
    "title": "Verifactu aplazado a 2028 y factura electrónica: fechas para autónomos y pymes",
    "description": "Verifactu y la factura electrónica obligatoria son dos cosas distintas. Verifactu se aplaza al 6 de octubre de 2028 (RDL 43/2026) y la factura electrónica entre empresas llega en 2027-2029. A quién afecta cada una y qué revisar en tu tienda online, tu TPV y tu programa de facturación."
+  },
+  {
+   "ruta": "/ga4-consent-mode-medir-cumpliendo-normativa/",
+   "url": "https://www.mktweb360.com/ga4-consent-mode-medir-cumpliendo-normativa/",
+   "tipo": "articulo",
+   "servicio": "seo",
+   "title": "Consent Mode y GA4: medir con consentimiento",
+   "description": "Qué es Google Consent Mode, qué cambia entre modo básico y avanzado, qué señales enviar y cómo encaja con la guía de cookies de la AEPD."
   },
   {
    "ruta": "/geo-para-pymes-como-aparecer-en-respuestas-ia-sin-ser-una-gran-marca/",
