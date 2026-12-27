@@ -30,7 +30,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-06-12",
-  dateModified: "2026-06-12",
+  dateModified: "2026-12-27",
   url: "https://www.mktweb360.com/google-merchant-center-ecommerce-guia/",
   mainEntityOfPage: "https://www.mktweb360.com/google-merchant-center-ecommerce-guia/",
   inLanguage: "es-ES",
@@ -58,6 +58,10 @@ const FAQS = [
     q: "¿Qué diferencia hay entre Google Shopping orgánico y campañas de Shopping?",
     a: "El Shopping orgánico (fichas gratuitas) muestra tus productos en Google sin coste, con menor control sobre la visibilidad. Las campañas de Shopping (Google Ads) te permiten pagar para aparecer en posiciones destacadas con mayor control sobre presupuesto, segmentación y optimización.",
   },
+  {
+    q: "¿Qué pasa si Google me avisa de un problema en Merchant Center?",
+    a: "Según la ayuda de Merchant Center, con la mayoría de infracciones recibes un correo y 7 o 28 días naturales para corregirlas; con las graves, la cuenta puede suspenderse sin aviso. Tras corregir, puedes solicitar una revisión, que puede tardar hasta siete días hábiles. Google decide si la aprueba.",
+  },
 ];
 
 const faqSchema = {
@@ -83,6 +87,7 @@ export default function GoogleMerchantCenterPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">Ecommerce</span>
             <time className="text-sm text-gray-400" dateTime="2026-06-12">12 de junio de 2026</time>
+            <span className="text-sm text-gray-400">· actualizado el 27 de diciembre de 2026</span>
             <AuthorByline />
           </div>
           <h1 className="text-4xl font-bold text-primary-600 mb-4 leading-tight">
@@ -103,7 +108,7 @@ export default function GoogleMerchantCenterPage() {
 
         <div className="text-gray-700 space-y-6 leading-relaxed">
           <p>
-            Google Shopping es uno de los canales de captación más efectivos para ecommerce. Cuando alguien busca "comprar zapatillas trail baratas" o "auriculares inalámbricos oferta", Google muestra fichas de productos con imagen, precio y tienda antes de los resultados orgánicos. Estar ahí — con productos bien configurados — marca una diferencia enorme en visibilidad y ventas.
+            Google Shopping es uno de los canales de captación más efectivos para ecommerce. Cuando alguien busca &quot;comprar zapatillas trail baratas&quot; o &quot;auriculares inalámbricos oferta&quot;, Google muestra fichas de productos con imagen, precio y tienda antes de los resultados orgánicos. Estar ahí — con productos bien configurados — marca una diferencia enorme en visibilidad y ventas.
           </p>
 
           <h2 className="text-2xl font-bold text-primary-600">Qué es Google Merchant Center y para qué sirve</h2>
@@ -127,6 +132,11 @@ export default function GoogleMerchantCenterPage() {
 
           <h2 className="text-2xl font-bold text-primary-600">Errores frecuentes que generan productos rechazados</h2>
           <p>Los rechazos más habituales son imágenes con marca de agua o fondo blanco incorrecto, precios que no coinciden entre el feed y la web, disponibilidad desactualizada, URLs de producto rotas o redirigidas incorrectamente, y políticas de devolución que no cumplen los requisitos de Google. Mantener el feed actualizado en tiempo real y con datos coherentes entre el feed y la web es lo que evita la mayoría de rechazos.</p>
+
+          <h2 className="text-2xl font-bold text-primary-600">Qué hacer si te avisan de un problema o te suspenden la cuenta</h2>
+          <p>Según la ayuda de Merchant Center, con la mayoría de las infracciones Google envía un correo de aviso y da <strong>7 o 28 días naturales</strong> para corregirlas; con las infracciones graves la cuenta puede suspenderse sin aviso previo. Si corriges el problema, puedes pedir una revisión desde el apartado de problemas de la cuenta; la propia ayuda indica que las revisiones pueden tardar hasta siete días hábiles, así que conviene no tocar a la vez muchas cosas distintas y dejar constancia de lo que has cambiado. Si tu cuenta sigue dentro del periodo de aviso, Google la vuelve a revisar al terminarlo.</p>
+          <p>Lo que sí está en tu mano: que el precio y la disponibilidad del feed coincidan con la página de producto, que las páginas de producto no den error ni redirijan a la portada, y que la web tenga a la vista datos de contacto y política de devoluciones. Ninguna de estas medidas garantiza que Google apruebe la cuenta: la decisión es suya.</p>
+          <p className="text-sm text-gray-500">Fuentes: <a href="https://support.google.com/merchants/answer/6150127" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Ayuda de Merchant Center: política de tergiversación</a> · <a href="https://support.google.com/merchants/answer/13585221" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Solicitar una revisión de los problemas</a> · <a href="https://support.google.com/merchants/answer/13693195" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Resolver avisos y suspensiones de políticas</a> (consultadas el 27/12/2026).</p>
 
           <h2 className="text-2xl font-bold text-primary-600">De fichas gratuitas a campañas de Shopping que venden</h2>
           <p>Las fichas gratuitas de Google Shopping son un buen punto de partida para ganar visibilidad sin coste. Las campañas de Shopping pagadas (ahora integradas en las campañas Performance Max de Google Ads) permiten mayor control sobre presupuesto, segmentación por tipo de producto y optimización basada en datos de conversión. Combinar ambas — fichas orgánicas bien trabajadas y campañas pagadas optimizadas — es la estrategia que mejor funciona para ecommerce en 2026.</p>

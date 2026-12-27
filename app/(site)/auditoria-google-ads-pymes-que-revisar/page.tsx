@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-09-25",
-  dateModified: "2026-09-25",
+  dateModified: "2026-12-27",
   image: "https://www.mktweb360.com/og-auditoria-google-ads-pymes-que-revisar.jpg",
   url: "https://www.mktweb360.com/auditoria-google-ads-pymes-que-revisar/",
   mainEntityOfPage: "https://www.mktweb360.com/auditoria-google-ads-pymes-que-revisar/",
@@ -107,6 +107,7 @@ export default function AuditoriaGoogleAdsPymesPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">SEM</span>
             <time className="text-sm text-gray-400" dateTime="2026-09-25">25 de septiembre de 2026</time>
+            <span className="text-sm text-gray-400">· actualizado el 27 de diciembre de 2026</span>
             <AuthorByline />
           </div>
           <h1 className="text-4xl font-bold text-primary-600 mb-4 leading-tight">
@@ -234,6 +235,12 @@ export default function AuditoriaGoogleAdsPymesPage() {
               </li>
             ))}
           </ul>
+          <p>
+            Sobre la <strong>puntuación de optimización</strong>: según la ayuda de Google Ads es una estimación de 0 a 100 % de lo bien configurada que está la cuenta, y se llega al 100 % aplicando <em>o descartando</em> las recomendaciones. Las recomendaciones se orientan al objetivo de negocio que Google detecta, por ejemplo maximizar conversiones; si ese objetivo no es el tuyo, descarta las que no encajen en lugar de perseguir el 100 %. Revisa cada una antes de aplicarla, sobre todo las que cambian pujas, presupuestos o la ampliación de palabras clave. Fuente: <a href="https://support.google.com/google-ads/answer/9061546" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">Ayuda de Google Ads: acerca de la puntuación de optimización</a> (consultada el 27/12/2026).
+          </p>
+          <p>
+            Si tus campañas de Búsqueda usan funciones automáticas de ampliación, mira también cómo controlarlas en <Link href="/ai-max-google-ads-que-es-como-controlarlo/" className="text-accent-500 hover:underline">nuestra guía de AI Max para Google Ads</Link>.
+          </p>
 
           <BlogBanner variant="default" />
 

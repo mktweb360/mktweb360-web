@@ -31,7 +31,7 @@ const articleSchema = {
   author: autorSchema(),
   publisher: { "@type": "Organization", "@id": "https://www.mktweb360.com/#organization", name: "Mkt Web 360 SLU", url: "https://www.mktweb360.com" },
   datePublished: "2026-09-25",
-  dateModified: "2026-09-25",
+  dateModified: "2026-12-27",
   image: "https://www.mktweb360.com/og-auditoria-geo-aparecer-chatgpt-gemini-google.jpg",
   url: "https://www.mktweb360.com/auditoria-geo-aparecer-chatgpt-gemini-google/",
   mainEntityOfPage: "https://www.mktweb360.com/auditoria-geo-aparecer-chatgpt-gemini-google/",
@@ -102,6 +102,8 @@ const fuentes = [
   },
   { texto: "OpenAI: Publishers and developers FAQ.", url: "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" },
   { texto: "Perplexity: Perplexity crawlers.", url: "https://docs.perplexity.ai/docs/resources/perplexity-crawlers" },
+  { texto: "OpenAI: Overview of OpenAI Crawlers (consultado el 27/12/2026).", url: "https://developers.openai.com/api/docs/bots" },
+  { texto: "Google for Developers: Overview of the Google-Extended token (consultado el 27/12/2026).", url: "https://developers.google.com/crawling/docs/google-extended" },
   {
     texto: "Google Search Central: Datos estructurados de LocalBusiness.",
     url: "https://developers.google.com/search/docs/appearance/structured-data/local-business",
@@ -122,6 +124,7 @@ export default function AuditoriaGeoPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">GEO</span>
             <time className="text-sm text-gray-400" dateTime="2026-09-25">25 de septiembre de 2026</time>
+            <span className="text-sm text-gray-400">· actualizado el 27 de diciembre de 2026</span>
             <AuthorByline />
           </div>
           <h1 className="text-4xl font-bold text-primary-600 mb-4 leading-tight">
@@ -250,6 +253,9 @@ export default function AuditoriaGeoPage() {
               </li>
             ))}
           </ul>
+          <p>
+            Ojo con distinguir los rastreadores, porque cada uno hace algo distinto. Según la documentación de OpenAI, <strong>OAI-SearchBot</strong> sirve para mostrar webs en la búsqueda de ChatGPT y <strong>GPTBot</strong> es otro rastreador que se controla por separado en robots.txt; <strong>ChatGPT-User</strong> actúa cuando una persona lo pide y OpenAI indica que las reglas de robots.txt pueden no aplicarse. Y <strong>Google-Extended</strong> es un token de robots.txt que gestiona el uso del contenido para los modelos Gemini y, según la documentación de Google, no afecta a la Búsqueda. Para AI Overviews y el Modo IA, comprueba en la documentación de Google qué controles aplican antes de decidir. Bloquear un rastreador de entrenamiento y permitir el de búsqueda es una decisión de política de contenidos tuya. Recuerda también que un bloqueo en el cortafuegos o la CDN no se ve en robots.txt. Los cambios pueden tardar en reflejarse (OpenAI habla de unas 24 horas) y estas páginas de documentación cambian con frecuencia: revísalas antes de tocar nada.
+          </p>
           <p>
             Google anunció en junio de 2026 <strong>informes de rendimiento de IA generativa en Search Console</strong>. Si ya están disponibles para tu propiedad, úsalos para ver cómo apareces en sus funciones de IA.
           </p>
