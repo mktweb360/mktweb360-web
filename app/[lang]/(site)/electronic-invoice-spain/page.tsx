@@ -15,7 +15,7 @@ const SLUG = "electronic-invoice-spain";
 // Imagen traducida por idioma (anexo del 28/10/2026): misma línea temporal que la ES, con textos en EN/FR.
 const ogFor = (lang: string) => `/og-${SLUG}-${lang === "fr" ? "fr" : "en"}.jpg`;
 const DATE_PUBLISHED = "2026-06-12";
-const DATE_MODIFIED = "2026-12-18";
+const DATE_MODIFIED = "2026-12-27";
 
 type Faq = { q: string; a: string };
 type Content = {
@@ -82,7 +82,7 @@ const EN: Content = {
     "Verifactu is postponed to 6 October 2028 and B2B e-invoicing arrives in 2027-2029. Who each one applies to and what your store and POS need.",
   h1: "Verifactu postponed to 2028 and mandatory e-invoicing in Spain: dates and what your website or online store must do",
   crumb: "Verifactu and e-invoicing in Spain",
-  updated: <>Updated <time dateTime={DATE_MODIFIED}>18 December 2026</time> · first published <time dateTime={DATE_PUBLISHED}>12 June 2026</time></>,
+  updated: <>Updated <time dateTime={DATE_MODIFIED}>27 December 2026</time> · first published <time dateTime={DATE_PUBLISHED}>12 June 2026</time></>,
   intro:
     "If you run a business in Spain, you will hear about Verifactu and about mandatory e-invoicing, often as if they were the same thing. They are not: each has its own rules, dates and impact on your online store, your POS and your invoicing software.",
   alt: "Timeline with Verifactu (6 October 2028, postponed by RDL 43/2026) and B2B e-invoicing (6 October 2027, 2028 and 2029)",
@@ -183,6 +183,7 @@ const EN: Content = {
     { q: "Does Verifactu apply if my online store only sells to consumers?", a: "Yes, if you use software to issue invoices or receipts. The Tax Agency states that it makes no difference whether the sale is in person or online, and that simplified invoices are included." },
     { q: "Can I keep invoicing with Excel or Word?", a: "According to the Tax Agency, Excel or Word are not an invoicing system if you only use them to write, print or store invoices. They are if, for example through macros, they automatically generate registers or other outputs." },
     { q: "Does the Tax Agency offer a free tool?", a: "Yes. The Tax Agency will offer a free basic invoicing application for Verifactu and is developing a free application or form to issue e-invoices through its public solution." },
+    { q: "What is the fine for not complying with Verifactu?", a: "According to the Spanish Tax Agency, article 201 bis of the General Tax Law provides for two serious infringements. For users, holding software that does not meet the requirements when it must be certified, or altered certified devices, carries a fine of 50,000 euros per financial year. For those who manufacture or sell non-compliant systems, the fine is a fixed 150,000 euros. They apply once the obligation is enforceable, and with the postponement to October 2028 you should confirm the calendar with your tax adviser." },
   ],
   sourcesH: "Sources",
   sources: [
@@ -192,6 +193,7 @@ const EN: Content = {
     { texto: "BOE: Law 18/2022 on business creation and growth.", url: SOURCE_URLS.law18 },
     { texto: "BOE: Royal Decree 1007/2023, consolidated text (fourth final provision, as amended by Royal Decree-law 15/2025; accessed 28/10/2026).", url: SOURCE_URLS.rd1007 },
     { texto: "AEAT: VERI*FACTU FAQ, scope (updated 21/10/2026).", url: SOURCE_URLS.faqVerifactu },
+    { texto: "AEAT: VERI*FACTU FAQ, penalty regime (article 201 bis of the General Tax Law; accessed 27/12/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes.html" },
     { texto: "AEAT: VERI*FACTU in the business activities manual.", url: SOURCE_URLS.manualVerifactu },
     { texto: "Spanish Ministry of Finance: information note of 05/10/2026 on the planned change to VERI*FACTU deadlines.", url: SOURCE_URLS.haciendaNote },
     { texto: "BOE: Royal Decree-law 43/2026 of 24 November (BOE no. 293, 25/11/2026; first final provision, amending the fourth final provision of Royal Decree 1007/2023; accessed 20/12/2026).", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701" },
@@ -213,7 +215,7 @@ const FR: Content = {
     "Verifactu est reporté au 6 octobre 2028 et la facture électronique B2B arrive en 2027-2029. Qui est concerné et quoi revoir sur site et TPV.",
   h1: "Verifactu reporté à 2028 et facture électronique obligatoire en Espagne : dates et ce que doit faire votre site ou votre boutique en ligne",
   crumb: "Verifactu et facture électronique en Espagne",
-  updated: <>Mis à jour le <time dateTime={DATE_MODIFIED}>18 décembre 2026</time> · publié le <time dateTime={DATE_PUBLISHED}>12 juin 2026</time></>,
+  updated: <>Mis à jour le <time dateTime={DATE_MODIFIED}>27 décembre 2026</time> · publié le <time dateTime={DATE_PUBLISHED}>12 juin 2026</time></>,
   intro:
     "Si vous avez une entreprise en Espagne, vous entendrez parler de Verifactu et de la facture électronique obligatoire, souvent comme s’il s’agissait de la même chose. Ce n’est pas le cas : chacune a ses règles, ses dates et ses effets sur votre boutique en ligne, votre TPV et votre logiciel de facturation.",
   alt: "Frise chronologique de Verifactu (6 octobre 2028, reporté par le RDL 43/2026) et de la facture électronique entre entreprises (6 octobre 2027, 2028 et 2029)",
@@ -314,6 +316,7 @@ const FR: Content = {
     { q: "Verifactu me concerne-t-il si ma boutique en ligne ne vend qu’à des particuliers ?", a: "Oui, si vous utilisez un logiciel pour émettre les factures ou les tickets. L’administration fiscale indique que la vente en magasin ou en ligne ne change rien et que les factures simplifiées sont incluses." },
     { q: "Puis-je continuer à facturer avec Excel ou Word ?", a: "Selon l’administration fiscale espagnole, Excel ou Word ne sont pas un système de facturation si vous les utilisez seulement pour rédiger, imprimer ou conserver les factures. Ils le sont si, par exemple avec des macros, ils génèrent automatiquement des registres ou d’autres résultats." },
     { q: "L’administration fiscale propose-t-elle un outil gratuit ?", a: "Oui. L’AEAT proposera une application de facturation de base gratuite pour Verifactu et développe une application ou un formulaire gratuit pour émettre des factures électroniques via sa solution publique." },
+    { q: "Quelle amende en cas de non-respect de Verifactu ?", a: "Selon l’AEAT, l’article 201 bis de la loi générale fiscale prévoit deux infractions graves. Pour l’utilisateur, détenir des logiciels non conformes alors qu’ils doivent être certifiés, ou des dispositifs certifiés altérés, est sanctionné par 50 000 euros par exercice. Pour qui fabrique ou commercialise des systèmes non conformes, l’amende est de 150 000 euros fixes. Elles s’appliquent une fois l’obligation exigible ; avec le report à octobre 2028, confirmez le calendrier avec votre conseiller fiscal." },
   ],
   sourcesH: "Sources",
   sources: [
