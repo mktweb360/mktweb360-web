@@ -27,7 +27,7 @@ const DESCRIPTION =
   "Verifactu se aplaza al 6 de octubre de 2028 y la factura electrónica entre empresas llega en 2027-2029. A quién afecta cada una y qué revisar en tu tienda y TPV.";
 const H1 = "Verifactu aplazado a 2028 y factura electrónica obligatoria: fechas y qué cambia en tu web o tienda online";
 const DATE_PUBLISHED = "2026-06-12";
-const DATE_MODIFIED = "2026-12-18";
+const DATE_MODIFIED = "2026-12-27";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -76,6 +76,10 @@ const FAQS = [
   {
     q: "¿Hacienda ofrece alguna herramienta gratuita?",
     a: "Sí. La Agencia Tributaria ofrecerá una aplicación básica de facturación gratuita para Verifactu y desarrollará una aplicación o formulario gratuito para expedir facturas electrónicas a través de su solución pública.",
+  },
+  {
+    q: "¿Qué multa hay por no cumplir con Verifactu?",
+    a: "Según la Agencia Tributaria, el artículo 201 bis de la Ley General Tributaria prevé dos infracciones graves. Para quien usa el sistema, tener programas que no cumplan los requisitos cuando deban estar certificados, o dispositivos certificados alterados, se sanciona con 50.000 euros por cada ejercicio. Para quien fabrica o comercializa sistemas que no cumplan, la multa es de 150.000 euros fijos. Esas sanciones se aplican a partir de que la obligación sea exigible, y con el aplazamiento a octubre de 2028 conviene confirmar el calendario con tu gestoría.",
   },
 ];
 
@@ -156,6 +160,7 @@ const fuentes = [
   { texto: "BOE: Real Decreto 1007/2023, texto consolidado (disposición final cuarta, en la redacción del Real Decreto-ley 15/2025; consultado el 28/10/2026).", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840" },
   { texto: "Agencia Tributaria: nota informativa sobre la ampliación del plazo de adaptación de los sistemas de facturación.", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html" },
   { texto: "Agencia Tributaria: preguntas frecuentes de VERI*FACTU, ámbitos de aplicación (actualizadas el 21/10/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html" },
+  { texto: "Agencia Tributaria: preguntas frecuentes de VERI*FACTU, régimen sancionador (artículo 201 bis de la Ley General Tributaria; consultado el 27/12/2026).", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes.html" },
   { texto: "Agencia Tributaria: VERI*FACTU en el manual de actividades económicas.", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/5-impuesto-sobre-valor-anadido/5_12-veri-factu.html" },
   { texto: "Ministerio de Hacienda: nota informativa del 05/10/2026 sobre la previsión de modificación de los plazos de VERI*FACTU (anuncio previo al RDL 43/2026).", url: "https://www.hacienda.gob.es/sgt/gabsehacienda/nota-informativa-verifactu.pdf" },
   { texto: "BOE: Real Decreto-ley 43/2026, de 24 de noviembre (BOE núm. 293, del 25/11/2026; disposición final primera, que modifica la disposición final cuarta del Real Decreto 1007/2023; consultado el 20/12/2026).", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701" },
@@ -215,7 +220,7 @@ export default function FacturaElectronicaPage() {
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="bg-primary-100 text-primary-700 text-xs font-medium px-2.5 py-0.5 rounded-full">Autónomos</span>
             <span className="text-sm text-gray-400">
-              Actualizado el <time dateTime={DATE_MODIFIED}>18 de diciembre de 2026</time> · publicado el <time dateTime={DATE_PUBLISHED}>12 de junio de 2026</time>
+              Actualizado el <time dateTime={DATE_MODIFIED}>27 de diciembre de 2026</time> · publicado el <time dateTime={DATE_PUBLISHED}>12 de junio de 2026</time>
             </span>
             <AuthorByline />
           </div>
