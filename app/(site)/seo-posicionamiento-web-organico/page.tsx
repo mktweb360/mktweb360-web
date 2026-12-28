@@ -79,7 +79,7 @@ export default async function SeoPage() {
               <span className="text-accent-400">para que te encuentren los clientes</span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              La gran mayoría de las experiencias online comienzan en un buscador. Si no apareces en la primera página, tu competencia se lleva esos clientes cada día. El SEO es la inversión con mayor retorno a largo plazo.
+              SEO para empresas, con auditoría técnica, contenido y autoridad. La gran mayoría de las experiencias online comienzan en un buscador. Si no apareces en la primera página, tu competencia se lleva esos clientes cada día. El SEO es la inversión con mayor retorno a largo plazo.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#auditoria" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">
