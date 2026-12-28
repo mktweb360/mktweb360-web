@@ -105,7 +105,7 @@ export default function PaginasCorporativasPage() {
               <span className="text-accent-400">para una empresa visible y profesional</span>
             </h1>
             <p className="text-xl text-primary-100 leading-relaxed mb-8">
-              Una web corporativa que genera confianza, capta leads y trabaja por ti 24 horas al día. Diseño profesional, SEO técnico incluido y gestión autónoma desde el primer día.
+              Diseño web corporativo para empresas: una web que genera confianza, capta leads y trabaja por ti 24 horas al día. Diseño profesional, SEO técnico incluido y gestión autónoma desde el primer día.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contacto/" className="bg-accent-500 hover:bg-accent-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-colors text-center">
