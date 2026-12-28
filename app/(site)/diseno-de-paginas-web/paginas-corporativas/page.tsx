@@ -101,7 +101,7 @@ export default function PaginasCorporativasPage() {
               Diseño Web Corporativo
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-              Páginas web corporativas<br />
+              Diseño de páginas web corporativas<br />
               <span className="text-accent-400">para una empresa visible y profesional</span>
             </h1>
             <p className="text-xl text-primary-100 leading-relaxed mb-8">

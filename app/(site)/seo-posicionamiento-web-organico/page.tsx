@@ -79,7 +79,7 @@ export default async function SeoPage() {
               <span className="text-accent-400">para que te encuentren los clientes</span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              La gran mayoría de las experiencias online comienzan en un buscador. Si no apareces en la primera página, tu competencia se lleva esos clientes cada día. El SEO es la inversión con mayor retorno a largo plazo.
+              SEO para empresas, con auditoría técnica, contenido y autoridad. La gran mayoría de las experiencias online comienzan en un buscador. Si no apareces en la primera página, tu competencia se lleva esos clientes cada día. El SEO es la inversión con mayor retorno a largo plazo.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#auditoria" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">
@@ -199,8 +199,8 @@ export default async function SeoPage() {
           <h2 className="text-3xl md:text-4xl font-black tracking-tight text-primary-700 mb-6">SEO local y SEO nacional: dos estrategias distintas</h2>
           <div className="space-y-4 text-gray-600">
             <p>El SEO local y el SEO nacional responden a intenciones de búsqueda diferentes y requieren estrategias distintas. No es mejor uno que otro — es una cuestión de qué tipo de cliente busca tu servicio y desde dónde.</p>
-            <p>El SEO local es la estrategia correcta para negocios que atienden clientes en una zona geográfica específica: clínicas, despachos, tiendas físicas, talleres, restaurantes, academias, instaladores, reformistas. En este caso, las búsquedas que importan incluyen un modificador local — "fontanero Toledo", "gestoría Madrid centro", "clínica dental Salamanca" — o se hacen desde el dispositivo móvil con la ubicación activada. El canal más importante para SEO local es Google Business Profile: la ficha que aparece en el mapa cuando alguien busca tu servicio cerca.</p>
-            <p>El SEO nacional se orienta a keywords sin modificador geográfico: "agencia de marketing digital", "software de gestión para pymes", "tienda online de moda sostenible". Compite en un universo más amplio y más competido, lo que requiere mayor autoridad de dominio, más contenido y más tiempo para ver resultados significativos.</p>
+            <p>El SEO local es la estrategia correcta para negocios que atienden clientes en una zona geográfica específica: clínicas, despachos, tiendas físicas, talleres, restaurantes, academias, instaladores, reformistas. En este caso, las búsquedas que importan incluyen un modificador local — &quot;fontanero Toledo&quot;, &quot;gestoría Madrid centro&quot;, &quot;clínica dental Salamanca&quot; — o se hacen desde el dispositivo móvil con la ubicación activada. El canal más importante para SEO local es Google Business Profile: la ficha que aparece en el mapa cuando alguien busca tu servicio cerca.</p>
+            <p>El SEO nacional se orienta a keywords sin modificador geográfico: &quot;agencia de marketing digital&quot;, &quot;software de gestión para pymes&quot;, &quot;tienda online de moda sostenible&quot;. Compite en un universo más amplio y más competido, lo que requiere mayor autoridad de dominio, más contenido y más tiempo para ver resultados significativos.</p>
             <p>En Mkt Web 360 trabajamos ambas modalidades. Para negocios con presencia física, el <Link href="/seo-local/" className="text-accent-700 underline underline-offset-2">SEO local</Link> es generalmente la inversión con mayor retorno a corto plazo: menor competencia, búsquedas con alta intención de compra, y resultados visibles en 2-4 meses en lugar de 6-12.</p>
             <p>Si ya tienes equipo o desarrollador que ejecute y lo que necesitas es diagnóstico, estrategia y un plan priorizado, la <Link href="/consultor-seo/" className="text-accent-700 underline underline-offset-2">consultoría SEO</Link> es la opción más eficiente.</p>
             <p>Puedes ver qué incluye nuestro servicio en la <Link href="/oferta-seo-geo-gbp/" className="text-accent-700 underline underline-offset-2">oferta de SEO + GEO + Maps</Link>, o pedir un diagnóstico gratuito para un presupuesto a medida.</p>
@@ -226,9 +226,9 @@ export default async function SeoPage() {
               <p className="text-gray-600 leading-relaxed mb-6">
                 En Mkt Web 360 trabajamos el GEO como servicio propio. Nuestros servicios SEO ya incluyen la base técnica necesaria para visibilidad en IA: schemas estructurados, llms.txt, arquitectura de contenido optimizada para LLMs y estrategia de autoridad semántica.
               </p>
-              <a href="/geo-posicionamiento-ia/" className="inline-flex items-center gap-2 text-accent-500 font-semibold hover:underline">
+              <Link href="/geo-posicionamiento-ia/" className="inline-flex items-center gap-2 text-accent-500 font-semibold hover:underline">
                 Conocer el servicio GEO →
-              </a>
+              </Link>
             </div>
             <div className="grid grid-cols-2 gap-4">
               {[
@@ -255,7 +255,7 @@ export default async function SeoPage() {
           <h2 className="text-3xl md:text-4xl font-black tracking-tight text-primary-700 mb-6">Qué no incluye el SEO (y por qué es importante saberlo)</h2>
           <div className="space-y-4 text-gray-600">
             <p>El SEO orgánico posiciona tu web en los resultados de búsqueda de Google. No incluye la creación de contenido de redes sociales, la gestión de publicidad de pago, el diseño gráfico para campañas, ni la gestión de tu reputación online más allá de las acciones directamente vinculadas al posicionamiento.</p>
-            <p>Tampoco garantiza posiciones específicas ni fechas exactas de resultados. Cualquier agencia que garantice "primera posición en Google en X semanas" está vendiendo algo que no puede cumplir — el algoritmo de Google no lo controla nadie.</p>
+            <p>Tampoco garantiza posiciones específicas ni fechas exactas de resultados. Cualquier agencia que garantice &quot;primera posición en Google en X semanas&quot; está vendiendo algo que no puede cumplir — el algoritmo de Google no lo controla nadie.</p>
             <p>Lo que sí garantizamos: un trabajo técnico y estratégico riguroso, transparencia total en los informes mensuales, y una metodología consistente con las directrices de Google que protege tu dominio de penalizaciones. Los resultados dependen de factores que controlamos — calidad del trabajo — y factores que no controlamos: competencia, actualizaciones del algoritmo, velocidad de indexación de Google. Si en 6 meses de trabajo no hay movimiento observable en las posiciones de las keywords objetivo, revisamos la estrategia conjuntamente y ajustamos el enfoque.</p>
           </div>
         </div>
