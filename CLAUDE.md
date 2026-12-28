@@ -36,13 +36,7 @@ Falla si una URL del sitemap: no da 200 o lleva noindex; no tiene JSON-LD de pá
 
 - Opciones: `--sin-lang` (no comprueba `<html lang>`), `--ignorar a,b,c` (slugs o rutas como `en/blog`; se listan como IGNORADA), `--inventario` (tipos JSON-LD por URL, sin fallar).
 - Cómo añadir schema: helpers de `lib/schema.ts` (`blogPostingSchema`, `serviceSchema`, `webPageSchema`, `fromMeta`) y `components/JsonLd.tsx` (`<JsonLd>`, `<IntlArticleJsonLd>` para artículos EN/FR). Las migas (`components/Breadcrumbs.tsx`) ya emiten su BreadcrumbList: no añadir otro. Nada inventado: el schema dice lo mismo que el texto visible (sin valoraciones, reseñas ni precios que no estén en la página).
-- **Excepción temporal hasta el 04/11/2026** (archivos de la cadena de ramas de publicación diaria; se arreglan después y entonces se quita la lista):
-
-```bash
-pnpm run check:seo -- 3430 --sin-lang --ignorar ai-max-google-ads-que-es-como-controlarlo,anuncios-chatgpt-ads-espana,como-crear-landing-page-que-convierte,como-usar-planificador-de-palabras-clave-google-ads,digitalizacion-pymes-espana-datos-ine-2026,estrategia-de-contenidos-calendario-editorial,factura-electronica-obligatoria-autonomos-pymes,ai-max-google-ads-definition-controle,en/blog,fr/blog,chatgpt-ads-spain,content-strategy-editorial-calendar,digitalisation-pme-espagne-donnees-ine-2026,electronic-invoice-spain,google-ads-ai-max-what-it-is-how-to-control-it,how-to-create-landing-page-that-converts,how-to-use-google-keyword-planner,publicite-chatgpt-ads-espagne,sme-digitalisation-spain-ine-data-2026,strategie-de-contenu-calendrier-editorial
-```
-
-  `--sin-lang` también es temporal: el `<html lang>` de EN/FR se corrige en otra rama.
+- Estado a 28/12/2026: la excepción temporal que existía hasta el 04/11/2026 (lista `--ignorar` y `--sin-lang`) ya no hace falta: `pnpm run check:seo -- 3430` pasa sin ella en las 464 URLs, incluido `<html lang>`. No vuelvas a usarla; si algo falla, se arregla la página.
 
 ## Reglas del contenido (y por qué)
 
