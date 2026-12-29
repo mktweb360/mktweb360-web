@@ -7,7 +7,7 @@ import { alternatesFor } from "@/lib/i18n/routes";
 
 export const metadata: Metadata = {
   title: "Marketing de Contenidos para Empresas",
-  description: "Marketing de contenidos para empresas: estrategia editorial, artículos SEO, guías y contenido para redes que posiciona tu marca en Google y en la IA.",
+  description: "Marketing de contenidos para empresas y pymes: estrategia editorial, artículos SEO, guías y contenido para redes que posiciona tu marca en Google y la IA.",
   alternates: alternatesFor("/marketing-de-contenidos/") ?? { canonical: "https://www.mktweb360.com/marketing-de-contenidos/" },
   openGraph: {
     title: "Marketing de Contenidos para Empresas | Mkt Web 360",
@@ -63,7 +63,7 @@ export default function ContentMarketingPage() {
               Marketing de Contenidos para Empresas
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              El contenido de calidad posiciona tu marca como referente en tu sector, mejora tu SEO y construye confianza con tus clientes potenciales antes del primer contacto. Creamos la estrategia y el contenido que necesita tu empresa.
+              Marketing de contenidos para pymes y empresas: el contenido de calidad posiciona tu marca como referente en tu sector, mejora tu SEO y construye confianza con tus clientes potenciales antes del primer contacto. Creamos la estrategia y el contenido que necesita tu empresa.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#contacto" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">

@@ -115,7 +115,7 @@ export default function WebDesignPage() {
               <span className="text-accent-400">que trabajan mientras tú trabajas</span>
             </h1>
             <p className="text-xl text-primary-200 mb-8 leading-relaxed">
-              Diseñamos páginas web que no solo se ven bien — convierten visitantes en clientes. Rápidas, seguras y optimizadas para Google desde el primer día.
+              Diseño web y marketing digital para tu empresa: páginas que no solo se ven bien, convierten visitantes en clientes. Rápidas, seguras y optimizadas para Google desde el primer día.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contacto/" className="bg-accent-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-accent-600 transition-colors text-center">
