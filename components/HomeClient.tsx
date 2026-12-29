@@ -72,6 +72,7 @@ export default async function HomeClient() {
               <span className="bg-gradient-to-r from-[#7c3aed] via-[#db2777] to-accent-500 bg-clip-text text-transparent">conseguir?</span>
             </h2>
             <p className="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">Elige tu objetivo y te mostramos los servicios que te llevan hasta él.</p>
+            <p className="mt-3 text-base text-gray-500 max-w-2xl mx-auto">Marketing online para empresas y pymes: marketing web (SEO, GEO y Google Ads), marketing digital y diseño web para que tu negocio consiga clientes.</p>
           </div>
           <ServicesTab />
         </div>
